@@ -8,13 +8,13 @@ Sexual harassment, which covers from indecent exposure to rape, could be describ
 
 # Design Opportunity/Concept
 
-##Outline
+## Outline
 
 Sexual harassment is one of the most serious social phenomenon nowadays, as addressed in Pryor, J. B.’ study, we could see how frequently and broadly could sexual harassment happen. This is worth regarding as victims would sustain serious injuries in both physical and psychological aspects. From Spector, Nicole’s study, it suggested in spite of their actual physical damage, victims could suffer from mental issues and psychological symptoms. Combined with our interview, we realized that it is hard for victims to talk about their experience as they need time to recover and they are also afraid of social judgement. Stand in their angle, we believe they need someone else to stand at their side supporting them and directing them to get over. Besides, considering the sites that sexual harassment would mostly happen, we found that public places are the among the most prevalent places as there are no support being offered can be easily reached out.
 
 Therefore, we concluded that it could be useful if we could generate a solution to help female victims to cope with that sexual harassment. Considering the actual modality of the solution, we decided to choose the mobile application as addressed from our literature review, we believe that mobile application could be the most  far-ranging and easy-reaching approach nowadays.
 
-##Supporting Resources - Literature Review
+## Supporting Resources - Literature Review
 
 1.  Pryor, J. B. (1995). The Psychological Impact of Sexual Harassment on Women in the U.S. Military. Basic and Applied Social Psychology, 17(4), 581–603. https://doi.org/10.1207/s15324834basp1704_9 
 
@@ -42,9 +42,15 @@ Given the background as public sexual harassment has emerged as a large and grow
 
 The study emphasized that designing technology-based interventions services for helping victims could be wide-ranging, as nowadays there have already been a very large percentage of mobile coverage, people are able to access technology easily just by using their mobile phones. Considering our design concept as a mobile application, which is almost in the same modality as “Protibadi”, then by achieving our design concept, we  could help as much people as possible within our defined target audience group. Besides, regarding the mobility aspect of mobile application, victims could be able to share their experience anonymously whenever and wherever they want. This is extremely good as based on our research, victims often take a long time to recover before they are willing to say anything.
 
-### Existing Technology
+### Idea difference from existing technology
 
-##Supporting Resources - Interview
+Comparing to existing technologies relating to sexual harassment, our concept innovated in the following aspects.
+We provide a psychological measurement test when uses first use our application. In this way, we could be able to give them more specific and user-focused coping strategies based on their particular psychological condition.
+Besides coping strategies, we also give them suggestions of self- defending measures to help them to get rid of sexual harassment in public places to the greatest extend.
+Our design also allow victims to find companions who have the same experience as they do. Talking and sharing with people who experience similar situations could help them to release stress and largely help them to get out of that situation.
+However, it is worth noting that perpetrators might make use of our design as well and generate anti-reconnaissance measures to inflict damage to people again. Thus possible measures should be further explored regarding this concern.
+
+## Supporting Resources - Interview
 
 From interview (see Appendix) with women who have experienced sexual harassment previously, we noticed that they did not tell anyone about their experience immediately after the incidents happened. This reflects that they are unsure of what to do, the reasons they have given us is they are afraid of social judgement. Social judgement inhibits them to speak this experience with others. From their facial expression and answers we can infer that the impact brought by sexual is great, but public humiliation increases the negative effect brought by sexual harassment. Interviewees have also reflected that they found they will feel better if someone else is there, standing at their side supporting them, such as giving physical comfort, verbal support and talk to them showing concern for them, they are more likely to recover and confronting it in a positive way. The emotional support by telling your story to someone that you feel comfortable with, suggested that a stronger relational support to people would encourage them to be more willing to speak out. The direction of using similar experience to create relational bond between people is a great opportunity in appealing people to stand up and build confidence. 
 
@@ -107,7 +113,7 @@ Final Prototype (Week 13)
 
 In this stage, the current prototype is nearly the final prototype. The main features and functions are not altered, while the only changes exist on the visualisations, colour schema, or new features addition, etc. These are not impacting the usage of the application very well actually. However, it is better to fix or append them that operated on application perfection. It is absorbing all the benefits from the previously tested prototypes, and getting rid of the shortcomings. This prototype with bringing positive experiences or coping with the mental issues of victims will be delivered. The prototype is out ultimate prototype.
 
-# Team
+## Team
 
 Yuehao Wang (Hayley)
 Strength
@@ -248,3 +254,60 @@ Challenges
 
 - Three of us are in our last year and we will have a lot of assignments and dues, especially overlapping in due dates. How to organise proper time management for each course ensuring quality work can be produced is critical.
 - Miscommunication and conflict may happen at any time, where one might think a task have to be done in this way, while the others might thought in another way. Without rigorous clarification and understanding of each other, it will not only affect the progress of the project but also relationship within the group, which is impactful in a long run.  
+
+# Appendix
+
+Interview
+Question list:
+
+Who committed the harassment? What exactly occurred or was said?
+When did it occur and is it still ongoing?
+Where did it occur?
+How did it affect you?
+How did you react? What response did you make when the incidents occurred or afterwards?
+Was anyone present when the harassment occurred?
+Did you tell anyone about it?
+Did the person harassed you harass anyone else? Do you know whether anyone complained about the harassment by that person?
+How would you like to see this situation resolved?
+
+Results:
+
+Interview 1
+Who committed the harassment?
+A stranger sexually harassed me on street.
+What exactly occurred or was said? When did it occur and is it still ongoing? Where did it occur?
+He approached me and asked if I was a sex worker. His eyes stayed on my chest and the words were very frivolous. At that time, there were not many people on the street and it was a bit dark. I was scared and didn't know what to do so I didn't call for help. He saw that I didn't respond. He patted my hips and left.
+
+How did it affect you?
+After experiencing this, I was afraid of walking alone at night. I don't like males being too close to me that makes me nervous and anxious. “Gender difference” became more meaningful to me and I think I should keep some distances from males.
+What response did you make when the incidents occurred or afterwards?
+I did not tell anyone.
+Was anyone present when the harassment occurred?
+No. No one came stopping him. People only thought this is a flirt between a  couple.
+Did you tell anyone about it?
+No. I felt shameful to tell others that my body was touched by strangers..
+Did the person harassed you harass anyone else? Do you know whether anyone complained about the harassment by that person?
+Probably, someone else might experience the same from him but I am not sure.
+How would you like to see this situation resolved?
+I wish the public are more understandable towards those who experienced sexual harassment by giving support to them rather than criticising them deserved it. I hope everyone knows that I didn't deserve this. It was not my fault.
+
+
+
+Interview 2:
+
+Who committed the harassment?
+A: Stranger on the public transport.
+What exactly occurred or was said? When did it occur and is it still ongoing? Where did it occur?
+A: When I was on the bus, a man was standing beside me. During the bus travelled along a route, this man kept staring at me and my body with the wretched sights. That made me uncomfortable. In addition, he was standing nearly to me and touched my bat. I shaked his hand off and  glared at him, but he still looked me with the puky sights.
+How did it affect you?
+A: I was afraid and felt shame at that time, so I didn’t scold him. After this, I kept rejecting to take buses for a long time.
+What response did you make when the incidents occurred or afterwards?
+A: I only shaked his hand and glared at him.
+Was anyone present when the harassment occurred?
+A: Yes, it happened on the bus. There was at least one passenger witnessed that.
+Did you tell anyone about it?
+A: I told my close friends after one year. Although I feel okay that time, but after telling my friend, I feel more relieved maybe because they are being supportive without judgement.
+Did the person harassed you harass anyone else? Do you know whether anyone complained about the harassment by that person?
+A: I don’t know. I haven’t seen him after.
+How would you like to see this situation resolved?
+A: Improve the levels of the education to reduce the number of victims suffered and hurt by the sexual harassment. If it is possible, provide more care and understandings for the victims to help them recover their mental problems. In addition, hope the other people in society don’t blame the victims and think the sexual harassment happened because of what  the victims’ address.
