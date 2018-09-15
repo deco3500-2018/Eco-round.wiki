@@ -11,6 +11,5 @@
 ### StoryBoard
 
 - Common Use
-
-— Edge Case
+- Edge Case
 ### FlowChart
