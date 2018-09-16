@@ -2,8 +2,8 @@
 During the next few weeks, our team would like to explore the domain of sexual harassment. Sexual harassment is one of the most serious social phenomenon nowadays and based on previous research, we realized that victims would suffer from physical injury as well as mental and psychological issues. Combined with our interview, we found that it is hard for victims to talk about their experience as they need time to recover and they are also afraid of social judgement.Thus we understand that how important it is to help  victims to recover and relieve.
 ## Research
 ### Academic papers
-- Great Impact of sexual harassment
-- Sexual harassment would most likely happen in entertainment places
+1. Great Impact of sexual harassment
+2. Sexual harassment would most likely happen in entertainment places
 
 3. How People Cope | Sexual Harassment and Assault Response & Education
 (SHARE).(2018).Retrieved from
@@ -13,7 +13,7 @@ This article talks about the side effects of sexual harassment and the therapeut
 
 Regarding to this, the article mentions several coping strategies. First is that a SHARE counsellor could support the victims to rebuild their confidence. Second, self-care strategies including doing physical activity and keeping a healthy diet could help. Third, it is important for victims to hold an optimistic attitude, encouraging themselves by saying "I am healing gradually." or " I am strong." Last, we should be patient to the restorative process as it takes time to recover in perspective of physical state, emotional state and psychological state.  
 
-- Existing Coping Design 
+4. Existing Coping Design 
 
 ### Statistics/ Reports
 ### Interview
@@ -21,19 +21,19 @@ Within our group, each member conducted two interviews, aiming at finding victim
 
 Regarding the interview contents, we would start from asking our interviewees what happened and corresponding details. After that, we would ask about their feelings afterwards, such as how they find this and are there any changes in their life after been through this. Specific questions would vary from different interviewees and their respondence, however our main direction would be as described above.
 
-- SunnyBank
+- Location1: SunnyBank
 1. 
 2.
 
-- West End
+- Location2: West End
+1. Interviewee: Local female
+2. Interviewee: Southeast Asian femail
+
+- Location3: South Brisbane
 1.
 2.
 
-- South Brisbane
-1.
-2.
-
-- Fortitude Valley
+- Location 4: Fortitude Valley
 1.
 2.
 
