@@ -4,10 +4,9 @@ During the next few weeks, our team would like to explore the domain of sexual h
 ### Academic papers
 - Great Impact of sexual harassment
 - Sexual harassment would most likely happen in entertainment places
-- How people cope with sexual harassment
 
-**How People Cope | Sexual Harassment and Assault Response & Education**
-**(SHARE).(2018).**Retrieved from
+3. **How People Cope | Sexual Harassment and Assault Response & Education
+(SHARE).(2018).**Retrieved from
 https://sharecenter.yale.edu/information-about-sexual-misconduct/how-people-cope
 
 - Existing Coping Design 
