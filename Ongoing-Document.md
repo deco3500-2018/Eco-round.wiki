@@ -27,7 +27,7 @@ Regarding the interview contents, we would start from asking our interviewees wh
 
 - Location2: West End
 1. Interviewee: Local female
-2. Interviewee: Southeast Asian femail
+2. Interviewee: Southeast Asian female
 
 - Location3: South Brisbane
 1.
@@ -46,4 +46,5 @@ Regarding the interview contents, we would start from asking our interviewees wh
 
 - Common Use
 - Edge Case
+
 ### FlowChart
