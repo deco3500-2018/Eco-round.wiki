@@ -20,6 +20,23 @@ Regarding to this, the article mentions several coping strategies. First is that
 Within our group, each member conducted two interviews, aiming at finding victims' feelings and their needs. Considering our target audience as female victims at entertainment places, we deployed our interview by region, including South Bank, West End, SunnyBank and Fortitude Valley. Besides, in order to ensure the comprehensiveness and diversity, we would like to interview people with different race.
 
 Regarding the interview contents, we would start from asking our interviewees what happened and corresponding details. After that, we would ask about their feelings afterwards, such as how they find this and are there any changes in their life after been through this. Specific questions would vary from different interviewees and their respondence, however our main direction would be as described above.
+
+- SunnyBank
+1. 
+2.
+
+- West End
+1.
+2.
+
+- South Brisbane
+1.
+2.
+
+- Fortitude Valley
+1.
+2.
+
 ### Observation
 
 ## Requirements
