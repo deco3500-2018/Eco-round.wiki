@@ -81,8 +81,33 @@ Regarding to the interview contents, we decided not to have exactly same questio
 2.
 
 - Location 2: West End
-1. Interviewee 1: Local female
-2. Interviewee 2: Southeast Asian female
+
+1. Interviewee 1: 
+* Age: 23 years old female
+* Races: Australian
+* Occupation: Waitress at bar
+
+I went to a bar at West End and asked a waitress who just finished the table service. She was standing next to the bar counter. I went over and greet to her, start by introducing myself as a customer and ask her if she would like to talk with me about women experiencing sexual harassment. She agreed but she said that she might need to leave if other customers call her for help. 
+
+Q: How do you define sexual harassment?
+A: It really covers large range of improper sexually behaviors in varying degrees, from body contact to sexual assault. I think how people define it really depends on individual's level of acceptance.
+
+Q: Yes, I agree. We know that there are several categories of sexual harassment, including physical sexual harassment, verbal sexual harassment and online sexual harassment. I noticed you mentioned body contact, then could I assume that you regard physical sexual harassment as the most severe one?
+A: Umm, yea, I think so. That is more likely to happen anyways. Even exactly in this place.
+
+Q: Oh, really? What happened here? Could you tell me more?
+A: Yea I remember once a female customer came to me for help because a guy was following her and talking to her. That guy even took her arm. She could not get rid of him and she did not want to talk to him at all. I saw that guy was standing right behind her and when I called the security, he left right away.
+
+Q: That's terrible. Do you remember that girl's expression?
+A: She was so flurried. I thought she was about to cry. 
+
+
+
+2. Interviewee 2: 
+* Age: 25 years old female
+* Races: Southeast Asian 
+* What she is doing before interview: drinking coffee at the coffee shop 
+
 
 - Location 3: South Bank
 
@@ -102,52 +127,52 @@ Greeting to each other, start up the conversation by asking permission if she wo
 
 2. I think is sexually related behaviours that makes one feel uncomfortable or offended
 
-1. Ya, definitely. So we know that there are the most common type - the physical sexual harassment, verbal sexual harassment and also the online sexual harassment. Today, I will like to focus on female experiencing physical sexual harassment. Have you witness people being sexual harassed? Can you tell me more about it?
+3.. Ya, definitely. So we know that there are the most common type - the physical sexual harassment, verbal sexual harassment and also the online sexual harassment. Today, I will like to focus on female experiencing physical sexual harassment. Have you witness people being sexual harassed? Can you tell me more about it?
 
-2. Actually I do, I have witness quite a lot in different places like on the street, public places and bars, clubs. Some are just a touch some are more severe. There is one case that I remembered quite clearly that there is this middle age uncle, pulling his private parts out and showing to a girls standing beside the wall waiting for bus. I was quite shocked because I have never seen cases like this ever in my life.
+4. Actually I do, I have witness quite a lot in different places like on the street, public places and bars, clubs. Some are just a touch some are more severe. There is one case that I remembered quite clearly that there is this middle age uncle, pulling his private parts out and showing to a girls standing beside the wall waiting for bus. I was quite shocked because I have never seen cases like this ever in my life.
 
-1.That is irritating, what is the girl's reaction and yours?
+5.That is irritating, what is the girl's reaction and yours?
 
-2. I did not face this kind of situation before so I pretend that I did not see it and walk pass-by. I did not know what to do at the time and just let it go, but when I thought it again, I feel creepy and hope I will not face this kind  of situation.
+6. I did not face this kind of situation before so I pretend that I did not see it and walk pass-by. I did not know what to do at the time and just let it go, but when I thought it again, I feel creepy and hope I will not face this kind  of situation.
 
-1. Well, then do you have similar experience that you feel okay to talk about?
+7. Well, then do you have similar experience that you feel okay to talk about?
 
-2. hmmm...I did not have experience of that particularly in public places but except in clubs? I don't know if it is considered to be sexual harassment to people but I felt it is to me. 
+8. hmmm...I did not have experience of that particularly in public places but except in clubs? I don't know if it is considered to be sexual harassment to people but I felt it is to me. 
 
-1. Sure, anything you want to say, why is it so?
+9. Sure, anything you want to say, why is it so?
 
-2. Okay, the thing is if we talk about sexual harassment in other places, it might definitely be recognised as sexual harassment but in clubs, people thought this kind of thing would always happen and it is you enjoy it so you go there. 
+10. Okay, the thing is if we talk about sexual harassment in other places, it might definitely be recognised as sexual harassment but in clubs, people thought this kind of thing would always happen and it is you enjoy it so you go there. 
 
-1. That is true, feel free to tell me more details
+11. That is true, feel free to tell me more details
 
-2. Actually I went to club with my friends that day, but there is this man, I did not know him at all and I have never talk to him, when I turned around, he faced me and just put his arms on my waist without any words or eye contact. I was shocked and quite uncomfortable as I am actually okay with people hugging and do whatever intimate behaviours in that setting but I think you need to at least talk to each other and create those kind of atmosphere and things just happened smoothly.But my case, we did not have all this at all, okay maybe he thought people going into club were all don't care about it but actually some people are and I am here to have fun with my friends not anyone that not even have an eye contact. 
+12. Actually I went to club with my friends that day, but there is this man, I did not know him at all and I have never talk to him, when I turned around, he faced me and just put his arms on my waist without any words or eye contact. I was shocked and quite uncomfortable as I am actually okay with people hugging and do whatever intimate behaviours in that setting but I think you need to at least talk to each other and create those kind of atmosphere and things just happened smoothly.But my case, we did not have all this at all, okay maybe he thought people going into club were all don't care about it but actually some people are and I am here to have fun with my friends not anyone that not even have an eye contact. 
 
-1. I see, how do you feel at the moment?
+13. I see, how do you feel at the moment?
 
-2. I think it is a basic manner to talk to someone, get to know each other and you can both agree on that you can touch each other but this basic manner just disappeared in clubs. 
+14. I think it is a basic manner to talk to someone, get to know each other and you can both agree on that you can touch each other but this basic manner just disappeared in clubs. 
 
-1. I absolutely agreed with you. I personally feel that you need to come to an agreement, could be non verbally but at least have some signs then you can touch each other. Why do you think this kind of things happened?
+15. I absolutely agreed with you. I personally feel that you need to come to an agreement, could be non verbally but at least have some signs then you can touch each other. Why do you think this kind of things happened?
 
-2. Sexual agitation? I don't know.
+16. Sexual agitation? I don't know.
 
-1. Then by having those unhappy experiences, what do you do to get rid of it if it happens again?
+17. Then by having those unhappy experiences, what do you do to get rid of it if it happens again?
 
-2. Good question! I am still thinking about it too because I really enjoy going there with my friends. Probably, we should watch out for each other within my friends? 
+18. Good question! I am still thinking about it too because I really enjoy going there with my friends. Probably, we should watch out for each other within my friends? 
 
-1. What about if it just happened?
-2. I really don't know, maybe complain to my friends and feel really offended, crying at home?
+19. What about if it just happened?
+20. I really don't know, maybe complain to my friends and feel really offended, crying at home?
 
-1. Hahaha, you are funny...what do you think you will need at that point of time?
-2. I feel like I will need support from someone just to tell me that it is not my fault, it is his fault. I will feel more likely to talk about it with people that have same experienced as me?  
+21. Hahaha, you are funny...what do you think you will need at that point of time?
+22. I feel like I will need support from someone just to tell me that it is not my fault, it is his fault. I will feel more likely to talk about it with people that have same experienced as me?  
 
-1. I understand that, it would be something like someone got a grade A and comforting you it is alright you did not get A.
-2. Perfectly what I mean! Let me think, perhaps a physical support like patting on my back or hug from someone that I trust with.
+23. I understand that, it would be something like someone got a grade A and comforting you it is alright you did not get A.
+24. Perfectly what I mean! Let me think, perhaps a physical support like patting on my back or hug from someone that I trust with.
 
-1. I see. 
+25. I see. 
 
-2. I think it would be more helpful if I could express my experience with someone who experienced it before and offers me a physical comfort!
+26. I think it would be more helpful if I could express my experience with someone who experienced it before and offers me a physical comfort!
 
-1. Right! I think that is all for me. Thank you for your interest.
+27. Right! I think that is all for me. Thank you for your interest.
 
 
 - Location 4: Fortitude Valley
