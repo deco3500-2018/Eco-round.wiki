@@ -44,10 +44,12 @@ Regarding to this, the article mentions several coping strategies. First is that
 
 ### Statistics/ Reports
 
-1. Statistics about majority of women facing sexual harassment
-![statistic1](https://user-images.githubusercontent.com/42561134/45595410-ca018700-b99a-11e8-8d7c-b68aac0d2b68.png)
-This statistic displays the share of the population who have experienced sexual violence within the last 12 months in Australia in 2005 and 2012, by gender. In 2005 about 1.6 percent of women experienced sexual violence in Australia in the last 12 months. Here we could see that women are among the majority of victims.
+1. Statistics have shown that women are among the most prevalence groups of victims and here are two evidences that we found.
+[1] Following statistic displays the number of people aged 18 years and over, who have experienced sexual harassment in the last 12 months categorized by sex in both 2012 and 2016. From the result we can see that females are among the majority of the victims and there was a significant increase in the proportion of both men and women who experienced sexual harassment between 2012 and 2016, which means sexual harassment is definitely a severe social phenomenon that worth our attention. 
+![chart1](https://user-images.githubusercontent.com/42561134/45595814-10f27b00-b9a1-11e8-9517-f7c6ac4fa71a.png)
 
+[2]  Following graph demonstrates the proportion of different age groups that could experience sexual assault in 12 months before the survey in 2016. From here we see that females are more likely to be sexual harassed than males and people aged 18-34 years are the main group of victims. An estimated 38% of women aged 18-24 years (421,400) and 25% of women aged 25-34 years (446,600) had experienced sexual harassment in the 12 months prior to the survey.
+![chart2](https://user-images.githubusercontent.com/42561134/45595884-5bc0c280-b9a2-11e8-9441-6b947daf6b29.png)
 
 2. Statistics Entertainment place would be one of the biggest place that women experiencing sexual harassment
 https://www.drinkaware.co.uk/media/1813/drinkaware-1824s-report-v40_bars.pdf 
