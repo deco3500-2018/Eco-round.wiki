@@ -101,6 +101,10 @@ A: Yea I remember once a female customer came to me for help because a guy was f
 Q: That's terrible. Do you remember that girl's expression?
 A: She was so flurried. I thought she was about to cry. 
 
+Q: What did she do then? Did she stay or she just leave?
+A: She left right away. She said that was really a bad night and she's gonna go home right away. 
+
+Then the interviewee left because someone asked her for help and our conversation ended there.
 
 
 2. Interviewee 2: 
@@ -108,6 +112,39 @@ A: She was so flurried. I thought she was about to cry.
 * Races: Southeast Asian 
 * What she is doing before interview: drinking coffee at the coffee shop 
 
+This interviewee was sitting at the outside area of the coffee shop. I went over and ask if I could ask a few questions about her opinions of sexual harassment. She agreed and I start by asking her understandings of sexual harassment.
+
+Q: How do you define sexual harassment?
+A: I think any strange sexually behaviors that makes me feel uncomfortable and unhappy could all be sexual offend.
+
+Q：Yea I think so. I feel that way too. It's really wide ranged. Actually based on what I have researched, sexual harassment could be categorized into physical setting, verbal setting and online setting. Which one do think regard the most impactful?
+A: For me, I think it must be the physical one.
+
+Q: Why is that? Could you explain more?
+A: I think physical sexual harassment could cause actual harm and in spite of feeling uncomfortable, I would also feel so scared.
+
+Q: Yes. Could I ask do you have any relating experience that you feel fine to talk about? 
+A: Ummm actually yes. It was not a big thing anyways. I remember once when I went to a bar with my friends. There was a lot of people and we need to wait for a few minutes to enter the bar. Then we stood at the front door. While we were waiting, some guys who seems drunken went out and one of them touched my buttocks. Those guys has gone cross not until I realized what happened.
+
+Q: Oh I am sorry about that. So how did you react? Frozen and did nothing?
+A: Yes I was just standing there in a trance. But afterwards I felt so disgusting even I knew that it might because he was drunken.
+
+Q: Yes I understand. Even though there are excuses, we would still feel uncomfortable. Then did you still enter the bar? Did you tell your friends came with you?
+A: Yes I still entered because I came with friends anyways and I did not want to let them disappointed. I did not talk about this with them cause I had no idea how they could react. If they had encountered the same thing, I might talk to them. But what if they were not? That's why I decided not to say.
+
+Q: Yes I understand. Then what did you do after you left the bar?
+A: I went back home right away and my friends went to other place cause they said they want to eat something.
+
+Q: Why did not you go together with them?
+A: I just felt not in the mood and I really want to be alone for a while.
+
+Q: Then what did you do when you get back home?
+A: I just lied on the bed and did not want to do anything. I would like to talk with someone but as I said, I don't know their reactions.
+
+Q: So you think talking to someone with similar experience would be helpful?
+A: Yea probably. Listening other's experience would helpful maybe as I could know I am not the only one who been through this.
+
+Q: Okay I understand. Thank you for your help.
 
 - Location 3: South Bank
 
@@ -123,56 +160,46 @@ A: She was so flurried. I thought she was about to cry.
 
 Greeting to each other, start up the conversation by asking permission if she would like to have a short chat/interview about female experiencing physical sexual harassment in entertainment places. She agreed to it as she was waiting for her friends to arrive and felt bored.
 
-1. What do you think is sexual harassment?
+Q: What do you think is sexual harassment?
+A: I think is sexually related behaviours that makes one feel uncomfortable or offended
 
-2. I think is sexually related behaviours that makes one feel uncomfortable or offended
+Q: Ya, definitely. So we know that there are the most common type - the physical sexual harassment, verbal sexual harassment and also the online sexual harassment. Today, I will like to focus on female experiencing physical sexual harassment. Have you witness people being sexual harassed? Can you tell me more about it?
+A: Actually I do, I have witness quite a lot in different places like on the street, public places and bars, clubs. Some are just a touch some are more severe. There is one case that I remembered quite clearly that there is this middle age uncle, pulling his private parts out and showing to a girls standing beside the wall waiting for bus. I was quite shocked because I have never seen cases like this ever in my life.
 
-3.. Ya, definitely. So we know that there are the most common type - the physical sexual harassment, verbal sexual harassment and also the online sexual harassment. Today, I will like to focus on female experiencing physical sexual harassment. Have you witness people being sexual harassed? Can you tell me more about it?
+Q:That is irritating, what is the girl's reaction and yours?
+A: I did not face this kind of situation before so I pretend that I did not see it and walk pass-by. I did not know what to do at the time and just let it go, but when I thought it again, I feel creepy and hope I will not face this kind  of situation.
 
-4. Actually I do, I have witness quite a lot in different places like on the street, public places and bars, clubs. Some are just a touch some are more severe. There is one case that I remembered quite clearly that there is this middle age uncle, pulling his private parts out and showing to a girls standing beside the wall waiting for bus. I was quite shocked because I have never seen cases like this ever in my life.
+Q: Well, then do you have similar experience that you feel okay to talk about?
+A: hmmm...I did not have experience of that particularly in public places but except in clubs? I don't know if it is considered to be sexual harassment to people but I felt it is to me. 
 
-5.That is irritating, what is the girl's reaction and yours?
+Q: Sure, anything you want to say, why is it so?
+A: Okay, the thing is if we talk about sexual harassment in other places, it might definitely be recognised as sexual harassment but in clubs, people thought this kind of thing would always happen and it is you enjoy it so you go there. 
 
-6. I did not face this kind of situation before so I pretend that I did not see it and walk pass-by. I did not know what to do at the time and just let it go, but when I thought it again, I feel creepy and hope I will not face this kind  of situation.
+Q: That is true, feel free to tell me more details
+A: Actually I went to club with my friends that day, but there is this man, I did not know him at all and I have never talk to him, when I turned around, he faced me and just put his arms on my waist without any words or eye contact. I was shocked and quite uncomfortable as I am actually okay with people hugging and do whatever intimate behaviours in that setting but I think you need to at least talk to each other and create those kind of atmosphere and things just happened smoothly.But my case, we did not have all this at all, okay maybe he thought people going into club were all don't care about it but actually some people are and I am here to have fun with my friends not anyone that not even have an eye contact. 
 
-7. Well, then do you have similar experience that you feel okay to talk about?
+Q: I see, how do you feel at the moment?
+A: I think it is a basic manner to talk to someone, get to know each other and you can both agree on that you can touch each other but this basic manner just disappeared in clubs. 
 
-8. hmmm...I did not have experience of that particularly in public places but except in clubs? I don't know if it is considered to be sexual harassment to people but I felt it is to me. 
+Q: I absolutely agreed with you. I personally feel that you need to come to an agreement, could be non verbally but at least have some signs then you can touch each other. Why do you think this kind of things happened?
+A: Sexual agitation? I don't know.
 
-9. Sure, anything you want to say, why is it so?
+Q: Then by having those unhappy experiences, what do you do to get rid of it if it happens again?
+A: Good question! I am still thinking about it too because I really enjoy going there with my friends. Probably, we should watch out for each other within my friends? 
 
-10. Okay, the thing is if we talk about sexual harassment in other places, it might definitely be recognised as sexual harassment but in clubs, people thought this kind of thing would always happen and it is you enjoy it so you go there. 
+Q: What about if it just happened?
+A: I really don't know, maybe complain to my friends and feel really offended, crying at home?
 
-11. That is true, feel free to tell me more details
+Q: Hahaha, you are funny...what do you think you will need at that point of time?
+A: I feel like I will need support from someone just to tell me that it is not my fault, it is his fault. I will feel more likely to talk about it with people that have same experienced as me?  
 
-12. Actually I went to club with my friends that day, but there is this man, I did not know him at all and I have never talk to him, when I turned around, he faced me and just put his arms on my waist without any words or eye contact. I was shocked and quite uncomfortable as I am actually okay with people hugging and do whatever intimate behaviours in that setting but I think you need to at least talk to each other and create those kind of atmosphere and things just happened smoothly.But my case, we did not have all this at all, okay maybe he thought people going into club were all don't care about it but actually some people are and I am here to have fun with my friends not anyone that not even have an eye contact. 
+Q: I understand that, it would be something like someone got a grade A and comforting you it is alright you did not get A.
+A: Perfectly what I mean! Let me think, perhaps a physical support like patting on my back or hug from someone that I trust with.
 
-13. I see, how do you feel at the moment?
+Q: I see. 
+A: I think it would be more helpful if I could express my experience with someone who experienced it before and offers me a physical comfort!
 
-14. I think it is a basic manner to talk to someone, get to know each other and you can both agree on that you can touch each other but this basic manner just disappeared in clubs. 
-
-15. I absolutely agreed with you. I personally feel that you need to come to an agreement, could be non verbally but at least have some signs then you can touch each other. Why do you think this kind of things happened?
-
-16. Sexual agitation? I don't know.
-
-17. Then by having those unhappy experiences, what do you do to get rid of it if it happens again?
-
-18. Good question! I am still thinking about it too because I really enjoy going there with my friends. Probably, we should watch out for each other within my friends? 
-
-19. What about if it just happened?
-20. I really don't know, maybe complain to my friends and feel really offended, crying at home?
-
-21. Hahaha, you are funny...what do you think you will need at that point of time?
-22. I feel like I will need support from someone just to tell me that it is not my fault, it is his fault. I will feel more likely to talk about it with people that have same experienced as me?  
-
-23. I understand that, it would be something like someone got a grade A and comforting you it is alright you did not get A.
-24. Perfectly what I mean! Let me think, perhaps a physical support like patting on my back or hug from someone that I trust with.
-
-25. I see. 
-
-26. I think it would be more helpful if I could express my experience with someone who experienced it before and offers me a physical comfort!
-
-27. Right! I think that is all for me. Thank you for your interest.
+Q: Right! I think that is all for me. Thank you for your interest.
 
 
 - Location 4: Fortitude Valley
