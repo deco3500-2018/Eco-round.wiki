@@ -5,7 +5,7 @@ During the next few weeks, our team would like to explore the domain of sexual h
 - Great Impact of sexual harassment
 - Sexual harassment would most likely happen in entertainment places
 
-3.How People Cope | Sexual Harassment and Assault Response & Education
+3. How People Cope | Sexual Harassment and Assault Response & Education
 (SHARE).(2018).Retrieved from
 https://sharecenter.yale.edu/information-about-sexual-misconduct/how-people-cope
 
