@@ -45,10 +45,14 @@ Regarding to this, the article mentions several coping strategies. First is that
 ### Statistics/ Reports
 
 1. Statistics about majority of women facing sexual harassment
-This statistic displays the share of the population who have experienced sexual violence within the last 12 months in Australia in 2005 and 2012, by gender. In 2005 about 1.6 percent of women experienced sexual violence in Australia in the last 12 months. Here we could see that women are among the majority of victims.
 ![statistic1](https://user-images.githubusercontent.com/42561134/45595410-ca018700-b99a-11e8-8d7c-b68aac0d2b68.png)
+This statistic displays the share of the population who have experienced sexual violence within the last 12 months in Australia in 2005 and 2012, by gender. In 2005 about 1.6 percent of women experienced sexual violence in Australia in the last 12 months. Here we could see that women are among the majority of victims.
+
+
 2. Statistics Entertainment place would be one of the biggest place that women experiencing sexual harassment
 https://www.drinkaware.co.uk/media/1813/drinkaware-1824s-report-v40_bars.pdf 
+![2](https://user-images.githubusercontent.com/42561134/45595445-7c394e80-b99b-11e8-808c-bbf36ea3ecba.png)
+This graph presents the locations where women reported having been sexually harassed in 2017. On a survey, 23 percent of female respondents reported having suffered from sexual harassment in a social environment.
 
 3. Statistic how physical comfort can reduce the negative feeling after experiencing sexual harassment
 
