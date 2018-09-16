@@ -47,6 +47,7 @@ Regarding to this, the article mentions several coping strategies. First is that
 1. Statistics about majority of women facing sexual harassment
 
 2. Statistics Entertainment place would be one of the biggest place that women experiencing sexual harassment
+https://www.drinkaware.co.uk/media/1813/drinkaware-1824s-report-v40_bars.pdf 
 
 3. Statistic how physical comfort can reduce the negative feeling after experiencing sexual harassment
 
