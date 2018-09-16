@@ -67,7 +67,7 @@ https://www.drinkaware.co.uk/media/1813/drinkaware-1824s-report-v40_bars.pdf
 
 [4] A large majority of 18-24s agree that being drunk is no excuse to behave inappropriately. 7 in 10 agree that being in crowded bars/clubs makes it difficult to prevent unwanted touching
 
-!(/Users/ruoxizhang/Desktop/Screen Shot 2018-09-17 at 1.45.00 AM.png)
+/Users/ruoxizhang/Desktop/Screen Shot 2018-09-17 at 1.45.00 AM.png
 
 3. Statistic how physical comfort can reduce the negative feeling after experiencing sexual harassment
 
