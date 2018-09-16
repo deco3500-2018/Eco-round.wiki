@@ -133,7 +133,7 @@ A: I think physical sexual harassment could cause actual harm and in spite of fe
 
 Q: Yes. Could I ask do you have any relating experience that you feel fine to talk about? 
 
-A: Ummm actually yes. It was not a big thing anyways. I remember once when I went to a bar with my friends. There was a lot of people and we need to wait for a few minutes to enter the bar. Then we stood at the front door. While we were waiting, some guys who seems drunken went out and one of them touched my buttocks. Those guys has gone cross not until I realized what happened.
+A: Ummm actually yes. It was not a big thing anyways. I remember once when I went to a bar with my friends. There was a lot of people and we need to wait for a few minutes to enter the bar. Then we stood at the front door. While we were waiting, some guys who seems drunken went out and one of them touched my breasts. Those guys has gone cross not until I realized what happened.
 
 Q: Oh I am sorry about that. So how did you react? Frozen and did nothing?
 
