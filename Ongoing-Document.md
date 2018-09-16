@@ -9,6 +9,10 @@ During the next few weeks, our team would like to explore the domain of sexual h
 (SHARE).(2018).Retrieved from
 https://sharecenter.yale.edu/information-about-sexual-misconduct/how-people-cope
 
+This article talks about the side effects of sexual harassment and the therapeutic strategies. It suggests that after being sexual assaulted, some victims would not talk their experience with their friends or family members and instead, they tend to minimize this experience and try to pretend as usual. However, the fact is that they become really sensitive and even some negligible things would trigger their hidden memory of  this bad experience. We realize that victims could suffer from insomnia and anorexia which can cause weight loss, low blood sugar, hair loss and chronic fatigue. Consequently, they could no longer concentrate on their work and feel like everything are out of their charge.
+
+Regarding to this, the article mentions several coping strategies. First is that a SHARE counsellor could support the victims to rebuild their confidence. Second, self-care strategies including doing physical activity and keeping a healthy diet could help. Third, it is important for victims to hold an optimistic attitude, encouraging themselves by saying "I am healing gradually." or " I am strong." Last, we should be patient to the restorative process as it takes time to recover in perspective of physical state, emotional state and psychological state.  
+
 - Existing Coping Design 
 
 ### Statistics/ Reports
