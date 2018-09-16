@@ -44,7 +44,8 @@ Regarding to this, the article mentions several coping strategies. First is that
 
 ### Statistics/ Reports
 
-1. Statistics have shown that women are among the most prevalence groups of victims and here are two evidences that we found.
+1. Statistics have shown that sexual harassment is getting severe nowadays and women are among the most prevalence groups of victims. Here are two evidences that we found.
+
 [1] Following statistic displays the number of people aged 18 years and over, who have experienced sexual harassment in the last 12 months categorized by sex in both 2012 and 2016. From the result we can see that females are among the majority of the victims and there was a significant increase in the proportion of both men and women who experienced sexual harassment between 2012 and 2016, which means sexual harassment is definitely a severe social phenomenon that worth our attention. 
 ![chart1](https://user-images.githubusercontent.com/42561134/45595814-10f27b00-b9a1-11e8-9517-f7c6ac4fa71a.png)
 
