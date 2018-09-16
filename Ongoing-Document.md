@@ -168,6 +168,38 @@ Q: Okay I understand. Thank you for your help.
 * Races: Austrialian  
 * What is she doing before interview: Relaxing on beach with friends
 
+Approaching her and trying to ask if she is willing to take a simple interview about female facing sexual harassment in entertainment place. 
+
+Q. What do you understand by sexual harassment?
+A.Doing something that is inappropriate to others, mainly sexually related
+Q.Cool. What are some of the common places that you have witness sexual harassment?
+A.Clubs and bars, especially those that you could dance inside and public places like bus stations, even restaurants. 
+Q.Wow, restaurants?
+A.Ya, I know. It’s very hard to imagine physical sexual harassment happening in such crowed place in restaurant.
+Q.Is it a case happening to you or someone else?
+A.It’s a lady around maybe 30 years old, I am not sure. There was this man, at first I thought they were together because they are sitting on the same table, but after he keep giving sexually related hand signs to the lady and the lady choose to ignore him and focus on her own stuff, I realised they seemed not know each other. 
+Q.That is really wired, because usually you won’t sit with someone you don’t know in restaurant
+A.Exactly, then the lady went off very quickly after finished eating
+Q.Do you have ever have experience sexual harassment? Where is it?
+A.Actually, I do see more cases in bars and club, probably the most number of times I saw physical harassment would be in bars and clubs. Usually are hot girls, I don’t really consider I am being sexually harassed there, perhaps I just don’t care about it. 
+Q.What do you mean?
+A.I find physical harassment would be something really severe, like something make you being insult or causing physical damage to your body. What I have experienced in entertainment place like that would be touching your waist, butt or rub your body on whatever things. I think it is normal in club and it’s like having fun. 
+Q.Then what do you considered as physical sexual harassment? Maybe something that have happened to you?
+A.Well, probably would be my previous boss, he always looking at my breast and trying to put his arm around my shoulder and pretend to be intentionally touch me, literally everywhere he could reach. 
+Q.That is really bad! You definitely got to change your job. You were saying that context to you is important. May I understand it as if this thing happened in clubs or bars you would not feel so much?
+A.Exactly it is what I mean, if it is at my work place, I expected people are respectful to each other but he did not. Also, he is my boss, pressure is on me. I can’t stand it. 
+Q.Then what did you do after that and have you tell anyone about it?
+A.Actually I am super angry and stared at him for a long second, he just ignored that and pretend nothing happened. Actually I tried to tell my boyfriend about it, but my boyfriend doesn’t really understand me and blamed on me
+Q.You must be really sad and full with grievances?
+A.Absolutely, I felt so bad and from then on, I don’t want to tell anyone about the experiencing to seek help actually. 
+Q.Then what did you do to overcome it?
+A.I just stay at home and listen to music and watch interesting movies, but I really hope my friends or my closest one could understand me and support me. 
+Q.What kind of support do you think could help you the best?
+A.I just need understanding, tolerance? It makes me feel like it was my fault but actually I did not do anything wrong.
+Q.Does it mean as long as someone understand you will be a comfort to you?
+A.Yes, definitely, I felt really lonely when my ex-boyfriend blamed me for that, I think I will need physical companion or something. I got go, my friends were waiting for me too long
+Of course, thank you so much to chat with you.
+
 2.Interviewee 2: 
 * Age：24 years old female
 * Races: Korean
