@@ -60,14 +60,14 @@ https://www.drinkaware.co.uk/media/1813/drinkaware-1824s-report-v40_bars.pdf
 ![2](https://user-images.githubusercontent.com/42561134/45595445-7c394e80-b99b-11e8-808c-bbf36ea3ecba.png)
 
 [2] When going out in pubs/bars/clubs, a large majority of women and over half of men think females are likely to be on the receiving end of inappropriate sexual behaviour
-![](/Users/ruoxizhang/Desktop/Screen Shot 2018-09-17 at 1.45.56 AM.png)
+![2](https://user-images.githubusercontent.com/42561175/45614208-0d97e600-baac-11e8-81e8-1e0918bdbf39.png)
 
 [3] Close to two-thirds of female respondents have personally experienced inappropriate sexual behaviour in pubs/bars/clubs – along with a quarter of males
-![](/Users/ruoxizhang/Desktop/Screen Shot 2018-09-17 at 1.48.45 AM.png)
+![3](https://user-images.githubusercontent.com/42561175/45614459-f0afe280-baac-11e8-8180-410bcf5a167b.png)
 
 [4] A large majority of 18-24s agree that being drunk is no excuse to behave inappropriately. 7 in 10 agree that being in crowded bars/clubs makes it difficult to prevent unwanted touching
 
-![](/Users/ruoxizhang/Desktop/Screen Shot 2018-09-17 at 1.45.00 AM.png)
+![4](https://user-images.githubusercontent.com/42561175/45614500-0e7d4780-baad-11e8-8053-f759fdfd2fd3.png)
 
 3. Statistic how physical comfort can reduce the negative feeling after experiencing sexual harassment
 
