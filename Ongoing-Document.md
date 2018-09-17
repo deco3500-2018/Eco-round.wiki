@@ -317,5 +317,5 @@ Q: Right! I think that is all for me. Thank you for your interest.
 - Edge Case
 
 ### FlowChart
-The flowing flowchart demonstrates both of the technology features and non-technology feature of our design as hug pillow.
-![flowchart](https://user-images.githubusercontent.com/42561134/45609340-160a0580-ba47-11e8-8371-f082d2d46fb2.jp)
+The flowing flowchart demonstrates both of the technology features and non-technology features of our design as hug pillow.
+![flowchart](https://user-images.githubusercontent.com/42561134/45609340-160a0580-ba47-11e8-8371-f082d2d46fb2.jpg)
