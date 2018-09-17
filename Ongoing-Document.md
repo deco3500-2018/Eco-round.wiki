@@ -89,8 +89,85 @@ We deployed our interviews by regions, including South Bank, West End, SunnyBank
 Regarding to the interview contents, we decided not to have exactly same questions since the way of chatting could be different depending on the emotional state and the conversation styles, but we would like to follow some general guidelines such as start from asking our interviewees with warm up questions such as what we are doing and what are their views about sexual harassment then to what was happening about their experience and then our main focus of their feelings afterwards, such as how they what do they think about what they have been through. More detailed questions would vary from different interviewees and their responses, however our main direction would be as described above. Here are a record of our interviews.
 
 **- Location 1: SunnyBank**
-1. 
-2.
+
+1. Interviewee 1:
+
+* Age: 27 years old female
+* Races: Chinese
+* Occupation: PHD student, part-time in Karaoke
+
+I went to sunnybank to have dinner and entertainment with my friends. My friends were in the karaoke, and I went out to breathe fresh air. At this time, I noticed a girl sitting on the chair at the front door of karaoke, and she was in the uniform of the karaoke. Obviously she works there. When I asked her for agreement of answering some questions about the sexual harassment, she agreed.
+
+Q: What do you think when you hear the work “sexual harassment”?
+
+A: It is usually happened between males and females, but evidently the victims are the females the most time.
+
+Q: Yes, some investigations report that the group of people who has the most probability on suffering sexual harassment is females. So have you experienced sexual harassment before, as one of females?
+
+A: Umm…..
+
+Q: Just speak out, it will help you recover, also gain supports from others.
+
+A: Okay. It was happening in the night. I walk through one box by reason that these guests desired to beers and ordered. When I recorded what they want on the paper, one guest near me touched my bottom. 
+Q: That’s really bad. Then what did you do, nothing, or chewed out him?
+
+A: I did nothing at that time. I felt I was violated, but I lost in thoughts without any reactions immediately. Until he put his hand down after 3 seconds, then I escaped the box as fast as possible. 
+
+Q: What did you think after you suffering sexual harassment？
+
+A: I can’t imagine it really happened to me, that is incredible and I felt so upset and shame at that time. And it impacted me on my live. I can’t focus on the study and work in the following days. The situation and details I will remember forever. 
+
+Q: I am sorry to remind you that. Did you have any reactions on that night?
+
+A: Of course I had, I can’t sleep for the whole night. I was so missing my boyfriend and imagine if he was there, he would comfort and support me. He even would give me a hug, clap my shoulder and say, ‘this is nothing’. 
+
+Q: Is that what you really need after the sexual harassment? 
+
+A: I think so, but only for me. 
+
+Q: Thanks for your cooperation and tell the experience. I know it is hard to say.
+
+2. Interviewee 2:
+
+* Age: Teenager
+* Races: Australian
+* Occupation: high school student
+
+A girl ordered a drink in sunnybank and waited for it. I came close to her and trying to communicate with her. She looks friendly and nice. Then she agreed to answer my questions and talk about her experience of sexual harassment.
+
+Q: What is your opinion of “sexual harassment”?
+
+A: It’s like a kind of bullying but on the sexual nature by the most people thoughts, primarily happened on females. In my sights, it should be the unexpected from the strangers.
+
+Q: So have you experienced sexual harassment before? 
+
+A: I am really sensitive with the human physical contacts, and I do hate strangers, especially the male strangers touch me in any time, any place and any situation. So any of them happens, I thought it sexual harassment. 
+
+Q: Emm.. I got your point. Could you please give an example of one your experience about sexual harassment?
+
+A: Ummm. Once I was waiting at the bus stop, a stranger male came over to me, standing next to me. He looked at me up and down, kept his eyes on my breast for a long time. Then he tried to talk with me, but I just ignored him.
+
+Q: Oh, that is really disaster for you. Did you have other reactions with that?
+
+A: No, he only said ‘hello’ to me and the bus coming. I went home directly. 
+
+Q: You said you met him at the bus stop, did he follow you getting on the bus?
+
+A: No, he was looking and walking around after I left.
+
+Q: Does it really impact your life afterwards?
+
+A: When I told my mum later, she was surprised and scared. She thought it dangerous if the man followed me home. Cause a remote narrow, less people road directs my home. Then I felt scared… and hard to sleep on that day. 
+
+Q: Then what did you do to help you sleep?
+
+A: I went to sleep with my mum, feeling comfortable and safe with my mum. 
+
+Q: Was it help you at that time?
+
+A: Yes, it’s useful.
+
+Q: That’s all. I learned a lot. Thank you a lot.
 
 **- Location 2: West End**
 
@@ -122,7 +199,6 @@ Q: What did she do then? Did she stay or she just leave?
 A: She left right away. She said that was really a bad night and she's gonna go home right away. 
 
 Then the interviewee left because someone asked her for help and our conversation ended there.
-
 
 2. Interviewee 2: 
 * Age: 25 years old female
