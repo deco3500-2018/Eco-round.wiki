@@ -30,7 +30,11 @@ In order to better understand the need of a particular group of women, We realis
 
 1. How do people think about sexual harassment in entertainment place
 
-2. Sexual harassment would most likely happen in entertainment places
+2. Sexual harassment would most likely happen in entertainment places such as bars, clubs. 
+“Blurred Lines?” Sexual Aggression and Barroom Culture*
+https://onlinelibrary-wiley-com.ezproxy.library.uq.edu.au/doi/full/10.1111/acer.12356
+
+
 
 3. How People Cope | Sexual Harassment and Assault Response & Education
 (SHARE).(2018).Retrieved from
