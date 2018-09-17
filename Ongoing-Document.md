@@ -303,6 +303,54 @@ Q: Right! I think that is all for me. Thank you for your interest.
 
 
 **- Location 4: Fortitude Valley**
+Interviewee 1: 
+* Age: 23 years old female
+* Races: Japanese  
+* What is she doing before the interview: Talking with a friend while walking.
+
+Approaching her and ask her if she is willing to conduct an interview regarding sexual harassment and introduce my background and the use of this interview. 
+
+Q. What do you understand by sexual harassment?
+A. Offended sexual behaviours which are not accepted by the participants.
+
+Q. Sounds right.  Where are the places you witness sexual harassments the most?
+
+A. Public and crowded areas like bus stations, metro stations without CCTV cameras or parks at night. I used to live in the SpringHill and had to walk through a park without lights as going home. These were lots of flowers in the corner of this park to memory a girl's death because of sexual violence.
+
+Q. That's so scary. How did ensure the security as you walking through this path?
+
+A. Usually, I chat with close friends via mobile phone as walking to home because they can immediately call the police once the chatting was disconnected without notifications. I believed that harasser will not conduct the crime to someone who is chatting with others. Sometimes, I call my boyfriend to come downstairs to pick me up.
+
+Q. That's an excellent idea. Thanks. I would adopt this habit. Have you ever experienced sexual harassment in bars or nightclubs?
+
+A. Yes. Of course. I only visited bars once with another girlfriend but had an awful experience. 
+
+Q. What exactly happened?
+
+A strange man approached us and sat intimately beside us without permission. He seemed a little bit drunk and spoke some unrespectful words. He kept asking for phone numbers after serval times of refuses and tried to put his hands around my shoulder. I escaped from this intimacy behaviour and escaped with my friend as pretend going to the bathroom.I was just curious about clubs and never expected something like this happened.
+
+Q. What did you feel or do after this sexual harassment?
+
+A. I disgust this kind of behaviour very much and felt offended. After I had arrived at the home, I started searching for the personal experience online regarding sexual harassment. I realised that most of the female being sexual harassment and I was not the unique one. Knowing other's story reduces the feeling of shame and felt being understood by others. Also, I did some research regarding coping strategies on sexual harassment and knew how to protect myself from sexual harassment. However, I will not visit bars anymore.
+
+Q. Wow. That's cool. I would like to know your coping strategies.
+
+A. Haha. Record my boyfriend's voice and play it as someone unfriendly approach me. The content can be something like " I am waiting for you outside and see you soon."
+
+Q. Did you tell anyone about your experience?
+A. I told some of my close friends. Some of them felt shocked but others felt it's not a big deal. They suggested me don't go to bars anymore and it's hard to prevent sexual harassment in this context. The male tended to think that women can accept this behaviour in bars.
+
+Q. If you are in the situation cannot talk with friends, what are the methods of making yourself feel better?
+A. Listening to music to calm down, running to release negative energy and exposure under sunshine to feeling the warmth. However, I really need to receive some advice from someone who had experience regarding sexual harassment and that makes me feel being accepted by this society.
+
+
+
+
+
+
+
+
+
 
 ### Observation
 
@@ -316,17 +364,4 @@ Q: Right! I think that is all for me. Thank you for your interest.
 
 ### FlowChart
 The flowing flowchart demonstrates both of the technology features and non-technology features of our design as hug pillow.
-
-For non-technological features, we would like to describe it in the aspects of texture, smell, color and shape. For
-- texture: we would like to choose a soft material in order to enhance user experience when using it.
-- smell: a pleasant and peaceful smell such as the smell of lavender would be applied as according to research and study, we found that nice smell would calm people down and influence their moods.
-- color: visual effect is very important. Thus, we would like to choose a gentle and placid color such as light purple as the main color of our design.
-- shape: we would like to make it in the shape of letter "J". Users could hold it with the downward curve on their necks to achieve the effect of someone is holding and hugging them.
-
-
-For technological features, our design would firstly detect the heart beats of users and then according to the results, different actions would take place respectively. 
-- For those with high heart beats, we believe they might experience something much severer than usual, so that vibration function would be triggered automatically in order to let uses get massaged and relaxed. They could also choose to listen others' experiences retrieved from our database. Note that they could only listen to the stories with same or higher order of severity than their own. Besides, they could listen to peaceful music as well.
-- For those with normal heart beats, we thought they would be normal users and even not be victims. Therefore, they would choose to use our functions including listen to music, vibration and warm hug, where the warm hug would be achieved by adding a heating function.
-- For those with low heart beats, we consider them as victims who have been through lower level of severity of sexual harassment. We would automatically play a gentle music first, and our heating function would start to work to give them a "warm hug". Here they could choose to listen to others' experiences with lower levels of severity compared to described as high heart beats users.
-
 ![flowchart](https://user-images.githubusercontent.com/42561134/45609340-160a0580-ba47-11e8-8371-f082d2d46fb2.jpg)
