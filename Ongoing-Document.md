@@ -316,4 +316,17 @@ Q: Right! I think that is all for me. Thank you for your interest.
 
 ### FlowChart
 The flowing flowchart demonstrates both of the technology features and non-technology features of our design as hug pillow.
+
+For non-technological features, we would like to describe it in the aspects of texture, smell, color and shape. For
+- texture: we would like to choose a soft material in order to enhance user experience when using it.
+- smell: a pleasant and peaceful smell such as the smell of lavender would be applied as according to research and study, we found that nice smell would calm people down and influence their moods.
+- color: visual effect is very important. Thus, we would like to choose a gentle and placid color such as light purple as the main color of our design.
+- shape: we would like to make it in the shape of letter "J". Users could hold it with the downward curve on their necks to achieve the effect of someone is holding and hugging them.
+
+
+For technological features, our design would firstly detect the heart beats of users and then according to the results, different actions would take place respectively. 
+- For those with high heart beats, we believe they might experience something much severer than usual, so that vibration function would be triggered automatically in order to let uses get massaged and relaxed. They could also choose to listen others' experiences retrieved from our database. Note that they could only listen to the stories with same or higher order of severity than their own. Besides, they could listen to peaceful music as well.
+- For those with normal heart beats, we thought they would be normal users and even not be victims. Therefore, they would choose to use our functions including listen to music, vibration and warm hug, where the warm hug would be achieved by adding a heating function.
+- For those with low heart beats, we consider them as victims who have been through lower level of severity of sexual harassment. We would automatically play a gentle music first, and our heating function would start to work to give them a "warm hug". Here they could choose to listen to others' experiences with lower levels of severity compared to described as high heart beats users.
+
 ![flowchart](https://user-images.githubusercontent.com/42561134/45609340-160a0580-ba47-11e8-8371-f082d2d46fb2.jpg)
