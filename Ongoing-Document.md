@@ -347,6 +347,46 @@ A. I told some of my close friends. Some of them felt shocked but others felt it
 Q. If you are in the situation cannot talk with friends, what are the methods of making yourself feel better?
 A. Listening to music to calm down, running to release negative energy and exposure under sunshine to feeling the warmth. However, I really need to receive some advice from someone who had experience regarding sexual harassment and that makes me feel being accepted by this society.
 
+.Interviewee 2: 
+* Age: 30 years old female
+* Races: Persian  
+* What is she doing before the interview:  She was sitting on a bench and playing smartphones. It seems she is waiting for someone.
+
+I sat beside her first and then did a brief self-introduction of my name, what the interview is about and how it gonna be used. And then ask her permission of conducting an interview regarding sexual harassment.
+
+Q. How do you define sexual harassment?
+A. Physical touch or verbal offence.
+
+Q. Well. Where are the places you witness sexual harassments the most?
+
+A. I am working actually. From my experience, workplace sexual harassment is really common. Especially in my country, Iran, beautiful young women have been sexually harassed frequently for promotion or payment. 
+
+Q. How about other places like public transport or bars?
+A. In terms of public transport, the male is separated from women. It means women don't share the same carriage with men and so it doesn't exist sexual harassment in the public transport. Also, we don't have bars or nightclubs because Iran is a Muslim country and alcohol is not allowed.
+
+Q. This surprises me. Does it mean the male cannot meet the female in other places?
+A. No. We hold private parties and only trusted friends can participate. Women don't wear scarf indoor when they are with family or attend a friend's party
+
+A. Have you attended bars in Australia?
+Q. No. We have our own community and hold the party inside the community. 
+
+A. What do you think women being sexually harassed?
+Q. Of course. I feel sorry for them and hope they can gain more support and understanding from the society. Also, I think the nature of sexual harassment is gender equality and if women have the same rights as men do, the possibility of women experiences sexual misconduct in the workplace will be much lower.
+
+A. I agree. Could you specify the how to give these victims supports or comforts?
+Nothing is better than listening quietly and understand them by heart. It's kind of sams as a broken relationship with a boyfriend. Women just needed to get someone to talk, cry and release this neagtive energy. Giving them a hug, call them out go shopping and attend friend's parties. By the time, they will recover from this hurt.
+
+
+Q. Have any of your friends pour out her heart in front of you because of experiencing sexual harassment?
+
+A. Yes. One of my best friends felt desperate for experiencing sexual misconduct. She was so pretty and nice girl. She worked as the receptionist of a hotel. Once her manager asked her as his girlfriend but she refused. The manager said "if you refuse to be as my girlfriend, I would tell every co-worker you are my girlfriend. Others would think you as women without self-esteem. Now you have two choices, being my girlfriend or quit this job." And then my friend quit this job and lost a good amount of payment.
+
+Q. That's horrible. I hope she could ask for help from somewhere.
+
+A.Yep. I really want a system in each workplace which allows victims of sexual harassment can report misconduct behaviour of coworkers or supervisors without being resigned from the working position.
+
+
+
 
 
 
