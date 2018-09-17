@@ -303,8 +303,6 @@ Q: Right! I think that is all for me. Thank you for your interest.
 
 
 **- Location 4: Fortitude Valley**
-1. 
-2.
 
 ### Observation
 
