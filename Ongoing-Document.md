@@ -88,11 +88,11 @@ We deployed our interviews by regions, including South Bank, West End, SunnyBank
 
 Regarding to the interview contents, we decided not to have exactly same questions since the way of chatting could be different depending on the emotional state and the conversation styles, but we would like to follow some general guidelines such as start from asking our interviewees with warm up questions such as what we are doing and what are their views about sexual harassment then to what was happening about their experience and then our main focus of their feelings afterwards, such as how they what do they think about what they have been through. More detailed questions would vary from different interviewees and their responses, however our main direction would be as described above. Here are a record of our interviews.
 
-- Location 1: SunnyBank
+**- Location 1: SunnyBank**
 1. 
 2.
 
-- Location 2: West End
+**- Location 2: West End**
 
 1. Interviewee 1: 
 * Age: 23 years old female
@@ -173,7 +173,7 @@ A: Yea probably. Listening other's experience would helpful maybe as I could kno
 
 Q: Okay I understand. Thank you for your help.
 
-- Location 3: South Bank
+**- Location 3: South Bank**
 
 1.Interviewee 1: 
 * Age: 27 years old female
@@ -274,7 +274,7 @@ A: I think it would be more helpful if I could express my experience with someon
 Q: Right! I think that is all for me. Thank you for your interest.
 
 
-- Location 4: Fortitude Valley
+**- Location 4: Fortitude Valley**
 1. 
 2.
 
