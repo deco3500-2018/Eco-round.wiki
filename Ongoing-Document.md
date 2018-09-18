@@ -85,6 +85,9 @@ https://www.drinkaware.co.uk/media/1813/drinkaware-1824s-report-v40_bars.pdf
 ![4](https://user-images.githubusercontent.com/42561175/45614500-0e7d4780-baad-11e8-8053-f759fdfd2fd3.png)
 
 3. Statistic how physical hugs or cuddles reduce the negative emotions and physical illness.
+Retrieve from 
+Fun facts about hugging https://sites.psu.edu/siowfa15/2015/09/18/the-benefits-of-hugging/
+The Benefits of hugging https://articles.mercola.com/sites/articles/archive/2014/02/06/hugging.aspx
 
 A intimate hug stimulates the nervous system effectively; therefore, combats anxiety, reduces the feelings of loneliness, increase self-esteem, defuses tension and enhances appreciation.
  
@@ -93,6 +96,8 @@ A intimate hug stimulates the nervous system effectively; therefore, combats anx
 [2] A 10-second hug a day can lead to biochemical and physiological reactions in your body that can significantly improve your health.
 
 [3] Psychotherapist Virginia Satir also famously said: "We need 4 hugs for survival. We need 8 hugs a day for maintenance. We need 12 hugs a day for growth."
+
+[4] Researchers at the University of North Carolina, Chapel Hill,  took the time to study the effects of hugs and personal touching. In the study, they got 50 long term couples to hold hands and hug while another group of 85 people rested quietly without their partners. The results of the experiment showed that participants who didn’t have any contact with their partners developed a quicker heart beat of 10 beats per minute compared to the five beats per minute among those who got to hug their partners during the trials. 
 
 4. Statistic how sharing and caring is helpful in helping women to cope with after experiencing sexual harassment.
 
