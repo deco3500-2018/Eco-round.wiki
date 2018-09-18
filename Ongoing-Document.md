@@ -29,6 +29,11 @@ In order to better understand the need of a particular group of women, We realis
 ### Academic papers
 
 1. How do people think about sexual harassment in entertainment place
+Sexual violence in pubs and clubs: just  normal night out?
+http://theconversation.com/sexual-violence-in-pubs-and-clubs-just-a-normal-night-out-25156
+
+According to this paper, unwanted sexual behaviour is becoming part of a night out for the female.
+
 
 2. Sexual harassment would most likely happen in entertainment places such as bars, clubs. 
 “Blurred Lines?” Sexual Aggression and Barroom Culture*
