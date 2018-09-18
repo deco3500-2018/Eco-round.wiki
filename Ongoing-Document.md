@@ -86,12 +86,15 @@ https://www.drinkaware.co.uk/media/1813/drinkaware-1824s-report-v40_bars.pdf
 
 3. Statistic how physical hugs or cuddles reduce the negative emotions and physical illness.
 
-A intimate hug stimulates the nervous system effectively; therefore, combats anxiety, reduces the feelings of loneliness, increase self-esteem, defuses tension and enhances appreciation. 
+A intimate hug stimulates the nervous system effectively; therefore, combats anxiety, reduces the feelings of loneliness, increase self-esteem, defuses tension and enhances appreciation.
+ 
 [1] A 20-second hug reduces the harmful physical effects of stress, including its impact on your blood pressure and heart rate. 
+
 [2] A 10-second hug a day can lead to biochemical and physiological reactions in your body that can significantly improve your health. According to one study, this includes:
 
-[3] Psychotherapist Virginia Satir also famously said: "We need 4 hugs for survival. We need 8 hugs a day for maintenance. We need 12 hugs a day for growth."
+/Users/qianqianwang/Desktop/Screen Shot 2018-09-18 at 6.05.24 pm.png
 
+[3] Psychotherapist Virginia Satir also famously said: "We need 4 hugs for survival. We need 8 hugs a day for maintenance. We need 12 hugs a day for growth."
 
 4. Statistic how sharing and caring is helpful in helping women to cope with after experiencing sexual harassment.
 
