@@ -84,7 +84,10 @@ https://www.drinkaware.co.uk/media/1813/drinkaware-1824s-report-v40_bars.pdf
 
 ![4](https://user-images.githubusercontent.com/42561175/45614500-0e7d4780-baad-11e8-8053-f759fdfd2fd3.png)
 
-3. Statistic how physical comfort can reduce the negative feeling after experiencing sexual harassment
+3. Statistic how physical hugs or cuddles reduce the negative emotions and physical illness.
+
+A intimate hug stimulates the nervous system effectively; therefore, combats anxiety, reduces the feelings of loneliness, increase self-esteem, defuses tension and enhances appreciation. A 20-second hug reduces the harmful physical effects of stress, including its impact on your blood pressure and heart rate. A 10-second hug a day may fight infections, boost your immune system, ease depression and lessen fatigue.
+
 
 4. Statistic how sharing and caring is helpful in helping women to cope with after experiencing sexual harassment.
 
