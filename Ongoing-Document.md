@@ -90,9 +90,7 @@ A intimate hug stimulates the nervous system effectively; therefore, combats anx
  
 [1] A 20-second hug reduces the harmful physical effects of stress, including its impact on your blood pressure and heart rate. 
 
-[2] A 10-second hug a day can lead to biochemical and physiological reactions in your body that can significantly improve your health. According to one study, this includes:
-
-/Users/qianqianwang/Desktop/Screen Shot 2018-09-18 at 6.05.24 pm.png
+[2] A 10-second hug a day can lead to biochemical and physiological reactions in your body that can significantly improve your health.
 
 [3] Psychotherapist Virginia Satir also famously said: "We need 4 hugs for survival. We need 8 hugs a day for maintenance. We need 12 hugs a day for growth."
 
