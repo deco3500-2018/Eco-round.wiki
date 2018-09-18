@@ -525,6 +525,25 @@ We would like to achieve this by firstly, it could provide physical comfort then
 ### StoryBoard
 
 - Common Use
+
+Heart beat Normal
+
+Wendy has insomnia with the stress, so she usually cannot sleep for the whole night. Once she got this “hug pillow”, she thought his insomnia was eased. The pillow is soft and the smell makes her calm down. It also detects her heart beat but nothing went wrong. Then the heater worked for giving a warm hug / the pillow vibrated in a comfort frequent / played the ease and peaceful music to her. These features are really helpful and she gets the good sleep using the ‘hug pillow’.
+
+(pic here)
+
+Heart beat Low
+
+Shirley was touched by a stranger in the club when she was waiting for her friends. She even doesn’t know who the man is, but the man touched her bottom and said some ungraceful word to her. She felt so upset and sad. When she lied on the bed and cuddled the ‘Hug Pillow’, the detector inside the pillow discovered her low heart beat and started to play music automatically. At the same time, heater prepared for the warm hug for her. She was interested in does other people or peers also experienced sexual harassment before like her. It led her to listen the experience from others, then she noticed there are some people touching by strangers in the clubs as well. This is not an unusual situation. She still wanted to listen more serious experience, but the system doesn’t allow her to do. She can do nothing other than listen the lower levels stories or listen to the music.
+
+(pic here)
+
+Heart beat High
+
+Susan suffered sexual harassment in fortitude valley, and she felt so angry after that. She tossed and turned restlessly in bed. She felt more and more furious and her heart beat increased. Then the technology of the pillow detected that and started to vibrate relievely to help relax and get massaged, as well as heated for the ‘warm’ hug. After a while, she got a little peace inside, then she wanted to know she is not the only one who suffered the sexual harassment in the world, so she chose to hear serious experience from other victims. There is a story who hurt in sexual harassment and finally suicided. She became comfort and thought it not such trouble. Next, she played the music and sleeped soon.
+
+(pic here)
+
 - Edge Case
 
 ### FlowChart
