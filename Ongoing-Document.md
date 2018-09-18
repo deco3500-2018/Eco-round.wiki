@@ -51,7 +51,11 @@ This article talks about the side effects of sexual harassment and the therapeut
 
 Regarding to this, the article mentions several coping strategies. First is that a SHARE counsellor could support the victims to rebuild their confidence. Second, self-care strategies including doing physical activity and keeping a healthy diet could help. Third, it is important for victims to hold an optimistic attitude, encouraging themselves by saying "I am healing gradually." or " I am strong." Last, we should be patient to the restorative process as it takes time to recover in perspective of physical state, emotional state and psychological state.  
 
-4. Existing Coping Design 
+4. Protibadi: A platform for fighting sexual harassment in urban Bangladesh. Retrieved from
+https://dl-acm-org.ezproxy.library.uq.edu.au/citation.cfm?doid=2556288.2557376
+
+The article demonstrates a web and mobile phone based application called ‘Protibadi’, aiming to report, map, and share women’s stories about sexual harassment in public places. This is under the background of public sexual harassment has emerged as a large and growing concern. The study also reports that the victim getting help from the spot, reaching their friends, and sharing experience are crucial. The features of ‘Protibadi’ satisfy their needs, such as the victims can seek help in any time any place if their feel uncomfortable. This article shows how technologies important to help the victims in the wide range, with the ubiquitous usage of mobile phones. Then the users are able to access technologies simply. Its success will let us think a lot of the effort of technologies an
+
 
 ### Statistics/ Reports
 
@@ -84,6 +88,17 @@ https://www.drinkaware.co.uk/media/1813/drinkaware-1824s-report-v40_bars.pdf
 
 4. Statistic how sharing and caring is helpful in helping women to cope with after experiencing sexual harassment.
 
+[1] Respondents who said they had been sexually harassed in the workplace in the last five years (n=420) were asked whether or not they made a formal report or complaint. Only one in five (20%) of those respondents indicated that they had made a formal report or complaint, a small increase since 2008 (16%) but much lower than in 2003 (32%). It is an ongoing concern that the majority of people who are sexually harassed in the workplace do not formally report the harassment. Formal reports and complaints were slightly more common amongst women (22%) than men (17%), similar to in 2008 (19% of women, 9% of men). 
+
+
+
+[2] Almost half (45%) of respondents who made a formal report or complaint indicated that the sexual harassment stopped after taking such action, indicating that reporting can be an effective way to stop sexual harassment. Rates were almost identical for women (27/59) and men (11/26). One in five (20%) said there were no consequences for them as a result of reporting or making a complaint about sexual harassment. Men (7/26) were more likely than women (7/59) to indicate that there had been no consequences for them of reporting or making a complaint. Nearly one-third (29%) of respondents who made a formal report or complaint said they experienced negative consequences as a result of reporting or making a complaint about sexual harassment in the workplace. These consequences included being transferred to another location, changes in shifts, resignation, dismissal, demotion, being disciplined, victimisation, being ostracised or ignored by colleagues, being labelled a trouble-maker and other negative consequences. 
+
+
+
+
+
+
 ### Interview
 
 Since academic papers and statistics shown that physical sexual harassment cases are more prevalent in entertainment place, we would like to conduct interviews with females that might have experienced or potential victims experiencing physical sexual harassment in entertainment places, to find out what do they think about physical sexual harassment in those places.  
@@ -100,8 +115,84 @@ We deployed our interviews by regions, including South Bank, West End, SunnyBank
 Regarding to the interview contents, we decided not to have exactly same questions since the way of chatting could be different depending on the emotional state and the conversation styles, but we would like to follow some general guidelines such as start from asking our interviewees with warm up questions such as what we are doing and what are their views about sexual harassment then to what was happening about their experience and then our main focus of their feelings afterwards, such as how they what do they think about what they have been through. More detailed questions would vary from different interviewees and their responses, however our main direction would be as described above. Here are a record of our interviews.
 
 **- Location 1: SunnyBank**
-1. 
-2.
+
+1. Interviewee 1:
+* Age: 27 years old female
+* Races: Chinese
+* Occupation: PHD student, part-time in Karaoke
+
+I went to sunnybank to have dinner and entertainment with my friends. My friends were in the karaoke, and I went out to breathe fresh air. At this time, I noticed a girl sitting on the chair at the front door of karaoke, and she was in the uniform of the karaoke. Obviously she works there. When I asked her for agreement of answering some questions about the sexual harassment, she agreed.
+
+Q: What do you think when you hear the work “sexual harassment”?
+
+A: It is usually happened between males and females, but evidently the victims are the females the most time.
+
+Q: Yes, some investigations report that the group of people who has the most probability on suffering sexual harassment is females. So have you experienced sexual harassment before, as one of females?
+
+A: Umm…..
+
+Q: Just speak out, it will help you recover, also gain supports from others.
+
+A: Okay. It was happening in the night. I walk through one box by reason that these guests desired to beers and ordered. When I recorded what they want on the paper, one guest near me touched my bottom. 
+Q: That’s really bad. Then what did you do, nothing, or chewed out him?
+
+A: I did nothing at that time. I felt I was violated, but I lost in thoughts without any reactions immediately. Until he put his hand down after 3 seconds, then I escaped the box as fast as possible. 
+
+Q: What did you think after you suffering sexual harassment？
+
+A: I can’t imagine it really happened to me, that is incredible and I felt so upset and shame at that time. And it impacted me on my live. I can’t focus on the study and work in the following days. The situation and details I will remember forever. 
+
+Q: I am sorry to remind you that. Did you have any reactions on that night?
+
+A: Of course I had, I can’t sleep for the whole night. I was so missing my boyfriend and imagine if he was there, he would comfort and support me. He even would give me a hug, clap my shoulder and say, ‘this is nothing’. 
+
+Q: Is that what you really need after the sexual harassment? 
+
+A: I think so, but only for me. 
+
+Q: Thanks for your cooperation and tell the experience. I know it is hard to say.
+
+2. Interviewee 2:
+
+* Age: Teenager
+* Races: Australian
+* Occupation: high school student
+
+A girl ordered a drink in sunnybank and waited for it. I came close to her and trying to communicate with her. She looks friendly and nice. Then she agreed to answer my questions and talk about her experience of sexual harassment.
+
+Q: What is your opinion of “sexual harassment”?
+
+A: It’s like a kind of bullying but on the sexual nature by the most people thoughts, primarily happened on females. In my sights, it should be the unexpected from the strangers.
+
+Q: So have you experienced sexual harassment before? 
+
+A: I am really sensitive with the human physical contacts, and I do hate strangers, especially the male strangers touch me in any time, any place and any situation. So any of them happens, I thought it sexual harassment. 
+
+Q: Emm.. I got your point. Could you please give an example of one your experience about sexual harassment?
+
+A: Ummm. Once I was waiting at the bus stop, a stranger male came over to me, standing next to me. He looked at me up and down, kept his eyes on my breast for a long time. Then he tried to talk with me, but I just ignored him.
+
+Q: Oh, that is really disaster for you. Did you have other reactions with that?
+
+A: No, he only said ‘hello’ to me and the bus coming. I went home directly. 
+
+Q: You said you met him at the bus stop, did he follow you getting on the bus?
+
+A: No, he was looking and walking around after I left.
+
+Q: Does it really impact your life afterwards?
+
+A: When I told my mum later, she was surprised and scared. She thought it dangerous if the man followed me home. Cause a remote narrow, less people road directs my home. Then I felt scared… and hard to sleep on that day. 
+
+Q: Then what did you do to help you sleep?
+
+A: I went to sleep with my mum, feeling comfortable and safe with my mum. 
+
+Q: Was it help you at that time?
+
+A: Yes, it’s useful.
+
+Q: That’s all. I learned a lot. Thank you a lot.
 
 **- Location 2: West End**
 
