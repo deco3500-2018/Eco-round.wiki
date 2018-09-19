@@ -103,11 +103,12 @@ A intimate hug stimulates the nervous system effectively; therefore, combats anx
 
 [1] Respondents who said they had been sexually harassed in the workplace in the last five years (n=420) were asked whether or not they made a formal report or complaint. Only one in five (20%) of those respondents indicated that they had made a formal report or complaint, a small increase since 2008 (16%) but much lower than in 2003 (32%). It is an ongoing concern that the majority of people who are sexually harassed in the workplace do not formally report the harassment. Formal reports and complaints were slightly more common amongst women (22%) than men (17%), similar to in 2008 (19% of women, 9% of men). 
 
+![figure1](https://user-images.githubusercontent.com/42561176/45723387-6377a580-bbf4-11e8-890c-dc6751ddf459.png)
 
 
 [2] Almost half (45%) of respondents who made a formal report or complaint indicated that the sexual harassment stopped after taking such action, indicating that reporting can be an effective way to stop sexual harassment. Rates were almost identical for women (27/59) and men (11/26). One in five (20%) said there were no consequences for them as a result of reporting or making a complaint about sexual harassment. Men (7/26) were more likely than women (7/59) to indicate that there had been no consequences for them of reporting or making a complaint. Nearly one-third (29%) of respondents who made a formal report or complaint said they experienced negative consequences as a result of reporting or making a complaint about sexual harassment in the workplace. These consequences included being transferred to another location, changes in shifts, resignation, dismissal, demotion, being disciplined, victimisation, being ostracised or ignored by colleagues, being labelled a trouble-maker and other negative consequences. 
 
-
+![figure2](https://user-images.githubusercontent.com/42561176/45723388-64103c00-bbf4-11e8-8c6a-27410fb53340.png)
 
 
 
@@ -530,19 +531,20 @@ Heart beat Normal
 
 Wendy has insomnia with the stress, so she usually cannot sleep for the whole night. Once she got this “hug pillow”, she thought his insomnia was eased. The pillow is soft and the smell makes her calm down. It also detects her heart beat but nothing went wrong. Then the heater worked for giving a warm hug / the pillow vibrated in a comfort frequent / played the ease and peaceful music to her. These features are really helpful and she gets the good sleep using the ‘hug pillow’.
 
-(pic here)
+![normal](https://user-images.githubusercontent.com/42561176/45723390-64103c00-bbf4-11e8-80b0-84e50eb7bcb0.jpg)
 
 Heart beat Low
 
 Shirley was touched by a stranger in the club when she was waiting for her friends. She even doesn’t know who the man is, but the man touched her bottom and said some ungraceful word to her. She felt so upset and sad. When she lied on the bed and cuddled the ‘Hug Pillow’, the detector inside the pillow discovered her low heart beat and started to play music automatically. At the same time, heater prepared for the warm hug for her. She was interested in does other people or peers also experienced sexual harassment before like her. It led her to listen the experience from others, then she noticed there are some people touching by strangers in the clubs as well. This is not an unusual situation. She still wanted to listen more serious experience, but the system doesn’t allow her to do. She can do nothing other than listen the lower levels stories or listen to the music.
 
-(pic here)
+![low](https://user-images.githubusercontent.com/42561176/45723389-64103c00-bbf4-11e8-9807-b948d99ef9b7.jpg)
+
 
 Heart beat High
 
 Susan suffered sexual harassment in fortitude valley, and she felt so angry after that. She tossed and turned restlessly in bed. She felt more and more furious and her heart beat increased. Then the technology of the pillow detected that and started to vibrate relievely to help relax and get massaged, as well as heated for the ‘warm’ hug. After a while, she got a little peace inside, then she wanted to know she is not the only one who suffered the sexual harassment in the world, so she chose to hear serious experience from other victims. There is a story who hurt in sexual harassment and finally suicided. She became comfort and thought it not such trouble. Next, she played the music and sleeped soon.
 
-(pic here)
+![high](https://user-images.githubusercontent.com/42561176/45723391-64103c00-bbf4-11e8-822b-917040f5a289.jpg)
 
 - Edge Case
 
