@@ -552,7 +552,7 @@ Nightmare
 
 Sylvan often had nightmares and were trapped in the virtual world. Oversleeping and nightmares made her feel fatigue in the day. Her co-coworker heard this and highly recommend her the 'Hug Pillow'. She bought one for herself and hug it while sleeping. When she dreamed something really scary and heart-beat becomes fast, the "Hug Pillow' detected it and started to vibrate & massage her body gently. This vibration pulled her out the nightmare and had a good sleep.
 
-(pic here)
+![](/Users/qianqianwang/Desktop/Screen Shot 2018-09-19 at 5.48.41 pm.png)
 
 
 
