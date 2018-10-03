@@ -27,13 +27,12 @@
 - Preparation
 prepare questions, why those questions, what you are testing by asking questions.
 
-- During
+- During (Dorothy)
 
 Observation
 
 - After
 
-Fill survey
 
 ## Evaluation Analysis
 
