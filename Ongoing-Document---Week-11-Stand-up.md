@@ -5,9 +5,19 @@
 "background" 
 
 
-## Research On Materials used for prototype   (Ingrid)
-
-
+## Research On Different Form used for prototype   (Ingrid)
+### Different Form 1 - Makey Makey
+#### How can we use this ?
+#### Strength
+#### Limitation
+### Different Form 2 - Arduino
+#### How can we use this ?
+#### Strength
+#### Limitation
+### Different Form 3 - ??? (research one more what we could use)
+#### How can we use this ?
+#### Strength
+#### Limitation
 
 ## Usage of Arduino (Hayley)
 
@@ -30,4 +40,3 @@ Fill survey
 results screenshot, analyse results
 
 ## Future Improvement
-
