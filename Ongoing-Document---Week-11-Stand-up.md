@@ -1,12 +1,17 @@
 # Stand Up 2	
 
-## The Concept
+## The Concept (Dorothy)
 
-## Research On Materials used for prototype
+"background" 
 
-## Usage of Arduino
 
-## The Testing Approach 
+## Research On Materials used for prototype   (Ingrid)
+
+
+
+## Usage of Arduino (Hayley)
+
+## The Testing Approach  (Rossie)
 ### The Purpose
 ### Process
 - Preparation
