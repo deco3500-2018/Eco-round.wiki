@@ -26,16 +26,36 @@ For technological features, there is a sensory inside the pillow to monitor hear
 #### Strength
 #### Limitation
 
-## Usage of Arduino 
+## Usage of Arduino (Hayley)
 ### Description
 Based on the research of various prototype techniques mentioned above, our group decided to use Arduino to implement the first round of prototype. As dissected in the workflow diagram from the last stand up as well as the concept section in the beginning, basically we need to achieve three main functions including heart beat detecting, vibration, sound effect and heating. For this round of prototype, we would like to include heart beat detecting and vibration as detecting users' heart beat is the starting point and vibration is a powerful way to comfort users.
 
 ### Heart beat detecting
 - Description
-- Device Illustration
-- Corresponding Code
-- Testing Results
+We implemented this function by connecting the pulse sensor to Arduino. The following image is the sensor that we use.
+![Pulse sensor](https://user-images.githubusercontent.com/42561134/46571135-431f4900-c95f-11e8-9a70-68a61492d5bd.JPG)
 
+- Device Connection
+"S" on pulse sensor connect to "A0" on Arduino;
+"+" on pulse sensor connect to "5V" on Arduino;
+"-" on pulse sensor connect to "GND" on Arduino.
+![2]((https://user-images.githubusercontent.com/42561134/46571154-a7420d00-c95f-11e8-8b1c-61eb27c49832.JPG))
+![1](https://user-images.githubusercontent.com/42561134/46571153-a5784980-c95f-11e8-94ee-edc115f65c2c.JPG)
+
+- Corresponding Code
+![code](https://user-images.githubusercontent.com/42561134/46571164-cb9de980-c95f-11e8-8aad-aa6989c48472.png)
+
+- Testing Results
+After it was launched, by using the serial plotter, there appeared a relatively steady line.
+![r1](https://user-images.githubusercontent.com/42561134/46571182-0e5fc180-c960-11e8-9308-c7a1cfa60c58.png)
+And by using serial monitor, the results showed like the following.
+![r11](https://user-images.githubusercontent.com/42561134/46571194-30594400-c960-11e8-8aca-118579b9e55c.png)
+
+When putting our finger on the sensor, by viewing through serial plotter and monitor, we received the following results.
+![r2](https://user-images.githubusercontent.com/42561134/46571208-68f91d80-c960-11e8-9074-54e109c997c5.png)
+![r22](https://user-images.githubusercontent.com/42561134/46571209-6ac2e100-c960-11e8-91f9-f87de71742b6.png)
+
+* A short video for better illustration: https://www.youtube.com/watch?v=LdNGqE3xEb
 ### Vibration
 - Description
 - Device Illustration
