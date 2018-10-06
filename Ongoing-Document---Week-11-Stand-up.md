@@ -40,7 +40,9 @@ We implemented this function by connecting the pulse sensor to Arduino. The foll
 - Device Connection
 
 "S" on pulse sensor connect to "A0" on Arduino;
+
 "+" on pulse sensor connect to "5V" on Arduino;
+
 "-" on pulse sensor connect to "GND" on Arduino.
 
 ![connect](https://user-images.githubusercontent.com/42561134/46571302-ff7a0e80-c961-11e8-82d5-fda77565a794.JPG)
@@ -66,7 +68,7 @@ When putting our finger on the sensor, by viewing through serial plotter and mon
 ![r2](https://user-images.githubusercontent.com/42561134/46571208-68f91d80-c960-11e8-9074-54e109c997c5.png)
 ![r22](https://user-images.githubusercontent.com/42561134/46571209-6ac2e100-c960-11e8-91f9-f87de71742b6.png)
 
-Note: A short video for better illustration: https://www.youtube.com/watch?v=LdNGqE3xEb
+Note: A short video for better illustration: https://www.youtube.com/watch?v=LdNGqE3xEb4
 
 ### Vibration
 - Description
