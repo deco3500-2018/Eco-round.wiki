@@ -1,6 +1,6 @@
 # Stand Up 2	
 
-## The Concept (Dorothy)
+## The Concept 
 
 Based on the previous work (including researches, discussions, and interviews) we have done, our group aim to help the victims to cope with the negative effects by the physical sexual harassment. The researches state that the sexual harassment happened on females in a high rate, as well as it happened mostly in the entertainment places. Hence, we narrowed down the target audience to females who experienced physical sexual harassment in entertainment places. 
 
@@ -26,7 +26,8 @@ For technological features, there is a sensory inside the pillow to monitor hear
 #### Strength
 #### Limitation
 
-## Usage of Arduino (Hayley)
+## Usage of Arduino 
+Based on the research of various prototype techniques mentioned above, our group decided to use Arduino to implement the first round of prototype. As dissected in the workflow diagram from the last stand up as well as the concept section in the beginning, basically we need to achieve functions including heart beat detecting, vibration, sound effect
 
 ## The Testing Approach  (Rossie)
 ### The Purpose
