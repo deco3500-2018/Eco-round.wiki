@@ -27,7 +27,20 @@ For technological features, there is a sensory inside the pillow to monitor hear
 #### Limitation
 
 ## Usage of Arduino 
-Based on the research of various prototype techniques mentioned above, our group decided to use Arduino to implement the first round of prototype. As dissected in the workflow diagram from the last stand up as well as the concept section in the beginning, basically we need to achieve functions including heart beat detecting, vibration, sound effect
+### Description
+Based on the research of various prototype techniques mentioned above, our group decided to use Arduino to implement the first round of prototype. As dissected in the workflow diagram from the last stand up as well as the concept section in the beginning, basically we need to achieve three main functions including heart beat detecting, vibration, sound effect and heating. For this round of prototype, we would like to include heart beat detecting and vibration as detecting users' heart beat is the starting point and vibration is a powerful way to comfort users.
+
+### Heart beat detecting
+- Description
+- Device Illustration
+- Corresponding Code
+- Testing Results
+
+### Vibration
+- Description
+- Device Illustration
+- Corresponding Code
+- Testing Results
 
 ## The Testing Approach  (Rossie)
 ### The Purpose
