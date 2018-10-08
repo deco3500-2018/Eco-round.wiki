@@ -15,6 +15,7 @@ For technological features, there is a sensory inside the pillow to monitor hear
 ## Research On Different Form used for prototype   (Ingrid)
 ### Different Form 1 - Makey Makey
 ![](https://cdn.sparkfun.com/r/600-600/assets/0/3/9/2/7/52e943cdce395f42108b4569.png)
+
 The standard version of the Makey Makey consists of a mini-B USB cable, jumper wires, alligator clip cables and ''alligator-bait'' connectors. The Makey Makey is a two-sided circuit board. The first side has 6-inputs: the up/down/left/right arrow keys, the space bar and the mouse left click.
 ![](https://cdn.sparkfun.com/assets/b/0/0/9/1/52e94391ce395fb9278b4567.png)
 #### How can we use this ?
