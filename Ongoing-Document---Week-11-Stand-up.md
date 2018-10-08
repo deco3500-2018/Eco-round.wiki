@@ -18,6 +18,9 @@ For technological features, there is a sensory inside the pillow to monitor hear
 
 The standard version of the Makey Makey consists of a mini-B USB cable, jumper wires, alligator clip cables and ''alligator-bait'' connectors. The Makey Makey is a two-sided circuit board. The first side has 6-inputs: the up/down/left/right arrow keys, the space bar and the mouse left click.
 ![](https://cdn.sparkfun.com/assets/b/0/0/9/1/52e94391ce395fb9278b4567.png)
+
+The pins on the second side are all applicable to "jumper-wire' connectors. There are 12 more keys: W, A, S, D, F, and G on the keyboard side. The bottom header has six ground outputs, while the top header is an expansion header. There are also a few LEDs on the back to indicate if a mouse or keyboard key is pressed.
+
 #### How can we use this ?
 #### Strength
 #### Limitation
