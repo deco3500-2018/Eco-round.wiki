@@ -88,8 +88,51 @@ Strength
 2. It can be expensive if a project needs a lot of micro-controllers.
 
 ### Different Form 3 - Raspberry Pi
-![Raspberry Pi 3](https://www.comstern.de/gfx997268big/3-Model-B-997268.jpg)
-#### Vibration
+![Raspberry Pi](https://cms-assets.tutsplus.com/uploads/users/228/posts/20051/image/2%20motors%20full.png)
+#### Vibration Prototyping
+1. Assembling the circuit: Connect up the power supply (Two red wires) and ground wires (Six black cables). Adding three wires from the GPIO pins to the L293D (Two yellow wires and one green). Setting up the first motor [Motor-wire 1 > L293D -pin3] and [Motor-wire 2 > L293D -pin6] and the second motor in a similar way but with three additional wires from GPIO to L293D (Three pink cables)
+2. To turn motors on writing the following Python code on a program called Nano. Also, double-click LXTerminal on the desktop to get the engines work.
+
+import RPi.GPIO as GPIO
+
+from time import sleep
+ 
+GPIO.setmode(GPIO.BOARD)
+
+ 
+Motor1A = 16
+
+Motor1B = 18
+
+Motor1E = 22
+ 
+GPIO.setup(Motor1A,GPIO.OUT)
+
+GPIO.setup(Motor1B,GPIO.OUT)
+
+GPIO.setup(Motor1E,GPIO.OUT)
+
+ 
+print "Turning motor on"
+
+
+GPIO.output(Motor1A,GPIO.HIGH)
+
+GPIO.output(Motor1B,GPIO.LOW)
+
+GPIO.output(Motor1E,GPIO.HIGH)
+ 
+
+sleep(2)
+ 
+
+print "Stopping motor"
+
+GPIO.output(Motor1E,GPIO.LOW)
+
+ 
+GPIO.cleanup()
+3.
 
 #### Strength
 #### Limitation
