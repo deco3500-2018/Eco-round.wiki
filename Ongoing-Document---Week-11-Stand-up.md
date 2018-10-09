@@ -111,7 +111,7 @@ Secondly, based on the research paper we have found, physical comforting such as
 
 ### Process
 
-In order to find out the relationship between the different level of heartbeat and its corresponding emotional status, we managed to invite a total of 10 females who have experienced physical sexual harassment in entertainment places within the most recent half year, as we want to make sure that the physical sexual harassment experience is still fresh and could be recalled easily. We started to conduct our test by asking them to rest one of their arm on the table and relaxed, then we put on the heartbeat sensor onto their resting hand waist. Allow for 5 second of stabilization then we started to record the number of heartbeat in a minute. While conducting the experiment, we did a short questionnaire with them to understand their situation. The 5W and 1H questions are asked:
+In order to find out the relationship between the different level of heartbeat and its corresponding emotional status, we managed to invite a total of 10 females who have experienced physical sexual harassment in entertainment places within the most recent half year, as we want to make sure that the physical sexual harassment experience is still fresh and could be recalled easily. We started to conduct our test by asking them to rest one of their arm on the table and relaxed, then we put on the heartbeat sensor onto their resting hand waist. Allow for 5 second of stabilization then we started to monitor the number of heartbeat throughout the experiment. Then an average of heart beats was recorded in the table in the results section. While conducting the experiment, we did a short questionnaire with them to understand their situation. The 5W and 1H questions are asked:
 
 1.	When did that happen?
 2.	Where did it happen?
@@ -120,6 +120,7 @@ In order to find out the relationship between the different level of heartbeat a
 5.	How did it happen?
 
 Then, we asked them to rate the severity of the case they have experienced from 1 to 10 where 1 is not severe at all and 10 is the most severed case. We did not set a standard for what is considered to be not severe at all or the most severed case because according to the research we have covered due to the different educational, economic and cultural background, people would have different mind-set of what is considered to be a physical sexual harassment and its severity. 
+ 
 
 
 By conducting the interview and questionnaire with participants during the experiment, we want to observe their emotional state while they were recalling the case, based on the following criteria,
@@ -158,12 +159,12 @@ High heart rate > 80
 | Intonation |   |
 | Attitude towards
 the experience  |   |
-| The way they 
-narratives |   |
+| The way they narratives |   |
 
-| Observation  | Participant 1 |
+| Participant 1  | Statistics |
 | ------------- | ------------- |
 | Heart Rate  | 62 beats/min  |
+| Severity  | 3  |
 | Preferred Vibration |   |
 | Reasons  |   |
 
@@ -174,13 +175,30 @@ narratives |   |
 
 - Low Heart Rate
 
+Based on our testing, 2 out of the 10 participants are accounted for having low heart rate, with one participant had 62 heartbeats/min and the other 67 heartbeats/min. This results are considered to be low heart rate and when we referring to their cases and observations, it supports that both of them are facing sexual harassment in entertainment places, they considered the severity of their cases as 3 and 5, which are not so severe, and is quite consistent with the low heart rate. In companion with the observation, both of them do not have much expression on the face, they are quite calm throughout and one of them are narrating it in a flat tone while the other are said as narrating someone else’s story. Therefore, for participants with low heart rate, we can conclude that the higher the heart rate, the more severe their cases are. 
+
 - Normal Heart Rate
+
+There are 3 out of 10 participants are accounted for having normal heart rate during our testing. Generally, the severity rating is increasing which are reasonable since their heart beat are considered to be normal. However, there is one participant with a heart beat 78 beats/min rated the severity to be 7, which is considerably high. From her experience, we knew that she had experienced molesting in club and a few times of verbal sexual harassment, she considered it to be quite offensive. From observation made, she is quite agitated while she was telling us her experience and she was very angry with the case she was facing, the way she told us her story are really accusing. She told us that it should not because we are women so it is a “of course” thing we should experience sexual harassment.
+In general, the severity rating is still increasing with the increased heartbeat, most of them were being calm throughout and were saying it in a helpless of attitude as it was already happened and they can’t do anything to help with it. From the attitude they expressed, we felt they were quite offended from it and when we were trying to comfort them verbally, there is a change in attitude by changing to a higher tone, which means they felt more comfortable and stopped complaining about the experience they told us. For one of the participant with 79 heartbeats/min, we give her a hug afterwards, and her eye brown were unfolded with a smile can be seen from her face. Then we can see there is a slight decrease in heart beat to 76 heart beat for the rest of the time.  Therefore, in this section, we can have concluded that the more severe they have rated, the higher the heart beats. We also found out that verbal comforting from someone else that is listening to her experience enable her to relax and feel better. With physical comfort such as a hug, she felt even better. 
 
 - High Heart Rate
 
-## Future Improvement
+There are total of 5 out of 10 participants that we encounter have a high heart rate while we were conducting the experiment. It tells us that half of the participants we had were having some sort of increase in heart rate while they were recalling about the bad experience they have encounter. It means that those experience have a negative impact on them to some extent, they might need some treatment to deal with it. Out of the 5 participants, in general there is an increase in severity with the increase in heartbeat, however there is one outlier that with a heart rate of 88 heartbeats/min only rated the severity to be 3. With reference to her story, we realised that it was here first time experience sexual harassment but she has heard a lot of similar stories and she thought that what she had experienced, frequent touch by different males in bars are normal compared with stories she heard of from her friends. She regarded cases such as rape, sexual abuse that are really causing physical damage to one’s body to be very severe. This is reasonable and logical as different people will have different perspective and thoughts on what considered to be sexual harassment and how severe it is. She was excited while she was saying this, her tones went up when she talked about the severe cases that she had heard of which indicated that she was nervous when telling us about such cases, her hear rate also increases to 95 at the same time. Then, it went down when she was talking about her own experience, however, we realised that her heart beat did not goes down. She remained anxious, she is quite shy about telling us her story so she might want to avoid others to hear it so to reduced her voice. 
 
-+
+The most extreme case we got here was 113 heartbeats/min with the severity to be rated as 8. She experienced something that quite unexpected, she was being harassed while she was in the female toilet. A few drunk men were outside of her toilet cubical and were asking her out with insulted language. She said she was really scared because she was in the middle of her business, shock was on her face, she still doesn’t believe she had experienced that while she was talking to us and her face get blushed a little with the highest heartbeats hit 115. She shared more about how she felt afterwards, she quickly went home and called her boyfriend, she was not comfort by her boyfriend even though her boyfriend tried to calm her down. She told us that her boyfriend only tried to protect her by telling her not to go there alone next time and cannot felt how she feel at the moment. She was really offended and sad when we were at this point, nervous and anxious can be seen as she prompt her shoulder up, so we also shared some of the stories we have heard of just as serious as hers and se quickly settled down and shown empathy to us. 
+
+In conclusion, there is a positive correlation between heartbeats and severity rating. In general, the higher the heart rate, more likely the victim will rate the severity higher. Although there are some exceptional cases, we are still able to see a trend that when they were recalling about the bad experience, there is a negative impact on them, they are still feel uncomfortable with the memory. 
+
+Furthermore, vibration is a great way for them to be relaxed and calm, from the decrease in heart rate we can conclude that they felt better with their preferred vibration patterns…
+
+## Limitation & Future Improvement
+
++ Heart beat detector has to be taken when the user is at calm state (Exclude exercise, sports)
++ Due to different perception of view sexual harassment, the heartbeat sensor is very limited in detecting people that having a high heart rate but viewing the case to be normal or the experience have brought strong impact to the victim but heartbeat remained low.
++ Different mode of vibration pattern could be adopted and allow for switch in user's preference.
++ Vibrations are quite weak, more motors should be used. 
+
 ## References
 
 1. Reference on how to use Adafruit DRV2605L Haptic Motor Controller
