@@ -75,32 +75,15 @@ violatile boolean QS = false; // either a pulse is not found or BPM is not updat
 4. Download Code from circutio.io to test each components using serial monitor.
 5. Generate a real-time grapgh of the serial data by serial plotter 
 
-
-// Variables 
-int pulsePin = A0; // Select the input pin for the potentiometer
-
-int blinkPin = 13; // pin to blink led at each beat
-
-int fadePin = 5; // pin to fading blink at each beat;
-
-int fadeRate = 0; // used to fade LED on fadePin.
-
-// These variables are used during the interruption service routine
-
-volatile int BPM; // int that holds the heart beat value.
-
-volatile int Signal; // int that holds raw Analog input data on pin 0, the PulseSensor's Purple pin.
-
-violatile int IBI = 600; // int holds thetime interval between beats
-
-volatile boolean Pulse = false; // a heartbeat is not sensed
-
-violatile boolean QS = false; // either a pulse is not found or BPM is not updated
-
-
-3. 
 #### Strength
+1.
+2.
+3.
 #### Limitation
+1.
+2.
+3.
+
 ### Different Form 3 - Raspberry Pi
 #### How can we use this ?
 #### Strength
