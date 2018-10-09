@@ -133,10 +133,43 @@ And most importantly looking out for the heartbeat rate changes while they are t
 
 The second part of the experiment is on the preference of vibration pattern. 
 
-## Raw Data from Testing
+## Testing Results
+
+In this section we are going to document key information that relevant to our testing agenda. The first table would be about their sexual harassment experience, then followed by corresponding observations in realating to the four area mentioned above. Lastly, Statistics about heart beats, preferred vibration.
+
+In addition, according to the biological definition of heartbeat, on average, the human heart beats about 70 times a minute. A normal adult heart rate can vary from 60-100 beats, thus our group have decided that
+
+Low heart rate < 70 times/min
+Normal heart rate = 70 - 80 times/min
+High heart rate > 80
 
 
-## Results & Observation
+|   | Participant 1 |
+| ------------- | ------------- |
+| When  |   |
+| Where  |   |
+| What  |   |
+| Who  |   |
+| How  |   |
+
+| Observation  | Participant 1 |
+| ------------- | ------------- |
+| Facial Expression  |   |
+| Intonation |   |
+| Attitude towards
+the experience  |   |
+| The way they 
+narratives |   |
+
+| Observation  | Participant 1 |
+| ------------- | ------------- |
+| Heart Rate  | 62 beats/min  |
+| Preferred Vibration |   |
+| Reasons  |   |
+
+
+
+## Evaluation Analysis
 
 
 - Low Heart Rate
@@ -144,12 +177,6 @@ The second part of the experiment is on the preference of vibration pattern.
 - Normal Heart Rate
 
 - High Heart Rate
-
-
-
-## Evaluation Analysis
-
-results screenshot, analyse results
 
 ## Future Improvement
 
