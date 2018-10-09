@@ -49,11 +49,13 @@ Up/ Down/ Left/ Right/ W/ A/ S/ D/ Space
 ![Pulse sensor Arduino hookup](http://www.theorycircuit.com/wp-content/uploads/2016/08/arduino-pulse-sensor.png)
 The diagram above shows the "Pulse Sensor Arduino Hookup". The optical heart rate sensor implements a noise cancellation circuitry which enables reliable pulse readings. 
 #### Detecting Heart Rate
-1. Connections 
-The sensor’s power supply pins are connected to the Arduino board supply pin as Red – 5V, Black – GND and Purple – A0 (analog input 0) its over. This Analog input reading can be displayed in a serial terminal of Arduino IDE, or it can be drawn as a pulse by using Processing IDE.
+1. Connections : The sensor’s power supply pins are connected to the Arduino board supply pin as Red – 5V, Black – GND and Purple – A0 (analog input 0) its over. This Analog input reading can be displayed in a serial terminal of Arduino IDE, or it can be drawn as a pulse by using Processing IDE.
+
 2. Setting up IDE to connect an Arduino board to computer by a USB cable. Do this by click Tools > Board > Arduino Uno
+
 3. Typing up code to complie and then uploading to the Arduino board's memory.
 // Variables 
+
 int pulsePin = A0; // Select the input pin for the potentiometer
 
 int blinkPin = 13; // pin to blink led at each beat
@@ -134,7 +136,9 @@ GPIO.output(Motor1E,GPIO.LOW)
 GPIO.cleanup()
 
 3.To make motors spin, a new script calling "motorback.py" is created. 
+
 ![](https://cms-assets.tutsplus.com/uploads/users/228/posts/20051/image/Truth%20Table.png)
+
 Conditions to spin the motor.
 #### Strength
 1. Performing a more complicated task such as driving a robot.
@@ -370,6 +374,98 @@ High heart rate > 80
 | Severity  | 3  |
 | Preferred Vibration |   |
 | Reasons  |   |
+
+|   | Participant 7 |
+| ------------- | ------------- |
+| When  | A Friday's night on a week ago  |
+| Where  | The female toilet  |
+| What  | A few drunk men were outside of the bathroom cubical and were asking her out with insulting language  |
+| Who  | Drunk men  |
+| How  | In the brake of a business meeting, I went to the bathroom and then some things unpleasant happened while I went out the bathroom. A few drunk men were outside of the bathroom cubical and were asking me out with insulting language. Inevitably, they touched my body because of the narrow corridor and unconscious mind    |
+
+| Observation  | Participant 7 |
+| ------------- | ------------- |
+| Facial Expression  | - Scared and Shock -   |
+| Intonation | - Low and Nervous   |
+| Attitude towards the experience  | - Desperate and Depressed -   |
+| The way she narratives |  - First person - avoiding to revisit the dreadful place |
+
+| Participant 7  | Statistics |
+| ------------- | ------------- |
+| Heart Rate  | 113 ~ 115 beats/min  |
+| Severity  | 8  |
+| Preferred Vibration | Light  |
+| Reasons  | Calm down  |
+
+|   | Participant 8 |
+| ------------- | ------------- |
+| When  | Around beginning of September  |
+| Where  | At bars drinking with friends  |
+| What  | Bar tender holding on to my hand while passing me the drinks, he refused to let me go  |
+| Who  | Bar Tender who works in the bar  |
+| How  | When I ordered a drink from the counter, the male bar tender talked to me very passionate and he wanted to shake hand with me, just like knowing a new friend. I agreed and shake hand with him but when I want to let it go, he did not show any signs of letting off and keep holding on to my hand and talked to me with random stuff continuously.   |
+
+| Observation  | Participant 8 |
+| ------------- | ------------- |
+| Facial Expression  | - not much expression, with a little awkward on face - shocked  |
+| Intonation | - Flat  |
+| Attitude towards the experience  | - Calm throughout - A little helplessness  |
+| The way she narratives |  - First person, active voice - As if the story isn't happened to her |
+
+| Participant 8  | Statistics |
+| ------------- | ------------- |
+| Heart Rate  | 62 beats/min  |
+| Severity  | 3  |
+| Preferred Vibration |   |
+| Reasons  |   |
+
+|   | Participant 9 |
+| ------------- | ------------- |
+| When  | Around beginning of September  |
+| Where  | At bars drinking with friends  |
+| What  | Bar tender holding on to my hand while passing me the drinks, he refused to let me go  |
+| Who  | Bar Tender who works in the bar  |
+| How  | When I ordered a drink from the counter, the male bar tender talked to me very passionate and he wanted to shake hand with me, just like knowing a new friend. I agreed and shake hand with him but when I want to let it go, he did not show any signs of letting off and keep holding on to my hand and talked to me with random stuff continuously.   |
+
+| Observation  | Participant 9 |
+| ------------- | ------------- |
+| Facial Expression  | - not much expression, with a little awkward on face - shocked  |
+| Intonation | - Flat  |
+| Attitude towards the experience  | - Calm throughout - A little helplessness  |
+| The way she narratives |  - First person, active voice - As if the story isn't happened to her |
+
+| Participant 9  | Statistics |
+| ------------- | ------------- |
+| Heart Rate  | 62 beats/min  |
+| Severity  | 3  |
+| Preferred Vibration |   |
+| Reasons  |   |
+
+|   | Participant 10 |
+| ------------- | ------------- |
+| When  | Around beginning of September  |
+| Where  | At bars drinking with friends  |
+| What  | Bar tender holding on to my hand while passing me the drinks, he refused to let me go  |
+| Who  | Bar Tender who works in the bar  |
+| How  | When I ordered a drink from the counter, the male bar tender talked to me very passionate and he wanted to shake hand with me, just like knowing a new friend. I agreed and shake hand with him but when I want to let it go, he did not show any signs of letting off and keep holding on to my hand and talked to me with random stuff continuously.   |
+
+| Observation  | Participant 10 |
+| ------------- | ------------- |
+| Facial Expression  | - not much expression, with a little awkward on face - shocked  |
+| Intonation | - Flat  |
+| Attitude towards the experience  | - Calm throughout - A little helplessness  |
+| The way she narratives |  - First person, active voice - As if the story isn't happened to her |
+
+| Participant 10  | Statistics |
+| ------------- | ------------- |
+| Heart Rate  | 62 beats/min  |
+| Severity  | 3  |
+| Preferred Vibration |   |
+| Reasons  |   |
+
+
+
+
 
 
 
