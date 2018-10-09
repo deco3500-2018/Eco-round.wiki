@@ -381,7 +381,7 @@ High heart rate > 80
 | Where  | The female toilet  |
 | What  | A few drunk men were outside of the bathroom cubical and were asking her out with insulting language  |
 | Who  | Drunk men  |
-| How  | In the brake of a business meeting, I went to the bathroom and then some things unpleasant happened while I went out the bathroom. A few drunk men were outside of the bathroom cubical and were asking me out with insulting language. Inevitably, they touched my body because of the narrow corridor and unconscious mind    |
+| How  | In the break of a business meeting, I went to the bathroom and then some things unpleasant happened while I went out the bathroom. A few drunk men were outside of the bathroom cubical and were asking me out with insulting language. Inevitably, they touched my body because of the narrow corridor and unconscious mind    |
 
 | Observation  | Participant 7 |
 | ------------- | ------------- |
@@ -399,25 +399,25 @@ High heart rate > 80
 
 |   | Participant 8 |
 | ------------- | ------------- |
-| When  | Around beginning of September  |
-| Where  | At bars drinking with friends  |
-| What  | Bar tender holding on to my hand while passing me the drinks, he refused to let me go  |
-| Who  | Bar Tender who works in the bar  |
-| How  | When I ordered a drink from the counter, the male bar tender talked to me very passionate and he wanted to shake hand with me, just like knowing a new friend. I agreed and shake hand with him but when I want to let it go, he did not show any signs of letting off and keep holding on to my hand and talked to me with random stuff continuously.   |
+| When  | Serval Years Ago  |
+| Where  | Dancing among people  |
+| What  | A strange was tearing my clothes and touching breast  |
+| Who  | A strange man  |
+| How  | I remember I went to the bar with my friends that day. When time closed to the midnight, more and more people dancing and shouting. My friend and I were motivated to join them but were separated among the crowds. Everything was fine at the beginning, until a strange man approached to me, teared my clothes and touched my body. It was not noticeable for others because of the dark and noisy environment. I was so helpless and almost cried. Finally, I got a chance of running away   |
 
 | Observation  | Participant 8 |
 | ------------- | ------------- |
-| Facial Expression  | - not much expression, with a little awkward on face - shocked  |
-| Intonation | - Flat  |
-| Attitude towards the experience  | - Calm throughout - A little helplessness  |
-| The way she narratives |  - First person, active voice - As if the story isn't happened to her |
+| Facial Expression  | - Painful frown -   |
+| Intonation | - non-continuous   |
+| Attitude towards the experience  | - Can not get over it -   |
+| The way she narratives |  - First person - The awful memory becomes overwhelming when she see relevant key words |
 
 | Participant 8  | Statistics |
 | ------------- | ------------- |
-| Heart Rate  | 62 beats/min  |
-| Severity  | 3  |
-| Preferred Vibration |   |
-| Reasons  |   |
+| Heart Rate  | 112 beats/min  |
+| Severity  | 8 |
+| Preferred Vibration | No Vibration  |
+| Reasons  |  quite environment makes her feel safe |
 
 |   | Participant 9 |
 | ------------- | ------------- |
