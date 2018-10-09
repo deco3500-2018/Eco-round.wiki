@@ -22,7 +22,7 @@ The standard version of the Makey Makey consists of a mini-B USB cable, jumper w
 
 The pins on the second side are all applicable to "jumper-wire' connectors. There are 12 more keys: W, A, S, D, F, and G on the keyboard side. The bottom header has six ground outputs, while the top header is an expansion header. There are also a few LEDs on the back to indicate if a mouse or keyboard key is pressed.
 
-#### Getting started with Makey Makey
+#### Makey Makey Works With Unity.
 1. Windows/Mac/Linux Installation
 To update driver software.
 Details of Installation refers to https://learn.sparkfun.com/tutorials/makey-makey-quickstart-guide#installing-the-board
