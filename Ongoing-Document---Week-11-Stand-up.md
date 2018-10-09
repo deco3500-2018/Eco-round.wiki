@@ -201,7 +201,7 @@ High heart rate > 80
 
 |   | Participant 1 |
 | ------------- | ------------- |
-| When  | Around beginning ofSeptember  |
+| When  | Around beginning of September  |
 | Where  | At bars drinking with friends  |
 | What  | Bar tender holding on to my hand while passing me the drinks, he refused to let me go  |
 | Who  | Bar Tender who works in the bar  |
@@ -211,8 +211,7 @@ High heart rate > 80
 | ------------- | ------------- |
 | Facial Expression  | - not much expression, with a little awkward on face - shocked  |
 | Intonation | - Flat  |
-| Attitude towards
-the experience  | - Calm throughout - A little helplessness  |
+| Attitude towards the experience  | - Calm throughout - A little helplessness  |
 | The way she narratives |  - First person, active voice - As if the story isn't happened to her |
 
 | Participant 1  | Statistics |
@@ -221,6 +220,58 @@ the experience  | - Calm throughout - A little helplessness  |
 | Severity  | 3  |
 | Preferred Vibration |   |
 | Reasons  |   |
+
+|   | Participant 2 |
+| ------------- | ------------- |
+| When  | Several months ago  |
+| Where  | In a club at Fortitude Valley |
+| What  | Someone touched my ass when I was dancing  |
+| Who  | A strange man I have never seen before  |
+| How  | When I went to the club, I was dancing at that time. A strange man passed by from the backward, and he touched my ass. I looked back and stared at him, but he kept putting his hand on my ass continuously, until my friends shouted to him. He laughed and get out of the bar.  |
+
+| Observation  | Participant 1 |
+| ------------- | ------------- |
+| Facial Expression  | Peaceful and no expressions on face |
+| Intonation | Flat  |
+| Attitude towards the experience  | Clam since it passed |
+| The way she narratives | First person, with flat voice |
+
+| Participant 2  | Statistics |
+| ------------- | ------------- |
+| Heart Rate  | 67 beats/min  |
+| Severity  | 5  |
+| Preferred Vibration |   |
+| Reasons  |   |
+
+|   | Participant 3 |
+| ------------- | ------------- |
+| When  | Several months ago  |
+| Where  | In a club at Fortitude Valley |
+| What  | Someone touched my ass when I was dancing  |
+| Who  | A strange man I have never seen before  |
+| How  | When I went to the club, I was dancing at that time. A strange man passed by from the backward, and he touched my ass. I looked back and stared at him, but he kept putting his hand on my ass continuously, until my friends shouted to him. He laughed and get out of the bar.  |
+
+| Observation  | Participant 1 |
+| ------------- | ------------- |
+| Facial Expression  | Peaceful and no expressions on face |
+| Intonation | Flat  |
+| Attitude towards the experience  | Clam since it passed |
+| The way she narratives | First person, with flat voice |
+
+| Participant 3  | Statistics |
+| ------------- | ------------- |
+| Heart Rate  | 67 beats/min  |
+| Severity  | 5  |
+| Preferred Vibration |   |
+| Reasons  |   |
+
+
+
+
+
+
+
+
 
 
 
