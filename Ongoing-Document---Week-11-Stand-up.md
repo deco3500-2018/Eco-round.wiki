@@ -76,13 +76,14 @@ violatile boolean QS = false; // either a pulse is not found or BPM is not updat
 5. Generate a real-time grapgh of the serial data by serial plotter 
 
 #### Strength
-1.
-2.
-3.
-#### Limitation
-1.
-2.
-3.
+1. Heaps of Micro-controllers such as pulse sensor, warmth sensor and timer.
+2. It's easy to start with because the Arduino language is a combination of C/C++ and all the Arduino libraries.
+Strength
+3. It's applicable of complicated interactions.
+
+#### Limitation:
+1. It lacks an in-circuit-debugger.
+2. It can be expensive if a project needs a lot of micro-controllers.
 
 ### Different Form 3 - Raspberry Pi
 #### How can we use this ?
