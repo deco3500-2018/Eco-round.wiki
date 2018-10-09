@@ -31,6 +31,11 @@ Some sort of conductive material such as fingers, bananas, and pencil scratching
 3. Adding more keys, Using the back
 No further ground connections are necessary. Simply add more alligator clips to other Makey Makey inputs and connect another end of the alligator clip to a key material.
 #### Strength
+1. Accessibility
+It is an electronic invention kit which allows everyone to connect the conductive material to a computer program. This device is a good tool for beginners of experiencing invention.
+2. HC Interaction
+It is very applicable to both physical and computer interaction. Highly used in term of human-computer interactive programs such as games.
+
 #### Limitation
 ### Different Form 2 - Arduino
 #### How can we use this ?
