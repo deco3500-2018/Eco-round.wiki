@@ -38,11 +38,14 @@ No further ground connections are necessary. Simply add more alligator clips to 
 3. Sensibility
 ：It's very sensitive for physical interactions even though the electric current is small.
 4. Non-programing
-:No programming knowledge needed.
+: No programming knowledge needed.
 
 #### Limitation
 1. Non-statistics
 : Since there is no need to install any software while using Makey Makey, some statistics based prototypes are not applicable to this tool.
+2. Non-complicated interactions
+: It lacks applications of a variety of sensors, supports of complicted logical complies and muti-level human-computer interactions.
+
 
 ### Different Form 2 - Arduino
 ![Pulse sensor Arduino hookup](http://www.theorycircuit.com/wp-content/uploads/2016/08/arduino-pulse-sensor.png)
