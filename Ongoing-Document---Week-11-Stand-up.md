@@ -133,7 +133,11 @@ And most importantly looking out for the heartbeat rate changes while they are t
 
 The second part of the experiment is on the preference of vibration pattern. 
 
-### Results & Observation
+## Raw Data from Testing
+
+
+## Results & Observation
+
 
 - Low Heart Rate
 
@@ -149,6 +153,7 @@ results screenshot, analyse results
 
 ## Future Improvement
 
++
 ## References
 
 1. Reference on how to use Adafruit DRV2605L Haptic Motor Controller
