@@ -103,16 +103,44 @@ Note: A short video for better illustration: https://www.youtube.com/watch?v=LdN
 - Testing Results
 
 ## The Testing Approach  (Rossie)
-### The Purpose
+### Testing Agenda
+
+Since the primary function of “Hug Pillow” is to provide treatment based on the frequency of heartbeat detected, the most prior task is to make the heartbeat detection work. Based on the 3 stages, low rate of heartbeat, normal rate heartbeat and high rate of heartbeat we aim to set, we realised that we don’t know if low heart beat would indicate they feel really calm and nice and high heartbeat would mean they are stressed out or feeling bad. Therefore, we would like to conduct test with females having low rate of heart beat, normal rate of heartbeat and high rate of heart beat, and observe their emotional status then decision would be made to determine if the different level of heart beat would represent its corresponding emotional status. To make sure they are showing the real emotional status, a short interview or questionnaire would be conducted to investigate further the relation between different level of heart beat and its emotional status. 
+
+Secondly, based on the research paper we have found, physical comforting such as vibration is able to help victims to relax, calm down their stretched emotional state. (need citation) However, there are many different kinds of vibration, some of them are able to produce comfort, some of them are acting as companion. We do not know which type of vibration could help them the best. Therefore, we would like to test on the different physical or even emotional support that different types of vibration conveyed.
+
 ### Process
-- Preparation
-prepare questions, why those questions, what you are testing by asking questions.
 
-- During (Dorothy)
+In order to find out the relationship between the different level of heartbeat and its corresponding emotional status, we managed to invite a total of 10 females who have experienced physical sexual harassment in entertainment places within the most recent half year, as we want to make sure that the physical sexual harassment experience is still fresh and could be recalled easily. We started to conduct our test by asking them to rest one of their arm on the table and relaxed, then we put on the heartbeat sensor onto their resting hand waist. Allow for 5 second of stabilization then we started to record the number of heartbeat in a minute. While conducting the experiment, we did a short questionnaire with them to understand their situation. The 5W and 1H questions are asked:
 
-Observation
+1.	When did that happen?
+2.	Where did it happen?
+3.	What had happened?
+4.	Who is/are the person involved in this case?
+5.	How did it happen?
 
-- After
+Then, we asked them to rate the severity of the case they have experienced from 1 to 10 where 1 is not severe at all and 10 is the most severed case. We did not set a standard for what is considered to be not severe at all or the most severed case because according to the research we have covered due to the different educational, economic and cultural background, people would have different mind-set of what is considered to be a physical sexual harassment and its severity. 
+
+
+By conducting the interview and questionnaire with participants during the experiment, we want to observe their emotional state while they were recalling the case, based on the following criteria,
+ 
+1.	Facial expression
+2.	Intonation
+3.	Attitudes towards their case
+4.	The way they narrative their story
+
+And most importantly looking out for the heartbeat rate changes while they are talking about certain parts of the case. Then different changes of heart rate are used for evaluation and analysis. 
+
+The second part of the experiment is on the preference of vibration pattern. 
+
+### Results & Observation
+
+- Low Heart Rate
+
+- Normal Heart Rate
+
+- High Heart Rate
+
 
 
 ## Evaluation Analysis
@@ -120,3 +148,8 @@ Observation
 results screenshot, analyse results
 
 ## Future Improvement
+
+## References
+
+1. Reference on how to use Adafruit DRV2605L Haptic Motor Controller
+https://cdn-learn.adafruit.com/downloads/pdf/adafruit-drv2605-haptic-controller-breakout.pdf
