@@ -45,6 +45,8 @@ No further ground connections are necessary. Simply add more alligator clips to 
 : Since there is no need to install any software while using Makey Makey, some statistics based prototypes are not applicable to this tool.
 
 ### Different Form 2 - Arduino
+![](https://www.google.com.au/url?sa=i&rct=j&q=&esrc=s&source=images&cd=&cad=rja&uact=8&ved=2ahUKEwjRz43gw_ndAhXM7mEKHd2LANgQjRx6BAgBEAU&url=http%3A%2F%2Fwww.theorycircuit.com%2Fpulse-sensor-arduino%2F&psig=AOvVaw06VroLV_PVYPPdPupSWTN_&ust=1539180303890662)
+
 #### How can we use this ?
 #### Strength
 #### Limitation
