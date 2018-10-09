@@ -23,9 +23,11 @@ The standard version of the Makey Makey consists of a mini-B USB cable, jumper w
 The pins on the second side are all applicable to "jumper-wire' connectors. There are 12 more keys: W, A, S, D, F, and G on the keyboard side. The bottom header has six ground outputs, while the top header is an expansion header. There are also a few LEDs on the back to indicate if a mouse or keyboard key is pressed.
 
 #### Makey Makey Works With Unity.
-1. Connecting with Unity
-2. Coding
-3. Interactions
+1. Connections
+Some key material such as fingers, bananas, and pencil scratchings are used as computer input. Using either alligator or jumper wires to make a connection to a Makey Makey earth. Last, to activate the circuit by connecting between the conductive material and the ground input.
+2. Coding maps the Makey Makey with the following keys
+Up/ Down/ Left/ Right/ W/ A/ S/ D/ Space
+3. Press the key materials to perform the tasks on the computer.
 #### Strength
 1. Accessibility
 ：It is an electronic invention kit which allows everyone to connect the conductive material to a computer program. This device is a good tool for beginners of experiencing invention.
@@ -86,7 +88,9 @@ Strength
 2. It can be expensive if a project needs a lot of micro-controllers.
 
 ### Different Form 3 - Raspberry Pi
-#### How can we use this ?
+![Raspberry Pi 3](https://www.comstern.de/gfx997268big/3-Model-B-997268.jpg)
+#### Vibration
+
 #### Strength
 #### Limitation
 
