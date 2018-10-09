@@ -50,6 +50,11 @@ The diagram above shows the "Pulse Sensor Arduino Hookup". The optical heart rat
 1. Connections 
 The sensor’s power supply pins are connected to the Arduino board supply pin as Red – 5V, Black – GND and Purple – A0 (analog input 0) its over. This Analog input reading can be displayed in a serial terminal of Arduino IDE, or it can be drawn as a pulse by using Processing IDE.
 2. Arduino IDE
+
+// Variables 
+
+int pulsePin = A0; // Select the input pin for the potentiometer
+
 3. 
 #### Strength
 #### Limitation
