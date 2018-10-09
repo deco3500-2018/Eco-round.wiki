@@ -22,7 +22,14 @@ The standard version of the Makey Makey consists of a mini-B USB cable, jumper w
 
 The pins on the second side are all applicable to "jumper-wire' connectors. There are 12 more keys: W, A, S, D, F, and G on the keyboard side. The bottom header has six ground outputs, while the top header is an expansion header. There are also a few LEDs on the back to indicate if a mouse or keyboard key is pressed.
 
-#### How can we use this ?
+#### Getting started with Makey Makey
+1. Windows/Mac/Linux Installation
+To update driver software.
+Details of Installation refers to https://learn.sparkfun.com/tutorials/makey-makey-quickstart-guide#installing-the-board
+2. Makey Key-Making Materials
+Some sort of conductive material such as fingers, bananas, and pencil scratchings are used as the computer input. Using either alligator or jumper wires to make a connection to a Makey Makey earth. Last, to activate the circuit by connecting between the conductive material and the ground input.
+3. Adding more keys, Using the back
+No further ground connections are necessary. Simply add more alligator clips to other Makey Makey inputs and connect another end of the alligator clip to a key material.
 #### Strength
 #### Limitation
 ### Different Form 2 - Arduino
