@@ -137,8 +137,14 @@ GPIO.cleanup()
 ![](https://cms-assets.tutsplus.com/uploads/users/228/posts/20051/image/Truth%20Table.png)
 Conditions to spin the motor.
 #### Strength
+1. Performing a more complicated task such as driving a robot.
+2. Doing intense calculations as for Bitcoins
+3. It is the best-used while needs a full-fledged computer.
+4. It's able to run multiple programs.
 
 #### Limitation
+1. It's more complicated to use than an Arduino.
+2. It does not indicate data by a graph.
 
 ## Usage of Arduino (Hayley)
 ### Description
