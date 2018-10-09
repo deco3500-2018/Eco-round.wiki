@@ -41,6 +41,9 @@ No further ground connections are necessary. Simply add more alligator clips to 
 :No programming knowledge needed.
 
 #### Limitation
+1. Non-statistics
+: Since there is no need to install any software while using Makey Makey, some statistics based prototypes are not applicable to this tool.
+
 ### Different Form 2 - Arduino
 #### How can we use this ?
 #### Strength
