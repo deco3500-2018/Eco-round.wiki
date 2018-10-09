@@ -229,7 +229,7 @@ High heart rate > 80
 | Who  | A strange man I have never seen before  |
 | How  | When I went to the club, I was dancing at that time. A strange man passed by from the backward, and he touched my ass. I looked back and stared at him, but he kept putting his hand on my ass continuously, until my friends shouted to him. He laughed and get out of the bar.  |
 
-| Observation  | Participant 1 |
+| Observation  | Participant 2 |
 | ------------- | ------------- |
 | Facial Expression  | Peaceful and no expressions on face |
 | Intonation | Flat  |
@@ -245,26 +245,92 @@ High heart rate > 80
 
 |   | Participant 3 |
 | ------------- | ------------- |
-| When  | Several months ago  |
-| Where  | In a club at Fortitude Valley |
-| What  | Someone touched my ass when I was dancing  |
-| Who  | A strange man I have never seen before  |
-| How  | When I went to the club, I was dancing at that time. A strange man passed by from the backward, and he touched my ass. I looked back and stared at him, but he kept putting his hand on my ass continuously, until my friends shouted to him. He laughed and get out of the bar.  |
+| When  | One month ago  |
+| Where  | In the clubs mostly in Fortitude Valley |
+| What  | Someone called her in the dirty words several times in the clubs |
+| Who  | Strangers only met in clubs |
+| How  | When she was drinking in the clubs, sitting near the counter. There was a drunk male came to the counter and ordered another drink. He expressed he was willing to buy she a drink, but she rejected. Then the man started to say some dirty, indecent words to her. She was shocked that wasn't the only one she met.|
 
-| Observation  | Participant 1 |
+| Observation  | Participant 3 |
 | ------------- | ------------- |
-| Facial Expression  | Peaceful and no expressions on face |
-| Intonation | Flat  |
-| Attitude towards the experience  | Clam since it passed |
-| The way she narratives | First person, with flat voice |
+| Facial Expression  | Accusing and angry |
+| Intonation | Agitated  |
+| Attitude towards the experience  | So angry and feel offensive |
+| The way she narratives | First person and impactful |
 
 | Participant 3  | Statistics |
 | ------------- | ------------- |
-| Heart Rate  | 67 beats/min  |
+| Heart Rate  | 78 beats/min  |
+| Severity  | 7  |
+| Preferred Vibration |   |
+| Reasons  |   |
+
+|   | Participant 4 |
+| ------------- | ------------- |
+| When  | Yesterday  |
+| Where  | A small bar in West End |
+| What  | A customer kept staring at her chest with wretched laugh  |
+| Who  | Another customer in the bar  |
+| How  | She went a small bar in West End and drunk a lot. Another customer sitting in front table of her always looked her, with the wretched laugh. She felt a bit uncomfortable at the beginning. However, the man kept looking for nearly half an hour and tried to communicate with her. |
+
+| Observation  | Participant 4 |
+| ------------- | ------------- |
+| Facial Expression  | no expressions on face|
+| Intonation | Calm voice  |
+| Attitude towards the experience  | feel offensive |
+| The way she narratives | First person, seems no other impacts on her |
+
+| Participant 4  | Statistics |
+| ------------- | ------------- |
+| Heart Rate  | 79 beats/min  |
 | Severity  | 5  |
 | Preferred Vibration |   |
 | Reasons  |   |
 
+|   | Participant 5 |
+| ------------- | ------------- |
+| When  | Last weekend  |
+| Where  | In the Karaoke in Sunnybank|
+| What  | A man touched my chest and used some dirty words  |
+| Who  | A man came out from the Karaoke  |
+| How  | Last week, she went to Karaoke with my friends in Sunnybank because of the mid break. When she was waiting for her friends, standing outside the Karaoke but still near the entrance, there is a man coming out, passed by her and touch her chest suddenly. She was amazed and confused why the man touched her.  |
+
+| Observation  | Participant 5 |
+| ------------- | ------------- |
+| Facial Expression  | A bit shameful |
+| Intonation | Shaking voice  |
+| Attitude towards the experience  | Feel offensive, upset,  and shameful|
+| The way she narratives | First person, seems impacting her in a trend |
+
+| Participant 5  | Statistics |
+| ------------- | ------------- |
+| Heart Rate  | 72 beats/min  |
+| Severity  | 4  |
+| Preferred Vibration |   |
+| Reasons  |   |
+
+
+|   | Participant 6 |
+| ------------- | ------------- |
+| When  | Two months ago  |
+| Where  | A club in Fortitude Valley |
+| What  | A man groped her from waist to the thigh. |
+| Who  | A man in club never seen before  |
+| How  | She planned to celebrate her birthday and went to a club in Fortitude Valley with her friends. After 3 a.m., her friends all went back home, only she was still in the club. She danced, and a man came to her inviting her to dance together. She agreed, but this guy groped her from the waist to the thigh during the dancing. Except this, the guy also didn't allow her to go, until this guy went to the toilet. And she ran out. |
+
+| Observation  | Participant 6 |
+| ------------- | ------------- |
+| Facial Expression  | Anxious and shy  |
+| Intonation | Excited and shameful  |
+| Attitude towards the experience  | Still as a reminder in her life |
+| The way she narratives | First person - it very impacted her |
+
+| Participant 6  | Statistics |
+| ------------- | ------------- |
+| Heart Rate  | 88 beats/min  |
+| Severity  | 3  |
+| Preferred Vibration |   |
+| Reasons  |   |
 
 
 
