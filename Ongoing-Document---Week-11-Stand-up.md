@@ -46,9 +46,11 @@ The pins on the second side are all applicable to "jumper-wire' connectors. Ther
 ### Different Form 2 - Arduino
 ![Pulse sensor Arduino hookup](http://www.theorycircuit.com/wp-content/uploads/2016/08/arduino-pulse-sensor.png)
 The diagram above shows the "Pulse Sensor Arduino Hookup". The optical heart rate sensor implements a noise cancellation circuitry which enables reliable pulse readings. 
-#### Getting Started with Arduino 
+#### Detecting Heart Rate
+1. Connections 
 The sensor’s power supply pins are connected to the Arduino board supply pin as Red – 5V, Black – GND and Purple – A0 (analog input 0) its over. This Analog input reading can be displayed in a serial terminal of Arduino IDE, or it can be drawn as a pulse by using Processing IDE.
-
+2. Arduino IDE
+3. 
 #### Strength
 #### Limitation
 ### Different Form 3 - Raspberry Pi
