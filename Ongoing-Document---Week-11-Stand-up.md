@@ -154,19 +154,19 @@ High heart rate > 80
 
 |   | Participant 1 |
 | ------------- | ------------- |
-| When  |   |
-| Where  |   |
-| What  |   |
-| Who  |   |
-| How  |   |
+| When  | Around beginning ofSeptember  |
+| Where  | At bars drinking with friends  |
+| What  | Bar tender holding on to my hand while passing me the drinks, he refused to let me go  |
+| Who  | Bar Tender who works in the bar  |
+| How  | When I ordered a drink from the counter, the male bar tender talked to me very passionate and he wanted to shake hand with me, just like knowing a new friend. I agreed and shake hand with him but when I want to let it go, he did not show any signs of letting off and keep holding on to my hand and talked to me with random stuff continuously.   |
 
 | Observation  | Participant 1 |
 | ------------- | ------------- |
-| Facial Expression  |   |
-| Intonation |   |
+| Facial Expression  | - not much expression, with a little awkward on face - shocked  |
+| Intonation | - Flat  |
 | Attitude towards
-the experience  |   |
-| The way they narratives |   |
+the experience  | - Calm throughout - A little helplessness  |
+| The way she narratives |  - First person, active voice - As if the story isn't happened to her |
 
 | Participant 1  | Statistics |
 | ------------- | ------------- |
