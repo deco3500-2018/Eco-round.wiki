@@ -132,9 +132,12 @@ GPIO.output(Motor1E,GPIO.LOW)
 
  
 GPIO.cleanup()
-3.
 
+3.To make motors spin, a new script calling "motorback.py" is created. 
+![](https://cms-assets.tutsplus.com/uploads/users/228/posts/20051/image/Truth%20Table.png)
+Conditions to spin the motor.
 #### Strength
+
 #### Limitation
 
 ## Usage of Arduino (Hayley)
