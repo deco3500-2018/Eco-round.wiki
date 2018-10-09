@@ -388,7 +388,7 @@ High heart rate > 80
 | Facial Expression  | - Scared and Shock -   |
 | Intonation | - Low and Nervous   |
 | Attitude towards the experience  | - Desperate and Depressed -   |
-| The way she narratives |  - First person - avoiding to revisit the dreadful place |
+| The way she narratives |  - First person -  |
 
 | Participant 7  | Statistics |
 | ------------- | ------------- |
@@ -421,45 +421,45 @@ High heart rate > 80
 
 |   | Participant 9 |
 | ------------- | ------------- |
-| When  | Around beginning of September  |
-| Where  | At bars drinking with friends  |
-| What  | Bar tender holding on to my hand while passing me the drinks, he refused to let me go  |
-| Who  | Bar Tender who works in the bar  |
-| How  | When I ordered a drink from the counter, the male bar tender talked to me very passionate and he wanted to shake hand with me, just like knowing a new friend. I agreed and shake hand with him but when I want to let it go, he did not show any signs of letting off and keep holding on to my hand and talked to me with random stuff continuously.   |
+| When  | Two years ago  |
+| Where  | In the corner of a bar  |
+| What  | Sexual misconduct while she was drunk and unconscious  |
+| Who  | Unknown man  |
+| How  | I was dumped by my boyfriend in the bar. I was furious to pushing him out of bar but said never wanna see him again. he went away but I stayed and drunk uncountable bottles of alcohol. I wanted to get very drunk and forgot everything. I knew there was someone getting intimated to me but I didn't stop. My mind was crazy and then I did something most regretting in my life. I kindly hooked up with someone that night. I can't forgive myself that I didn't respect myself   |
 
 | Observation  | Participant 9 |
 | ------------- | ------------- |
-| Facial Expression  | - not much expression, with a little awkward on face - shocked  |
-| Intonation | - Flat  |
-| Attitude towards the experience  | - Calm throughout - A little helplessness  |
-| The way she narratives |  - First person, active voice - As if the story isn't happened to her |
+| Facial Expression  | - Sad -   |
+| Intonation | - Crying  |
+| Attitude towards the experience  | - Regretted - Self blame   |
+| The way she narratives |  - First person -  |
 
 | Participant 9  | Statistics |
 | ------------- | ------------- |
-| Heart Rate  | 62 beats/min  |
-| Severity  | 3  |
-| Preferred Vibration |   |
-| Reasons  |   |
+| Heart Rate  | 80 beats/min  |
+| Severity  | 9  |
+| Preferred Vibration |  Gentle |
+| Reasons  | She wants feel someone besides her  |
 
 |   | Participant 10 |
 | ------------- | ------------- |
-| When  | Around beginning of September  |
-| Where  | At bars drinking with friends  |
-| What  | Bar tender holding on to my hand while passing me the drinks, he refused to let me go  |
-| Who  | Bar Tender who works in the bar  |
-| How  | When I ordered a drink from the counter, the male bar tender talked to me very passionate and he wanted to shake hand with me, just like knowing a new friend. I agreed and shake hand with him but when I want to let it go, he did not show any signs of letting off and keep holding on to my hand and talked to me with random stuff continuously.   |
+| When  | Two months ago  |
+| Where  | Passing by a bar  |
+| What  | A drunk man tried to pull her inside the car and kissed her  |
+| Who  | A drunk man  |
+| How  | I took off work at 10:30 pm that night. Since my home was pretty close to the working place, I decided to walk home. There was small bar I had to pass to get home. A drunk man came out of the bar and followed by. I tried to walk as slow as possible to let him get ahead but he was always behind me. As we turned into street where he parked his car, he pulled the car door and tried to push me inside. He grabbed my head and kissed me. I was so scared and uttering for help. He tried to stop me shouting. Fortunately, two girls passed by saved me form him and sent me home   |
 
 | Observation  | Participant 10 |
 | ------------- | ------------- |
-| Facial Expression  | - not much expression, with a little awkward on face - shocked  |
+| Facial Expression  | - not much expression, with a little awkward on face - Peaceful   |
 | Intonation | - Flat  |
-| Attitude towards the experience  | - Calm throughout - A little helplessness  |
-| The way she narratives |  - First person, active voice - As if the story isn't happened to her |
+| Attitude towards the experience  | - Calm throughout - |
+| The way she narratives |  - First person - |
 
 | Participant 10  | Statistics |
 | ------------- | ------------- |
-| Heart Rate  | 62 beats/min  |
-| Severity  | 3  |
+| Heart Rate  | 75 beats/min  |
+| Severity  | 7  |
 | Preferred Vibration |   |
 | Reasons  |   |
 
