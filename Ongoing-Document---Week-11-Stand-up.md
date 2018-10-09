@@ -29,7 +29,7 @@ The pins on the second side are all applicable to "jumper-wire' connectors. Ther
 #### How can we use this ?
 #### Strength
 #### Limitation
-### Different Form 3 - ??? (research one more what we could use)
+### Different Form 3 - Raspberry Pi
 #### How can we use this ?
 #### Strength
 #### Limitation
