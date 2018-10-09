@@ -35,6 +35,11 @@ No further ground connections are necessary. Simply add more alligator clips to 
 It is an electronic invention kit which allows everyone to connect the conductive material to a computer program. This device is a good tool for beginners of experiencing invention.
 2. HC Interaction
 It is very applicable to both physical and computer interaction. Highly used in term of human-computer interactive programs such as games.
+3. Sensibility
+It's very sensitive for physical interactions even though the electric current is small.
+4. Non-programing
+It can be independent of programming. 
+
 
 #### Limitation
 ### Different Form 2 - Arduino
