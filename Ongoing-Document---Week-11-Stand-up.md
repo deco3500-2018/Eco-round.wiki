@@ -49,11 +49,55 @@ The diagram above shows the "Pulse Sensor Arduino Hookup". The optical heart rat
 #### Detecting Heart Rate
 1. Connections 
 The sensor’s power supply pins are connected to the Arduino board supply pin as Red – 5V, Black – GND and Purple – A0 (analog input 0) its over. This Analog input reading can be displayed in a serial terminal of Arduino IDE, or it can be drawn as a pulse by using Processing IDE.
-2. Arduino IDE
+2. Pulse Sensor Arduino Code
 
 // Variables 
-
 int pulsePin = A0; // Select the input pin for the potentiometer
+
+int blinkPin = 13; // pin to blink led at each beat
+
+int fadePin = 5; // pin to fading blink at each beat;
+
+int fadeRate = 0; // used to fade LED on fadePin.
+
+// These variables are used during the interruption service routine
+
+volatile int BPM; // int that holds the heart beat value.
+
+volatile int Signal; // int that holds raw Analog input data on pin 0, the PulseSensor's Purple pin.
+
+violatile int IBI = 600; // int holds thetime interval between beats
+
+volatile boolean Pulse = false; // a heartbeat is not sensed
+
+violatile boolean QS = false; // either a pulse is not found or BPM is not updated
+
+void setup() {
+pinMode(blinkPin, OUTPUT); // pin that will blink to the heartbeat
+
+pinMode(fadePIn, OUTPUT): // pin will fade to the heartbeat
+
+Serial.begin (9600); 
+
+interruptSetup(); // read pulse sensor signal every 2ms
+
+void loop() {
+
+sendDataToProcessing ('S', Signal);
+
+if (QS == true) {
+
+fadeRate == 255;
+
+sendDataTOProcessing ('B', BPM);
+sendDataToProcessing ('Q', IBI);
+QS = false;
+
+}
+
+LeaFadeTOBeat ();
+
+Delay(20); 
 
 3. 
 #### Strength
