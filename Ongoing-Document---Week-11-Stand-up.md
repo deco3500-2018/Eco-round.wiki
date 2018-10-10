@@ -326,7 +326,7 @@ High heart rate > 80
 | Participant 4  | Statistics |
 | ------------- | ------------- |
 | Heart Rate  | 79 beats/min  |
-| Severity  | 5  |
+| Severity  | 6  |
 | Preferred Vibration |   |
 | Reasons  |   |
 
@@ -347,8 +347,8 @@ High heart rate > 80
 
 | Participant 5  | Statistics |
 | ------------- | ------------- |
-| Heart Rate  | 72 beats/min  |
-| Severity  | 4  |
+| Heart Rate  | 70 beats/min  |
+| Severity  | 5  |
 | Preferred Vibration |   |
 | Reasons  |   |
 
@@ -394,12 +394,12 @@ High heart rate > 80
 | ------------- | ------------- |
 | Heart Rate  | 113 ~ 115 beats/min  |
 | Severity  | 8  |
-| Preferred Vibration | Light  |
-| Reasons  | Calm down  |
+| Preferred Vibration |   |
+| Reasons  |   |
 
 |   | Participant 8 |
 | ------------- | ------------- |
-| When  | Serval Years Ago  |
+| When  | One Month Ago  |
 | Where  | Dancing among people  |
 | What  | A strange was tearing my clothes and touching breast  |
 | Who  | A strange man  |
@@ -414,14 +414,14 @@ High heart rate > 80
 
 | Participant 8  | Statistics |
 | ------------- | ------------- |
-| Heart Rate  | 112 beats/min  |
-| Severity  | 8 |
-| Preferred Vibration | No Vibration  |
-| Reasons  |  quite environment makes her feel safe |
+| Heart Rate  | 90 beats/min  |
+| Severity  | 7 |
+| Preferred Vibration |   |
+| Reasons  |   |
 
 |   | Participant 9 |
 | ------------- | ------------- |
-| When  | Two years ago  |
+| When  | Last week  |
 | Where  | In the corner of a bar  |
 | What  | Sexual misconduct while she was drunk and unconscious  |
 | Who  | Unknown man  |
@@ -436,10 +436,10 @@ High heart rate > 80
 
 | Participant 9  | Statistics |
 | ------------- | ------------- |
-| Heart Rate  | 80 beats/min  |
+| Heart Rate  | 96 beats/min  |
 | Severity  | 9  |
-| Preferred Vibration |  Gentle |
-| Reasons  | She wants feel someone besides her  |
+| Preferred Vibration |  |
+| Reasons  |   |
 
 |   | Participant 10 |
 | ------------- | ------------- |
@@ -458,8 +458,8 @@ High heart rate > 80
 
 | Participant 10  | Statistics |
 | ------------- | ------------- |
-| Heart Rate  | 75 beats/min  |
-| Severity  | 7  |
+| Heart Rate  | 83 beats/min  |
+| Severity  | 5  |
 | Preferred Vibration |   |
 | Reasons  |   |
 
