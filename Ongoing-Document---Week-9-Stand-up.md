@@ -529,7 +529,7 @@ Susan suffered sexual harassment in fortitude valley, and she felt so angry afte
 Nightmare
 
 Sylvan often had nightmares and were trapped in the virtual world. Oversleeping and nightmares made her feel fatigue in the day. Her co-coworker heard this and highly recommend her the 'Hug Pillow'. She bought one for herself and hug it while sleeping. When she dreamed something really scary and heart-beat becomes fast, the "Hug Pillow' detected it and started to vibrate & massage her body gently. This vibration pulled her out the nightmare and had a good sleep.
-![](https://www.dropbox.com/s/4xm0dahfzdnyr8v/nightmare.png?dl=0)
+![](https://github.com/deco3500-2018/Eco-round/blob/01d0e1f3a1aff6cfe6c51949b873b39528d48fed/nightmare.png)
 
 ### FlowChart
 The flowing flowchart demonstrates both of the technology features and non-technology features of our design as hug pillow.
