@@ -48,36 +48,7 @@ Up/ Down/ Left/ Right/ W/ A/ S/ D/ Space
 ### Different Form 2 - Arduino
 ![Pulse sensor Arduino hookup](http://www.theorycircuit.com/wp-content/uploads/2016/08/arduino-pulse-sensor.png)
 The diagram above shows the "Pulse Sensor Arduino Hookup". The optical heart rate sensor implements a noise cancellation circuitry which enables reliable pulse readings. 
-#### Detecting Heart Rate
-1. Connections : The sensor’s power supply pins are connected to the Arduino board supply pin as Red – 5V, Black – GND and Purple – A0 (analog input 0) its over. This Analog input reading can be displayed in a serial terminal of Arduino IDE, or it can be drawn as a pulse by using Processing IDE.
 
-2. Setting up IDE to connect an Arduino board to computer by a USB cable. Do this by click Tools > Board > Arduino Uno
-
-3. Typing up code to complie and then uploading to the Arduino board's memory.
-// Variables 
-
-int pulsePin = A0; // Select the input pin for the potentiometer
-
-int blinkPin = 13; // pin to blink led at each beat
-
-int fadePin = 5; // pin to fading blink at each beat;
-
-int fadeRate = 0; // used to fade LED on fadePin.
-
-// These variables are used during the interruption service routine
-
-volatile int BPM; // int that holds the heart beat value.
-
-volatile int Signal; // int that holds raw Analog input data on pin 0, the PulseSensor's Purple pin.
-
-violatile int IBI = 600; // int holds thetime interval between beats
-
-volatile boolean Pulse = false; // a heartbeat is not sensed
-
-violatile boolean QS = false; // either a pulse is not found or BPM is not updated
-
-4. Download Code from circutio.io to test each components using serial monitor.
-5. Generate a real-time grapgh of the serial data by serial plotter 
 
 #### Strength
 1. Heaps of Micro-controllers such as pulse sensor, warmth sensor and timer.
@@ -94,47 +65,6 @@ Strength
 #### Vibration Prototyping
 1. Assembling the circuit: Connect up the power supply (Two red wires) and ground wires (Six black cables). Adding three wires from the GPIO pins to the L293D (Two yellow wires and one green). Setting up the first motor [Motor-wire 1 > L293D -pin3] and [Motor-wire 2 > L293D -pin6] and the second motor in a similar way but with three additional wires from GPIO to L293D (Three pink cables)
 2. To turn motors on writing the following Python code on a program called Nano. Also, double-click LXTerminal on the desktop to get the engines work.
-
-import RPi.GPIO as GPIO
-
-from time import sleep
- 
-GPIO.setmode(GPIO.BOARD)
-
- 
-Motor1A = 16
-
-Motor1B = 18
-
-Motor1E = 22
- 
-GPIO.setup(Motor1A,GPIO.OUT)
-
-GPIO.setup(Motor1B,GPIO.OUT)
-
-GPIO.setup(Motor1E,GPIO.OUT)
-
- 
-print "Turning motor on"
-
-
-GPIO.output(Motor1A,GPIO.HIGH)
-
-GPIO.output(Motor1B,GPIO.LOW)
-
-GPIO.output(Motor1E,GPIO.HIGH)
- 
-
-sleep(2)
- 
-
-print "Stopping motor"
-
-GPIO.output(Motor1E,GPIO.LOW)
-
- 
-GPIO.cleanup()
-
 3.To make motors spin, a new script calling "motorback.py" is created. 
 
 ![](https://cms-assets.tutsplus.com/uploads/users/228/posts/20051/image/Truth%20Table.png)
@@ -196,9 +126,33 @@ Note: A short video for better illustration: https://www.youtube.com/watch?v=LdN
 
 ### Vibration
 - Description
-- Device Illustration
+We implemented this function by using the DRV2605L motor driver, which includes 117 basic pre-coded vibration modes. The following image is the driver that we use.
+
+![chip](https://user-images.githubusercontent.com/42561134/46901518-317cfa80-cea5-11e8-8167-5a0caabed074.JPG)
+
+- Device Connection
+
+![vib](https://user-images.githubusercontent.com/42561134/46901538-6721e380-cea5-11e8-9ad1-0551c1b85201.JPG)
+
+Connect Vin to the power supply with 5V;
+
+Connect GND to power ground;
+
+Connect the SCL pin to A5;
+
+Connect the SDA pin to A4; 
+
+- Corresponding code
+
+As the motor driver has been equipped with pre-coded library, for the first prototype with our aim as testing main functions, we decided to use the basic sketch that the DRV2605L library has provided. Image illustration is as following.
+
+![code](https://user-images.githubusercontent.com/42561134/46901595-3f7f4b00-cea6-11e8-801a-babf86e9c4f8.png)
+
 - Testing Results
 
+After it was launched, by using the serial monitor, we could see that the 117 types of built-in vibration modes are played automatically. And by placing our fingers on the vibration sensor, we could clearly feel the differences of each mode. An image illustration of serial monitor when it is launching is as following.
+
+![monitor](https://user-images.githubusercontent.com/42561134/46901628-a4d33c00-cea6-11e8-982a-e8e12b82937f.png)
 ## The Testing Approach  (Rossie)
 ### Testing Agenda
 
