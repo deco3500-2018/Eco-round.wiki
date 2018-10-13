@@ -126,6 +126,7 @@ Note: A short video for better illustration: https://www.youtube.com/watch?v=LdN
 
 ### Vibration
 - Description
+
 We implemented this function by using the DRV2605L motor driver, which includes 117 basic pre-coded vibration modes. The following image is the driver that we use.
 
 ![chip](https://user-images.githubusercontent.com/42561134/46901518-317cfa80-cea5-11e8-8167-5a0caabed074.JPG)
