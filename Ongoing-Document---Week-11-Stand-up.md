@@ -2,9 +2,7 @@
 
 ## The Concept 
 
-Based on the previous work (including researches, discussions, and interviews) we have done, our group aim to help the victims to cope with the negative effects by the physical sexual harassment. The researches state that the sexual harassment happened on females in a high rate, as well as it happened mostly in the entertainment places. Hence, we narrowed down the target audience to females who experienced physical sexual harassment in entertainment places. 
-
-After that, the primary idea is to design a product to help the victims cope with the negative impacts from sexual harassment. The design could be a mobile application to communicate with other victims. It could be a physical device that satisfies their needs if they experienced sexual harassment. The results of interviews help to have a design direction to design a physical device, since the victims were not willing to use social media, phone, websites after the sexual harassment. Also, the interviews figured out a large part of the victims felt shame to speak out to their friends and have mental shadows in a long time. Finally, we would like to design a special pillow called “hug pillow” to help the victims recovery mentally.
+Based on the previous work (including researches, discussions, and interviews) we have done, our group aim to help the victims to cope with the negative effects by the physical sexual harassment via a physical device. It is a special pillow named “hug pillow” to help the victims recovery mentally.
 
 The pillow has both non-technological features and technological features. For the non-technological features, the texture, smell, color, and shape of the pillow would be considered. A kind of soft material that brings the great tactility, the peaceful and comfort lavender smell that makes the users calm down, the light purple color that provides an excellent visual experience, letter “J”-shaped with the curve that looks like someone is hugging the user and bring the sense of safety to users, will be selected in order to create a peaceful, ease, and safe environment for them, enhance the user experience in the meantime.
 
