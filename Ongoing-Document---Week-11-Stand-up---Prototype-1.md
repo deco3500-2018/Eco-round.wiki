@@ -416,14 +416,12 @@ The most extreme case we got here was 113 heartbeats/min with the severity to be
 
 In conclusion, there is a positive correlation between heartbeats and severity rating. In general, the higher the heart rate, more likely the victim will rate the severity higher. Although there are some exceptional cases, we are still able to see a trend that when they were recalling about the bad experience, there is a negative impact on them, they are still feel uncomfortable with the memory. 
 
-Furthermore, vibration is a great way for them to be relaxed and calm, from the decrease in heart rate we can conclude that they felt better with their preferred vibration patterns…
 
 ## Limitation & Future Improvement
 
 + Heart beat detector has to be taken when the user is at calm state (Exclude exercise, sports)
 + Due to different perception of view sexual harassment, the heartbeat sensor is very limited in detecting people that having a high heart rate but viewing the case to be normal or the experience have brought strong impact to the victim but heartbeat remained low.
 + Different mode of vibration pattern could be adopted and allow for switch in user's preference.
-+ Vibrations are quite weak, more motors should be used. 
 
 ## References
 
