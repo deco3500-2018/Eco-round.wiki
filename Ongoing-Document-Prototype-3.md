@@ -10,9 +10,11 @@ what we are going to do in this round and aim
 
 - why these vibration are doing good for helping women to cope with sexual harassment in entertainment place
 
+
+
 ## Testing Process
 ### Testing Agenda
-what to find out
+
 
 ### Process
 
