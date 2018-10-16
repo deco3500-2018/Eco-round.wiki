@@ -66,13 +66,40 @@ After it was launched, by using the serial monitor, we could see that the 117 ty
 ## Testing Process
 ### Testing Agenda
 
-Based on the research paper we have found, physical comforting such as vibration is able to help victims to relax, calm down their stretched emotional state. (need citation) However, there are many different kinds of vibration, some of them are able to produce comfort, some of them are acting as companion. We do not know which type of vibration could help them the best. Therefore, we would like to test on the different physical or even emotional support that different types of vibration conveyed.
+Based on the research paper we have found, physical comforting such as vibration is able to help victims to relax, calm down their stretched emotional state. (need citation) However, there are many different kinds of vibration, some of them are able to produce comfort, some of them are acting as companion. We managed to narrow down to 4 types of vibration with each of them represents a distinct type of vibration pattern:
+
+1. Low frequency, long vibration length - Vibration pattern 1
+2. Low frequency, short vibration length - Vibration pattern 2
+3. High frequency, long vibration length - Vibration pattern 3
+4. High frequency, short vibration length - Vibration pattern 4
+
+We would like to find out if each group of victims with low, normal and high level of heartbeat shows a particular preference of vibration pattern according to the above choices. 
+
+Then a pressure preference is conducted too, as different groups of victims with low, normal and high heart rate might have different preference on the amount of pressure produced by the pillow. The measuring unit we are used are as follow:
+
+Level 1: 1 normal iPhone vibration
+Level 2: 2 normal iPhone vibration
+Level 3: 3 normal iPhone vibration
+
+The reason to choose using a normal iPhone vibration is that iPhone is something that we all familiar with and it is something we always used to have skin to skin contact (by using hand). It would be the most acceptable  basic unit for measuring pressure produced by a pillow. 
 
 ### Process
 
-How is it conducted
+Since we want to know the preference of a certain vibration pattern by victims with different level of heart rate, we will need to know their heart rate level, therefore, we would like to repeat the heartbeat test (refer to prototype 1) again with another 10 female victims. As if choosing the same group of females, their heart rate might not be accurate, as they probably will tell the same story and the repetitive of narrating their story will dilute the feeling toward the incident, hence the heart rate might not be representative to their preference of the vibration pattern. 
+
+By repeating the same process in prototype 1, then we moved on by giving them four types of vibration pattern to feel. Each of the vibration are given for 3-5 minutes for tester, allow a period of adapting and then after they are getting use to it, they might be able to comment on the comfort a particular vibration provided for them. Later on, they will rate the vibration pattern from 1-4, where 1 is being the most preferred vibration while 4 is being the least preferred vibration. Then they will provide reasons for it.
+
+After that, a pressure test will be conducted by providing them three different levels of pressure. Just as the vibration pattern each of the vibration pressure are given for 3-5 minutes for tester, allow a period of adapting and then after they are getting use to it, they might be able to comment on the comfort a particular vibration pressure provided for them. Later on, they will rate the vibration pressure pattern from 1-3, where 1 is being the most preferred vibration while 3 is being the least preferred vibration. Then they will provide reasons for it.
+
 ### Testing Results
 
+| Participant 1  | Statistics |
+| ------------- | ------------- |
+| Average Heart Rate  | 62 beats/min  |
+| Preferred Vibration |   |
+| Reasons  |   |
+| Preferred level of Pressure  | 3  |
+| Reasons  |   |
 
 ### Evaluation and Analysis
 ## Future Improvement and Limitation
