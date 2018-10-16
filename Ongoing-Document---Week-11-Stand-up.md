@@ -171,8 +171,6 @@ In order to find out the relationship between the different level of heartbeat a
 
 Then, we asked them to rate the severity of the case they have experienced from 1 to 10 where 1 is not severe at all and 10 is the most severed case. We did not set a standard for what is considered to be not severe at all or the most severed case because according to the research we have covered due to the different educational, economic and cultural background, people would have different mind-set of what is considered to be a physical sexual harassment and its severity. 
  
-
-
 By conducting the interview and questionnaire with participants during the experiment, we want to observe their emotional state while they were recalling the case, based on the following criteria,
  
 1.	Facial expression
