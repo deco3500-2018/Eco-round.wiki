@@ -10,7 +10,7 @@ For technological features, there is a sensory inside the pillow to monitor hear
 
 
 
-## Research On Different Form used for prototype   (Ingrid)
+## Research On Different Form used for prototype   
 ### Different Form 1 - Makey Makey
 ![](https://cdn.sparkfun.com/r/600-600/assets/0/3/9/2/7/52e943cdce395f42108b4569.png)
 
@@ -78,7 +78,7 @@ Conditions to spin the motor.
 1. It's more complicated to use than an Arduino.
 2. It does not indicate data by a graph.
 
-## Usage of Arduino (Hayley)
+## Usage of Arduino
 ### Description
 Based on the research of various prototype techniques mentioned above, our group decided to use Arduino to implement the first round of prototype. As dissected in the workflow diagram from the last stand up as well as the concept section in the beginning, basically we need to achieve three main functions including heart beat detecting, vibration, sound effect and heating. For this round of prototype, we would like to include heart beat detecting and vibration as detecting users' heart beat is the starting point and vibration is a powerful way to comfort users.
 
@@ -122,42 +122,12 @@ When putting our finger on the sensor, by viewing through serial plotter and mon
 
 Note: A short video for better illustration: https://www.youtube.com/watch?v=LdNGqE3xEb4
 
-### Vibration
-- Description
 
-We implemented this function by using the DRV2605L motor driver, which includes 117 basic pre-coded vibration modes. The following image is the driver that we use.
-
-![chip](https://user-images.githubusercontent.com/42561134/46901518-317cfa80-cea5-11e8-8167-5a0caabed074.JPG)
-
-- Device Connection
-
-![vib](https://user-images.githubusercontent.com/42561134/46901538-6721e380-cea5-11e8-9ad1-0551c1b85201.JPG)
-
-Connect Vin to the power supply with 5V;
-
-Connect GND to power ground;
-
-Connect the SCL pin to A5;
-
-Connect the SDA pin to A4; 
-
-- Corresponding code
-
-As the motor driver has been equipped with pre-coded library, for the first prototype with our aim as testing main functions, we decided to use the basic sketch that the DRV2605L library has provided. Image illustration is as following.
-
-![code](https://user-images.githubusercontent.com/42561134/46901595-3f7f4b00-cea6-11e8-801a-babf86e9c4f8.png)
-
-- Testing Results
-
-After it was launched, by using the serial monitor, we could see that the 117 types of built-in vibration modes are played automatically. And by placing our fingers on the vibration sensor, we could clearly feel the differences of each mode. An image illustration of serial monitor when it is launching is as following.
-
-![monitor](https://user-images.githubusercontent.com/42561134/46901628-a4d33c00-cea6-11e8-982a-e8e12b82937f.png)
-## The Testing Approach  (Rossie)
+## The Testing Approach 
 ### Testing Agenda
 
 Since the primary function of “Hug Pillow” is to provide treatment based on the frequency of heartbeat detected, the most prior task is to make the heartbeat detection work. Based on the 3 stages, low rate of heartbeat, normal rate heartbeat and high rate of heartbeat we aim to set, we realised that we don’t know if low heart beat would indicate they feel really calm and nice and high heartbeat would mean they are stressed out or feeling bad. Therefore, we would like to conduct test with females having low rate of heart beat, normal rate of heartbeat and high rate of heart beat, and observe their emotional status then decision would be made to determine if the different level of heart beat would represent its corresponding emotional status. To make sure they are showing the real emotional status, a short interview or questionnaire would be conducted to investigate further the relation between different level of heart beat and its emotional status. 
 
-Secondly, based on the research paper we have found, physical comforting such as vibration is able to help victims to relax, calm down their stretched emotional state. (need citation) However, there are many different kinds of vibration, some of them are able to produce comfort, some of them are acting as companion. We do not know which type of vibration could help them the best. Therefore, we would like to test on the different physical or even emotional support that different types of vibration conveyed.
 
 ### Process
 
@@ -180,7 +150,6 @@ By conducting the interview and questionnaire with participants during the exper
 
 And most importantly looking out for the heartbeat rate changes while they are talking about certain parts of the case. Then different changes of heart rate are used for evaluation and analysis. 
 
-The second part of the experiment is on the preference of vibration pattern. 
 
 ## Testing Results
 
