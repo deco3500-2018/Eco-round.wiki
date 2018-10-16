@@ -181,8 +181,7 @@ High heart rate > 80
 | ------------- | ------------- |
 | Heart Rate  | 62 beats/min  |
 | Severity  | 3  |
-| Preferred Vibration |   |
-| Reasons  |   |
+
 
 |   | Participant 2 |
 | ------------- | ------------- |
@@ -203,8 +202,6 @@ High heart rate > 80
 | ------------- | ------------- |
 | Heart Rate  | 67 beats/min  |
 | Severity  | 5  |
-| Preferred Vibration |   |
-| Reasons  |   |
 
 |   | Participant 3 |
 | ------------- | ------------- |
@@ -225,8 +222,7 @@ High heart rate > 80
 | ------------- | ------------- |
 | Heart Rate  | 78 beats/min  |
 | Severity  | 7  |
-| Preferred Vibration |   |
-| Reasons  |   |
+
 
 |   | Participant 4 |
 | ------------- | ------------- |
@@ -247,8 +243,7 @@ High heart rate > 80
 | ------------- | ------------- |
 | Heart Rate  | 79 beats/min  |
 | Severity  | 6  |
-| Preferred Vibration |   |
-| Reasons  |   |
+
 
 |   | Participant 5 |
 | ------------- | ------------- |
@@ -269,8 +264,7 @@ High heart rate > 80
 | ------------- | ------------- |
 | Heart Rate  | 70 beats/min  |
 | Severity  | 5  |
-| Preferred Vibration |   |
-| Reasons  |   |
+
 
 
 |   | Participant 6 |
@@ -292,8 +286,7 @@ High heart rate > 80
 | ------------- | ------------- |
 | Heart Rate  | 88 beats/min  |
 | Severity  | 3  |
-| Preferred Vibration |   |
-| Reasons  |   |
+
 
 |   | Participant 7 |
 | ------------- | ------------- |
@@ -314,8 +307,7 @@ High heart rate > 80
 | ------------- | ------------- |
 | Heart Rate  | 113 ~ 115 beats/min  |
 | Severity  | 8  |
-| Preferred Vibration |   |
-| Reasons  |   |
+
 
 |   | Participant 8 |
 | ------------- | ------------- |
@@ -336,8 +328,6 @@ High heart rate > 80
 | ------------- | ------------- |
 | Heart Rate  | 90 beats/min  |
 | Severity  | 7 |
-| Preferred Vibration |   |
-| Reasons  |   |
 
 |   | Participant 9 |
 | ------------- | ------------- |
@@ -358,8 +348,7 @@ High heart rate > 80
 | ------------- | ------------- |
 | Heart Rate  | 96 beats/min  |
 | Severity  | 9  |
-| Preferred Vibration |  |
-| Reasons  |   |
+
 
 |   | Participant 10 |
 | ------------- | ------------- |
@@ -380,8 +369,7 @@ High heart rate > 80
 | ------------- | ------------- |
 | Heart Rate  | 83 beats/min  |
 | Severity  | 5  |
-| Preferred Vibration |   |
-| Reasons  |   |
+
 
 
 
