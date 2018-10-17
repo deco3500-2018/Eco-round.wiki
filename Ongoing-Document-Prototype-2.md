@@ -102,8 +102,8 @@ After that, a pressure test will be conducted by providing them three different 
 | Participant 1  | Statistics |
 | ------------- | ------------- |
 | Average Heart Rate  | 62 beats/min  |
-| Preferred Vibration |  2 |
-| Reasons  |   |
+| Preferred Vibration pattern |  Vibration pattern 2 |
+| Reasons  | - low frequency and short vibration length are producing a clocking effect which kind of slows down the time and the tick-tock sound seem to produced a quiet and calm atmosphere |
 | Preferred level of Pressure  | 3  |
 | Reasons  |   |
 
@@ -180,6 +180,7 @@ After that, a pressure test will be conducted by providing them three different 
 | Reasons  |   |
 
 ### Evaluation and Analysis
+
 
 
 
