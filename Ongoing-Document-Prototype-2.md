@@ -181,7 +181,7 @@ After that, a pressure test will be conducted by providing them three different 
 
 ### Evaluation and Analysis
 
-+ Vibration Pattern
+#### Vibration Pattern
 
 - Low Heart Rate
 
@@ -197,7 +197,7 @@ Out of the 10 participants, there are still a slightly greater number of 4 parti
 
 In conclusion, we can see that the need for victims having low, normal and high heart rate could be slightly different. We could not know if victims with low and normal heart beat prefer a certain vibration pattern are due to a specific reasons or emotions they experienced but we know that they love vibration with high frequency and it probably because it produces more excitement than those with low frequency. While, victims with high heart rate prefer something that is slow and regular which enable them to enjoy the peaceful atmosphere that is created and feel secured thus relaxed. 
 
-+ Level of Pressure
+#### Level of Pressure
 
 Before the test, we expect that different heart rate might have a particular preference on the level of pressure of the vibration. However, to our surprise, regardless of low normal or high heart rate, 8  out of 10 participants prefer level 3 pressure which is the strongest in strength. None of the participants chose level 1 and look at the reasons they have provided, most of them stated that they like the strong vibration as it can be felt more easily and more active in producing sensory activity. This indicated that stronger vibration are more stimulating, therefore, we can drawn that there might not have a relation between the heart rate and the preference on the level of pressure produced by vibration. Stronger vibration are liked by all victims regardless of their heart rate level and this suggest that the strength of vibration is important to all vibration patterns and the strength of vibration should be kept consistent in for all victims. 
 
