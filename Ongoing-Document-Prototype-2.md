@@ -28,6 +28,8 @@ It was originally planned that vibration will not be implemented to our "Hug Pil
 There are hundreds of different vibration pattern exist in the world and every one of them are different in vibration frequency, vibration length. It is impossible to test all of the patterns, a few vibration patterns have been selected according to the research below.
 
 - why these vibration are doing good for helping women to cope with sexual harassment in entertainment place
+Retrieved from http://bestmassagechairguide.com/vibrational-massage-and-its-positive-effects-on-your-body/
+In this paper, it displayed some positive effects of vibrational massage. This therapy is focused on the various frequencies of vibrations on multiple parts of the human body according to different health conditions. With the use of electric massager or movements of the massage therapist, it relief both muscle tension and mental stress. It has been proven that vibration massage technique can reduce anxiety by positively impacting on the production of happy hormones and the level of serotonin in the physical body. 
 + What frequency or vibration length does people like in giving them comfort and mitigation? Focus on frequency and vibration length
 
 ## Implementation of Vibration
