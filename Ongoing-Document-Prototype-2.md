@@ -101,7 +101,82 @@ After that, a pressure test will be conducted by providing them three different 
 | Preferred level of Pressure  | 3  |
 | Reasons  |   |
 
+| Participant 2  | Statistics |
+| ------------- | ------------- |
+| Average Heart Rate  | 63 beats/min  |
+| Preferred Vibration |   |
+| Reasons  |   |
+| Preferred level of Pressure  | 2  |
+| Reasons  |   |
+
+| Participant 3  | Statistics |
+| ------------- | ------------- |
+| Average Heart Rate  | 69 beats/min  |
+| Preferred Vibration |   |
+| Reasons  |   |
+| Preferred level of Pressure  | 3  |
+| Reasons  |   |
+
+| Participant 4  | Statistics |
+| ------------- | ------------- |
+| Average Heart Rate  | 70 beats/min  |
+| Preferred Vibration |   |
+| Reasons  |   |
+| Preferred level of Pressure  | 4  |
+| Reasons  |   |
+
+| Participant 5  | Statistics |
+| ------------- | ------------- |
+| Average Heart Rate  | 74 beats/min  |
+| Preferred Vibration |   |
+| Reasons  |   |
+| Preferred level of Pressure  | 4  |
+| Reasons  |   |
+
+| Participant 6  | Statistics |
+| ------------- | ------------- |
+| Average Heart Rate  | 78 beats/min  |
+| Preferred Vibration |   |
+| Reasons  |   |
+| Preferred level of Pressure  | 3  |
+| Reasons  |   |
+
+| Participant 7  | Statistics |
+| ------------- | ------------- |
+| Average Heart Rate  | 80 beats/min  |
+| Preferred Vibration |   |
+| Reasons  |   |
+| Preferred level of Pressure  | 3  |
+| Reasons  |   |
+
+| Participant 8  | Statistics |
+| ------------- | ------------- |
+| Average Heart Rate  | 82 beats/min  |
+| Preferred Vibration |   |
+| Reasons  |   |
+| Preferred level of Pressure  | 1  |
+| Reasons  |   |
+
+| Participant 9  | Statistics |
+| ------------- | ------------- |
+| Average Heart Rate  | 92 beats/min  |
+| Preferred Vibration |   |
+| Reasons  |   |
+| Preferred level of Pressure  | 1  |
+| Reasons  |   |
+
+| Participant 10  | Statistics |
+| ------------- | ------------- |
+| Average Heart Rate  | 89 beats/min  |
+| Preferred Vibration |   |
+| Reasons  |   |
+| Preferred level of Pressure  | 1  |
+| Reasons  |   |
+
 ### Evaluation and Analysis
+
+
+
 ## Future Improvement and Limitation
 
 + Sample size is too small, conclusion is representative but not comprehensive
