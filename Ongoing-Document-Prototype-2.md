@@ -81,7 +81,7 @@ Based on the research paper we have found, physical comforting such as vibration
 
 We would like to find out if each group of victims with low, normal and high level of heartbeat shows a particular preference of vibration pattern according to the above choices. 
 
-Then a pressure preference is conducted too, as different groups of victims with low, normal and high heart rate might have different preference on the amount of pressure produced by the pillow. In order to produce the best user experience and to find out the relation between their heart rate and the preference on vibration pattern, test was conducted with the measuring unit stated as follow:
+Then a pressure preference is conducted too, as different groups of victims with low, normal and high heart rate might have different preference on the amount of pressure produced by the pillow. We hypothesised that the preference of different level of pressure might reflected by their heart rate. We would like to find out the relation between their heart rate and the corresponding preference on level of pressure. In order to produce the best user experience and to find out the relation between their heart rate and the preference on vibration pressure, test was conducted with the measuring unit stated as follow:
 
 Level 1: 1 vibration Motor
 Level 2: 2 vibration Motor
@@ -181,14 +181,32 @@ After that, a pressure test will be conducted by providing them three different 
 
 ### Evaluation and Analysis
 
++ Vibration Pattern
 
+- Low Heart Rate
 
+From the results collected we could see that there are 3 out of 10 participants are fall into the category of low heart rate. Out of the 3, 2 of them prefer the vibration pattern 3 and the rest prefer the vibration pattern 2. Vibration pattern 3 is high in frequency with long vibration length, we could see from the majority of their reasons for choosing 3 are that they love the long vibration length as it provides comfort and attention, the high frequency provide a consistent prompting that act as a massage to users which allow them to calm down and feel better. More importantly, since we have found out that the the higher the heart rate means that they consider themselves are facing the more severe cases of sexual harassment, they are experiencing stronger negative emotion. In this case, the low heart rate indicated that they are experiencing lesser negative emotion, we might infer from the results that they enjoy the vibration pattern might not because of they are using the vibration to reduce the negative emotion but more of enjoying the motion of the vibration itself which purely creates comfort to them.
+
+- Normal Heart Rate
+
+While there are also 3 out of 10 participants are under normal heart rate. Out of these 3, 2 of them prefer the vibration pattern 4 and the rest prefer the vibration pattern 3. Vibration pattern 4 is high in frequency with short vibration length while vibration pattern 3 is high in frequency with long vibration length. Since more participants prefer the vibration pattern 4, and their reasons such as strong motion, regularity in the vibration cycle and relaxing have shown that they love it might because of they enjoy the repeated motion, the short and sweet vibration creates a sense of prompting in user's sensory nerves which easily grabbing their attention and allows them to letting go of things they are stuck with. However, when comparing vibration patterns that grabbing attention and provide most amount of comfort, logically speaking the vibration pattern 3 might be more fall towards it as the longer vibration length allow users to experience the fullest strength of vibration than the short length. Therefore, we can only conclude that more people in our sample prefer the vibration pattern 4 might due to their personal preference and the sample size is too small for us to drawn a firm conclusion based on a typical trend.   
+
+- High Heart Rate
+
+Out of the 10 participants, there are still a slightly greater number of 4 participants are monitored to be considered as high heart rate. The higher the heart rate signifying that they consider their cases to be severe and by recalling it, they experience a greater negative emotion brought to them. By looking at their choices, 3 out of 4 participants selected the vibration pattern 1 and the rest have chosen the vibration pattern 3. The vibration pattern 1 is quite distinct from what the majority of participants chosen in the low and normal heart rate as it has a low frequency with long vibration length. Low frequency means the time interval between each oscillation is long and long vibration length will provide a clearer feeling for users. From the reason they have provided to us, "the slow motion are easier to calm down" which means the rhythm of the vibration is slow that comforting the user to feel easy and relaxed. The slow vibration make participant felt that the world is so quiet, this hints that their emotional status are slowly changing to a peaceful state while they are experiencing such vibration. Since the longer vibration length is stronger to be felt by users, it also contributed in creating the quiet and slow motion. One of the participants also stated that it provides reassurance, we can understand it by this vibration pattern seem to provide a sense of security to them too, where it could also be a reason that why they can calm down more easily. This kind of vibration could reduce the negative emotion such as anger, anxiety and frustration. However, sadness, offended and helplessness are still not solved, probably more features should be considered when dealing with these emotions. Therefore, we can conclude from our results that participants with stronger negative emotion might naturally tend to looking for activity or motions that enable them to calm down and feel better. 
+
+In conclusion, we can see that the need for victims having low, normal and high heart rate could be slightly different. We could not know if victims with low and normal heart beat prefer a certain vibration pattern are due to a specific reasons or emotions they experienced but we know that they love vibration with high frequency and it probably because it produces more excitement than those with low frequency. While, victims with high heart rate prefer something that is slow and regular which enable them to enjoy the peaceful atmosphere that is created and feel secured thus relaxed. 
+
++ Level of Pressure
+
+Before the test, we expect that different heart rate might have a particular preference on the level of pressure of the vibration. However, to our surprise, regardless of low normal or high heart rate, 8  out of 10 participants prefer level 3 pressure which is the strongest in strength. None of the participants chose level 1 and look at the reasons they have provided, most of them stated that they like the strong vibration as it can be felt more easily and more active in producing sensory activity. This indicated that stronger vibration are more stimulating, therefore, we can drawn that there might not have a relation between the heart rate and the preference on the level of pressure produced by vibration. Stronger vibration are liked by all victims regardless of their heart rate level and this suggest that the strength of vibration is important to all vibration patterns and the strength of vibration should be kept consistent in for all victims. 
 
 ## Future Improvement and Limitation
 
-+ Sample size is too small, conclusion is representative but not comprehensive
++ Sample size is too small, conclusion is representative but not comprehensive. Future test should include a larger sample size for more comprehensive analysis and evaluation. 
 + There are many external factors such as personality, emotional status at that period of time and challenges and things encountered before the test are all affecting the choice of vibration.
-+ 
++ Expand the test by observing the heart rate fluctuation during vibration, it could provide a clear understanding of the comfort level directly. 
++ Test procedure is long and tedious, probably a more suitable way of testing should be considered and developed so that less amount of work done but greatest results are produced.
 
 ## Reference
 
