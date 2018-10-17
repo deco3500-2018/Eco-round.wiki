@@ -102,7 +102,7 @@ After that, a pressure test will be conducted by providing them three different 
 | Participant 1  | Statistics |
 | ------------- | ------------- |
 | Average Heart Rate  | 62 beats/min  |
-| Preferred Vibration |   |
+| Preferred Vibration |  2 |
 | Reasons  |   |
 | Preferred level of Pressure  | 3  |
 | Reasons  |   |
@@ -110,15 +110,15 @@ After that, a pressure test will be conducted by providing them three different 
 | Participant 2  | Statistics |
 | ------------- | ------------- |
 | Average Heart Rate  | 63 beats/min  |
-| Preferred Vibration |   |
+| Preferred Vibration | 3  |
 | Reasons  |   |
-| Preferred level of Pressure  | 2  |
+| Preferred level of Pressure  | 3  |
 | Reasons  |   |
 
 | Participant 3  | Statistics |
 | ------------- | ------------- |
 | Average Heart Rate  | 69 beats/min  |
-| Preferred Vibration |   |
+| Preferred Vibration | 3  |
 | Reasons  |   |
 | Preferred level of Pressure  | 3  |
 | Reasons  |   |
@@ -126,17 +126,17 @@ After that, a pressure test will be conducted by providing them three different 
 | Participant 4  | Statistics |
 | ------------- | ------------- |
 | Average Heart Rate  | 70 beats/min  |
-| Preferred Vibration |   |
+| Preferred Vibration | 4  |
 | Reasons  |   |
-| Preferred level of Pressure  | 4  |
+| Preferred level of Pressure  | 2  |
 | Reasons  |   |
 
 | Participant 5  | Statistics |
 | ------------- | ------------- |
 | Average Heart Rate  | 74 beats/min  |
-| Preferred Vibration |   |
+| Preferred Vibration |  3 |
 | Reasons  |   |
-| Preferred level of Pressure  | 4  |
+| Preferred level of Pressure  | 3 |
 | Reasons  |   |
 
 | Participant 6  | Statistics |
