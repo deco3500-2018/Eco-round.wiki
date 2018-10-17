@@ -81,21 +81,21 @@ Based on the research paper we have found, physical comforting such as vibration
 
 We would like to find out if each group of victims with low, normal and high level of heartbeat shows a particular preference of vibration pattern according to the above choices. 
 
-Then a pressure preference is conducted too, as different groups of victims with low, normal and high heart rate might have different preference on the amount of pressure produced by the pillow. The measuring unit we are used are as follow:
+Then a pressure preference is conducted too, as different groups of victims with low, normal and high heart rate might have different preference on the amount of pressure produced by the pillow. In order to produce the best user experience and to find out the relation between their heart rate and the preference on vibration pattern, test was conducted with the measuring unit stated as follow:
 
-Level 1: 1 normal iPhone vibration
-Level 2: 2 normal iPhone vibration
-Level 3: 3 normal iPhone vibration
+Level 1: 1 vibration Motor
+Level 2: 2 vibration Motor
+Level 3: 3 vibration Motor
 
-The reason to choose using a normal iPhone vibration is that iPhone is something that we all familiar with and it is something we always used to have skin to skin contact (by using hand). It would be the most acceptable  basic unit for measuring pressure produced by a pillow. 
+The vibration motor we used for our prototype are "Mini vibration motor 2.7mm" in size. This mini vibration motor allow us to placed into the pillow with the right size and is useful in mocking the real product.
 
 ### Process
 
 Since we want to know the preference of a certain vibration pattern by victims with different level of heart rate, we will need to know their heart rate level, therefore, we would like to repeat the heartbeat test (refer to prototype 1) again with another 10 female victims. As if choosing the same group of females, their heart rate might not be accurate, as they probably will tell the same story and the repetitive of narrating their story will dilute the feeling toward the incident, hence the heart rate might not be representative to their preference of the vibration pattern. 
 
-By repeating the same process in prototype 1, then we moved on by giving them four types of vibration pattern to feel. Each of the vibration are given for 3-5 minutes for tester, allow a period of adapting and then after they are getting use to it, they might be able to comment on the comfort a particular vibration provided for them. Later on, they will rate the vibration pattern from 1-4, where 1 is being the most preferred vibration while 4 is being the least preferred vibration. Then they will provide reasons for it.
+By repeating the same process in prototype 1, then we moved on by giving them four types of vibration pattern to feel. Each of the vibration are given for 3-5 minutes to tester, allow a period of adapting and then after they are getting use to it, they might be able to comment on the comfort of a particular vibration provided to them. Later on, they will rate the vibration pattern from 1-4, where 1 is being the most preferred vibration while 4 is being the least preferred vibration. Then they will required to provide reasons for it.
 
-After that, a pressure test will be conducted by providing them three different levels of pressure. Just as the vibration pattern each of the vibration pressure are given for 3-5 minutes for tester, allow a period of adapting and then after they are getting use to it, they might be able to comment on the comfort a particular vibration pressure provided for them. Later on, they will rate the vibration pressure pattern from 1-3, where 1 is being the most preferred vibration while 3 is being the least preferred vibration. Then they will provide reasons for it.
+After that, a pressure test will be conducted by providing them three different levels of pressure. Just as the vibration pattern each of the vibration pressure are given for 3-5 minutes for tester, allow a period of adapting and then after they are getting use to it, they might be able to comment on the comfort a particular vibration pressure provided for them. Later on, they will rate the level of vibration pressure from 1-3, where 1 is being the most preferred level of vibration pressure while 3 is being the least preferred level of vibration pressure. Then they will required to provide reasons for it.
 
 ### Testing Results
 
