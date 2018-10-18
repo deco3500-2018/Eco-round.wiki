@@ -103,49 +103,49 @@ After that, a pressure test will be conducted by providing them three different 
 | ------------- | ------------- |
 | Average Heart Rate  | 62 beats/min  |
 | Preferred Vibration pattern |  Vibration pattern 2 |
-| Reasons  | - low frequency and short vibration length are producing a clocking effect which kind of slows down the time and the tick-tock sound seem to produced a quiet and calm atmosphere |
+| Reasons  | low frequency and short vibration length are producing a clocking effect which kind of slows down the time and the tick-tock sound seem to produced a quiet and calm atmosphere |
 | Preferred level of Pressure  | 3  |
-| Reasons  |   |
+| Reasons  | The strongest pressure of vibration is easily felt, as well as the intensity of level 3 vibration is suitable for the tester the best. |
 
 | Participant 2  | Statistics |
 | ------------- | ------------- |
 | Average Heart Rate  | 63 beats/min  |
 | Preferred Vibration | 3  |
-| Reasons  |   |
+| Reasons  | The high frequency and long vibration length are used to provide comforts, and it also draws attention from the users. The continuing vibration in a consistent prompting acts like the massage, helpful for relax. |
 | Preferred level of Pressure  | 3  |
-| Reasons  |   |
+| Reasons  | The level 3 vibration is the strongest in the all 3 kinds vibration. The other two is a bit slight, and not very obvious to feel them.  |
 
 | Participant 3  | Statistics |
 | ------------- | ------------- |
 | Average Heart Rate  | 69 beats/min  |
 | Preferred Vibration | 3  |
-| Reasons  |   |
+| Reasons  |  The high frequency and long vibration length managed to make the tester feel comfortable to feel that. When the tester fell in this kind vibration, the tester was quite enjoyable and feeling better. |
 | Preferred level of Pressure  | 3  |
-| Reasons  |   |
+| Reasons  | The stronger vibration will bring more stimulating, and level 3 vibration is the strongest out of three.  |
 
 | Participant 4  | Statistics |
 | ------------- | ------------- |
 | Average Heart Rate  | 70 beats/min  |
 | Preferred Vibration | 4  |
-| Reasons  |   |
+| Reasons  | The high frequency with the short vibration length is like a strong motion, hence the tester prefer this kind of vibration because the tester really enjoy the repeated with high frequency vibration.  |
 | Preferred level of Pressure  | 2  |
-| Reasons  |   |
+| Reasons  |  The level 2 pressure of vibration brings the most comforts, and it is neither weak and nor strong. |
 
 | Participant 5  | Statistics |
 | ------------- | ------------- |
 | Average Heart Rate  | 74 beats/min  |
 | Preferred Vibration |  3 |
-| Reasons  |   |
+| Reasons  |  The high frequency, long vibration length vibration created a pure massage environment that the tester immersed inside. No other kinds of vibration can do this again. In particular, the short vibration is easy to impact the tester have a sense of prompting and disturb the tester. |
 | Preferred level of Pressure  | 3 |
-| Reasons  |   |
+| Reasons  |  All of the three kinds pressure of vibration are not strong enough for the tester, but the level 3 vibration is the strongest in these three kinds. |
 
 | Participant 6  | Statistics |
 | ------------- | ------------- |
 | Average Heart Rate  | 78 beats/min  |
 | Preferred Vibration | 4  |
-| Reasons  |   |
+| Reasons  | The high frequency with the short vibration length vibration the tester preferred. The tester thought this kind of vibration is the only one can make him calm down and relax out of four kinds.  |
 | Preferred level of Pressure  | 2  |
-| Reasons  |   |
+| Reasons  | The level 2 vibration is strong enough for him. And the tester felt excited after experiencing the level 3 vibration instead of calm down.  |
 
 | Participant 7  | Statistics |
 | ------------- | ------------- |
