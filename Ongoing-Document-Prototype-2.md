@@ -98,11 +98,12 @@ By repeating the same process in prototype 1, then we moved on by giving them fo
 After that, a pressure test will be conducted by providing them three different levels of pressure. Just as the vibration pattern each of the vibration pressure are given for 3-5 minutes for tester, allow a period of adapting and then after they are getting use to it, they might be able to comment on the comfort a particular vibration pressure provided for them. Later on, they will select the most preferred level of vibration pressure  provide reasons for it.
 
 ### Testing Results
+* "Preferred Vibration" refers to the Vibration Pattern mentioned above.
 
 | Participant 1  | Statistics |
 | ------------- | ------------- |
 | Average Heart Rate  | 62 beats/min  |
-| Preferred Vibration pattern |  Vibration pattern 2 |
+| Preferred Vibration  |  Vibration pattern 2 |
 | Reasons  | low frequency and short vibration length are producing a clocking effect which kind of slows down the time and the tick-tock sound seem to produced a quiet and calm atmosphere |
 | Preferred level of Pressure  | 3  |
 | Reasons  | The strongest pressure of vibration is easily felt, as well as the intensity of level 3 vibration is suitable for the tester the best. |
