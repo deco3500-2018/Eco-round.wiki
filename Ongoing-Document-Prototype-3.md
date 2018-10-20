@@ -33,5 +33,13 @@ How is it conducted
 
 
 ### Evaluation and Analysis
+## Consideration
+
+- How to add the vibration into the pillow ? 
+
+- Which part of the pillow will be placed the vibration ?
+
+- How many motors will be needed?
+
 ## Future Improvement and Limitation
 ## Reference
