@@ -36,6 +36,10 @@ In this paper, it displayed some positive effects of vibrational massage. This t
 
 + What frequency or vibration length does people like in giving them comfort and mitigation? Focus on frequency and vibration length
 
+
+
+In acute whole-body vibration WBV effect studies utilising vibration frequencies ranging from 20 to 50-Hz, while some studies favored 30-Hz, some other preferred frequencies 50-Hz. This article aims to study the impacts of two different rates of whole-body vibration healing on knee extensors muscle strength in healthy young women participants. Twenty-two healthy young women aged between 22 and 31 were evenly and randomly allocated into 30-Hz and 50-Hz groups. This WBV training program consists of 24 sessions on the asynchronous vertical platform (peak-to-peak displacement: 2-4mm; semi-squat, one-legged squat, and lunge positions on the right leg; set numbers: three times per week for eight weeks). The isometric and dynamic strength of the knee extensors were measured before and at the end of the supervised training program.
+Regarding the 30-Hz group, there was a considerable rise in the maximal voluntary isometric contraction (p=0.039), and the concentric peak torque (p=0.018) of knee extensors and these changes were significant (p<0.05) compared with the 50 Hz group. Besides, the eccentric peak torque of the knee extensors was increased significantly in both groups (p<0.05). However, there was no significant difference between the 30-Hz and 50-Hz group (p=0.873). To summary up, within the eight weeks of WBV training process in two groups, it shows 30-Hz was more effective than 50-Hz to improve the isometric contraction and dynamic strength of knee extensors.
 ## Implementation of Vibration
 
 ### Vibration
