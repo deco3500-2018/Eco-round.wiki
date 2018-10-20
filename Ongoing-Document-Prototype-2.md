@@ -156,25 +156,25 @@ After that, a pressure test will be conducted by providing them three different 
 | ------------- | ------------- |
 | Average Heart Rate  | 80 beats/min  |
 | Preferred Vibration | 1  |
-| Reasons  |   |
+| Reasons  | The low frequency with long vibration length makes participants feel easy to calm down, and the tester can have a devotional time regarding cognitive thinking.  |
 | Preferred level of Pressure  | 3  |
-| Reasons  |   |
+| Reasons  | The strongest pressure enhances the capability of responsitivity and interactivity. Under this pressure, tester felt being noticed and cared.  |
 
 | Participant 8  | Statistics |
 | ------------- | ------------- |
 | Average Heart Rate  | 82 beats/min  |
 | Preferred Vibration | 1  |
-| Reasons  |   |
+| Reasons  | When the user was experiencing slow vibration,  the tester felt the world is so quiet, smooth and relaxed. The emotion was slowly transferred into a peaceful state. |
 | Preferred level of Pressure  | 3  |
-| Reasons  |   |
+| Reasons  | The stronger the pressure, the accurate the sensitivity. Thus, people felt being shared their physical and emotional pain.  |
 
 | Participant 9  | Statistics |
 | ------------- | ------------- |
 | Average Heart Rate  | 92 beats/min  |
 | Preferred Vibration |  1 |
-| Reasons  |   |
+| Reasons  | This participant mentioned the slow vibration provides the sense of security. Feeling secured can eliminate negative emotions such as anger, frustration, and anxiety.  |
 | Preferred level of Pressure  | 3 |
-| Reasons  |   |
+| Reasons  | The strongest pressure made the user feel being tightly hugged by close friends and family. It means gaining more supports and faiths.  |
 
 | Participant 10  | Statistics |
 | ------------- | ------------- |
