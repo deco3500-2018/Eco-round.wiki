@@ -13,7 +13,7 @@ Color is the characteristic of human visual perception described through color c
 We believed that these four features of the pillow is important to be considered. This is because, they effectively impact the feeling and emotions of users in some aspects. Also, the satisfied pillow appearance might improve user experience. Hence we considered them.
 
 
-## Relative Researches
+## Categories with Relative Researches
 
 ### Color Selection
 
@@ -31,10 +31,27 @@ Purple - associated with creativity, royalty and wealth; often used to soothe or
 
 Blue -  evokes feelings of calmness, spirituality, security and trust; dark blues are great for corporate because it helps give a professional feel; light blues give a more relaxing, friendly feel
 
-
-
-
 ### Shape Selection
+
+- “J” shaped pillow
+
+The most “J” shaped pillows are recognised the pregnancy pillow in the market, but they are not just good for pregnant females. It also acts on the normal people. For example, the “J” shaped pillow will help the users’ blood circulation, provide extra support in the meantime. 
+
+- “U” shaped pillow
+
+The most “U” shaped pillow are recognised both the pregnancy pillow and the travel pillow. The “U”-shape is used to crad the head and neck of the user whatever the users are sitting or lying.
+
+- “O” shaped pillow
+
+The "O" shaped pillow could support both a adult and a child, while the most pillows are concreting on support one specific area of human body and shape-limited. However, it is not effected so much. But the size of the "O" shaped pillow should be well considered.
+
+- Common pillow
+
+
+
+
+
+
 
 ### Texture Selection
 
@@ -64,4 +81,14 @@ How is it conducted
 
 ## Future Improvement and Limitation
 ## Reference
+
 How color impacts emotions and behaviors - https://99designs.com.au/blog/tips/how-color-impacts-emotions-and-behaviors/ 
+
+7 Benefits of Using the Right Body Pillow During Your Pregnancy - https://www.cheercollection.com/blogs/guides/7-benefits-to-using-the-right-body-pillow-during-pregnancy 
+
+Travel Pillow - https://patentimages.storage.googleapis.com/ff/57/47/85a351924d4aa7/US6230349.pdf 
+
+Reconfigurable support pillow - https://patentimages.storage.googleapis.com/d8/0f/3b/51edc05078b801/US7886381.pdf 
+
+
+
