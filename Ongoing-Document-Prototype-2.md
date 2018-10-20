@@ -180,9 +180,9 @@ After that, a pressure test will be conducted by providing them three different 
 | ------------- | ------------- |
 | Average Heart Rate  | 89 beats/min  |
 | Preferred Vibration | 3  |
-| Reasons  |   |
+| Reasons  | Vibration pattern 3 provides longer length which benefits bringing comforts and attention.  Also, peace was felt due to the consistency of high frequency.  |
 | Preferred level of Pressure  | 3  |
-| Reasons  |   |
+| Reasons  | The highest pressure could drag the user out of sadness, isolation, loneliness. The user felt accompanied.|
 
 ### Evaluation and Analysis
 
