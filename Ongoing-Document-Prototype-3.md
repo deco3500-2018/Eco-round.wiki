@@ -96,7 +96,6 @@ How is it conducted
 ## Reference
 
 How color impacts emotions and behaviors - https://99designs.com.au/blog/tips/how-color-impacts-emotions-and-behaviors/ 
-
 7 Benefits of Using the Right Body Pillow During Your Pregnancy - https://www.cheercollection.com/blogs/guides/7-benefits-to-using-the-right-body-pillow-during-pregnancy 
 
 Travel Pillow - https://patentimages.storage.googleapis.com/ff/57/47/85a351924d4aa7/US6230349.pdf 
@@ -104,7 +103,6 @@ Travel Pillow - https://patentimages.storage.googleapis.com/ff/57/47/85a351924d4
 Reconfigurable support pillow - https://patentimages.storage.googleapis.com/d8/0f/3b/51edc05078b801/US7886381.pdf 
 
 Pillow Fabric 101 - https://www.doityourself.com/stry/what-are-the-best-materials-for-pillow-cases 
-
 The Wool Life - http://www.thewoollife.com/will-a-wool-pillow-help-you-sleep-better/ 
 
 Hullo - https://hullopillow.com/faq/ 
