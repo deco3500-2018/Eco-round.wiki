@@ -9,9 +9,16 @@ We found out the testers, who under the different heart beat frequency have the 
 
 what we are going to do in this round and aim
 
-## Research on the chosen vibration patterns
+## Relative Researches
 
-- why these vibration are doing good for helping women to cope with sexual harassment in entertainment place
+### Color Selection
+
+### Material Selection
+
+### Texture Selection
+
+### Size Selection
+
 
 
 
