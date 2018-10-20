@@ -8,7 +8,8 @@ We found out the testers, who under the different heart beat frequency have the 
 
 During the previous prototypes, we had already done testing the main technological features, vibrations and heart beat detection. In this round of prototype, we moved on the non-technological features of the hug pillow. We aim to find out the users' preference on the appearance of the pillow. The mainly non-technological features include color, shape, size, as well as the texture.
 
-Color is the characteristic of human visual perception described through color categories, with names such as red. Shape is the form of an object or its external boundary, outline, or external surface. Size is the magnitude or dimensions of a thing. Size can be measured as length, width, height, diameter, perimeter, area, volume, or mass. Texture is the appearance of the pillow surface.
+Color is the characteristic of human visual perception described through color categories, with names such as red. Shape is the form of an object or its external boundary, outline, or external surface. Size is the magnitude or dimensions of a thing. Size can be measured as length, width, height, diameter, perimeter, area, volume, or mass. Texture is the fillers inside the pillow.
+
 
 We believed that these four features of the pillow is important to be considered. This is because, they effectively impact the feeling and emotions of users in some aspects. Also, the satisfied pillow appearance might improve user experience. Hence we considered them.
 
@@ -48,14 +49,26 @@ The "O" shaped pillow could support both a adult and a child, while the most pil
 - Common pillow
 
 
-
-
-
-
-
 ### Texture Selection
 
+Based on the comfort, resilience, cost and to a lesser extent for ethical and health reasons, the most common synthetic fillers of the pillow are feathers, or down, wool, cotton (particularly in India), buckwheat (in Asia).
+
+- Wool
+
+The wool pillow will help people sleep well because of its lots of advantages. For example, it reduces sleeping heart rate and sleep disturbances; wicks away moisture and helps the body reach ideal sleep temperature; keeps you warm in winter and cool in the summer; does not support the growth of dust-mites, etc.
+
+- Cotton
+
+Freshly laundered and lightly starched cotton has a very crisp feel to it. It is absorbent and gentle on your skin. Cotton pillowcases will bunch up, however, and can make non-permanent crease marks on your skin. Cotton is cool to sleep on and absorbent. Cotton is generally affordable and can be found anywhere.
+
+- Buckwheat
+
+Buckwheat pillows have some benefits, rather than the other traditional pillow fill like foam or feathers. Most significantly, buckwheat pillows do not collapse under the weight of your head, which conforms perfectly to the unique shape of your head and neck providing support that most pillows lack. This is also good for the weight of head distributed evenly. On the other hand, the buckwheat pillows are also an economic choice – they tend to have a much longer lifespan than most pillow types.
+
+
 ### Size Selection
+
+According to the prototype, this is not the real product need to have all things consideration. We decided to consider the size of the hug pillow at the beginning. However, it is only the prototype, so we are not focus on the comfortless through size.
 
 
 
@@ -90,5 +103,9 @@ Travel Pillow - https://patentimages.storage.googleapis.com/ff/57/47/85a351924d4
 
 Reconfigurable support pillow - https://patentimages.storage.googleapis.com/d8/0f/3b/51edc05078b801/US7886381.pdf 
 
+Pillow Fabric 101 - https://www.doityourself.com/stry/what-are-the-best-materials-for-pillow-cases 
 
+The Wool Life - http://www.thewoollife.com/will-a-wool-pillow-help-you-sleep-better/ 
+
+Hullo - https://hullopillow.com/faq/ 
 
