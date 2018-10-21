@@ -208,9 +208,16 @@ Then for texture, from the results we could see that there are 7 out of 9 partic
 
 From the results collect from test 2, we could see that there are a total of 4 people choose "J" shape, 2 people choose normal shape, 2 people choose "O" shape and 1 people prefer "U" shape. From the reasons they give, basically, they think "J" shape pillow would better support their body and get fully wrapped. Based on the research we make, "J" shaped pillow is designed according to the nature curve of body shape and it follows the natural contour of our body. It could support people's back to help prevent sciatica and lower back pain. By holding the pillow, users would have the feeling as if they are being hugged. This is useful for providing comfort as victims would be feeling helpless and lonely and in this way, they will feel warm and safe.
 
+* Conclusion
+
+As discussed above, we conclude that designing a cotton made blue pillow in shape "J" would be the most appropriate way according to our context and could maximize the purpose of providing comfort to the largest extent.
+
 ## Consideration
 
 - How to add the vibration into the pillow ? 
+
+  We use the Arduino with "Mini vibration motor 2.7mm" to achieve our vibration function, thus we are considering how the device could be fitted into the pillow. Besides, 
+and how to make the vibration be felt by users.
 
 - Which part of the pillow will be placed the vibration ?
 
