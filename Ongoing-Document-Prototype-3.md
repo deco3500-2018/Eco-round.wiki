@@ -213,17 +213,21 @@ From the results collect from test 2, we could see that there are a total of 4 p
 As discussed above, we conclude that designing a cotton made blue pillow in shape "J" would be the most appropriate way according to our context and could maximize the purpose of providing comfort to the largest extent.
 
 ## Consideration
+  We use the Arduino with "Mini vibration motor 2.7mm" to achieve our vibration function, thus we are considering how the device could be fitted into the pillow. Besides, the pillow would be filled up with cotton fillers, so that we need to figure out how to enlarge the vibration effect and users could feel it through the cotton fillers.
 
 - How to add the vibration into the pillow ? 
-
-  We use the Arduino with "Mini vibration motor 2.7mm" to achieve our vibration function, thus we are considering how the device could be fitted into the pillow. Besides, 
-and how to make the vibration be felt by users.
 
 - Which part of the pillow will be placed the vibration ?
 
 - How many motors will be needed?
 
 ## Future Improvement and Limitation
+- Test is too subjective and could be influenced by many external factors such as personality and such.
+
+- Sample size for each severity group could be enlarged.
+
+- Color and texture are tested together. There might exist potential effects between each other which could possibly influence participants choices.
+
 ## Reference
 
 How color impacts emotions and behaviors - https://99designs.com.au/blog/tips/how-color-impacts-emotions-and-behaviors/ 
