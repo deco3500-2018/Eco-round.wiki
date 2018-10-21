@@ -85,7 +85,7 @@ Last, texture preference is conducted as well. We thought that there could be a 
 
 ### Process
 
-There are a total of 10 female victims participant in this test. Participants have been through different severity levels of sexual harassment. As if only choosing victims who have been through similar situations, there might be biased and we want to take the entire target group into consideration in order to ensure our test's comprehensiveness. Severity levels could be as follow:
+There are a total of 9 female victims participant in this test. Participants have been through different severity levels of sexual harassment. As if only choosing victims who have been through similar situations, there might be biased and we want to take the entire target group into consideration in order to ensure our test's comprehensiveness. Severity levels could be as follow:
 
 Level 1: Light degree of severity level
 
@@ -119,82 +119,74 @@ For test 2, we will buy pillows of corresponding shapes from markets and give th
 
 | Participant 1  | Statistics |
 | ------------- | ------------- |
-| Severity Level  |  |
-| Preferred Dyads |  |
-| Reasons  |  |
-| Preferred Shape  |  |
+| Severity Level  | 1 |
+| Preferred Dyads | 4 |
+| Reasons  | I feel warm by seeing color orange and wools tend to be warmer than others. |
+| Preferred Shape  | “J” shaped |
 | Reasons  | |
 
 | Participant 2  | Statistics |
 | ------------- | ------------- |
-| Severity Level  |  |
-| Preferred Dyads |  |
-| Reasons  |  |
+| Severity Level  | 1 |
+| Preferred Dyads | 8 |
+| Reasons  | I feel so energetic by seeing color yellow and somehow see a ray of hope. My skin is sensitive and I could only adapt to natural materials like cotton. |
 | Preferred Shape  |  |
 | Reasons  | |
 
 | Participant 3  | Statistics |
 | ------------- | ------------- |
-| Severity Level  |  |
-| Preferred Dyads |  |
-| Reasons  |  |
+| Severity Level  | 1 |
+| Preferred Dyads | 14 |
+| Reasons  | I feel serene by seeing color blue and I thought it could help me to fall asleep at night. I have skin allergies and cotton is safe for me.|
 | Preferred Shape  |  |
 | Reasons  | |
 
 | Participant 4  | Statistics |
 | ------------- | ------------- |
-| Severity Level  |  |
-| Preferred Dyads |  |
-| Reasons  |  |
+| Severity Level  | 2 |
+| Preferred Dyads | 11 |
+| Reasons  | Purple calms and soothes me. And I wear cotton made clothes the most. |
 | Preferred Shape  |  |
 | Reasons  | |
 
 | Participant 5  | Statistics |
 | ------------- | ------------- |
-| Severity Level  |  |
-| Preferred Dyads |  |
-| Reasons  |  |
-| Preferred Shape  |  |
+| Severity Level  | 2 |
+| Preferred Dyads | 14 |
+| Reasons  | I feel safe with a blue pillow. Cotton is a durable fabric and easy to wash. |
+| Preferred Shape  | “J” shaped |
 | Reasons  | |
 
 | Participant 6  | Statistics |
 | ------------- | ------------- |
-| Severity Level  |  |
-| Preferred Dyads |  |
-| Reasons  |  |
+| Severity Level  |  2|
+| Preferred Dyads | 14 |
+| Reasons  | Blue reminds me of the ocean and it is so accepting. Cotton is soft and comfortable. |
 | Preferred Shape  |  |
 | Reasons  | |
 
 | Participant 7  | Statistics |
 | ------------- | ------------- |
-| Severity Level  |  |
-| Preferred Dyads |  |
-| Reasons  |  |
-| Preferred Shape  |  |
+| Severity Level  | 3 |
+| Preferred Dyads | 10 |
+| Reasons  | Purple makes me associate to lavender and I feel so peaceful. Wools are soft. |
+| Preferred Shape  | “J” shaped |
 | Reasons  | |
 
 | Participant 8  | Statistics |
 | ------------- | ------------- |
-| Severity Level  |  |
-| Preferred Dyads |  |
-| Reasons  |  |
+| Severity Level  | 3 |
+| Preferred Dyads | 5 |
+| Reasons  | I just like orange and I thought cotton is durable. |
 | Preferred Shape  |  |
 | Reasons  | |
 
 | Participant 9  | Statistics |
 | ------------- | ------------- |
-| Severity Level  |  |
-| Preferred Dyads |  |
-| Reasons  |  |
-| Preferred Shape  |  |
-| Reasons  | |
-
-| Participant 10  | Statistics |
-| ------------- | ------------- |
-| Severity Level  |  |
-| Preferred Dyads |  |
-| Reasons  |  |
-| Preferred Shape  |  |
+| Severity Level  | 3 |
+| Preferred Dyads | 14 |
+| Reasons  | Blue makes me calm down. I sweat a lot and cotton could keep me dry. |
+| Preferred Shape  | “J” shaped |
 | Reasons  | |
 
 ### Evaluation and Analysis
