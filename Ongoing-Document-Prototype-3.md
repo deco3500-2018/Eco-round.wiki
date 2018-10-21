@@ -75,7 +75,18 @@ According to the prototype, this is not the real product need to have all things
 
 ## Testing Process
 ### Testing Agenda
+Based on our design choice as hug pillow and corresponding research that we did, design aspects such as color, shape and texture would have various effects of victims' feelings and emotion state. Considerably choosing the most appropriate combination of color, shape and texture would maximize its purpose as producing comfort. Thus, we managed to narrowed down these three aspects to the following categories:
 
+1. Color: red, orange, yellow, purple and blue
+
+2. Shape: "J", "O", "U" and common pillow shape as a square 
+
+3. Texture: wool, cotton and buckwheat
+
+We would like to find out if each group of victims with low, normal and high level of heartbeat shows a particular preference of pillow's physical appearance according to the above choices.
+
+ 
+ 
 
 ### Process
 
