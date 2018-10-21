@@ -85,14 +85,31 @@ Last, texture preference is conducted as well. We thought that there could be a 
 
 ### Process
 
-There are a total of 10 female victims participant in this test. Participants have been through different severity levels of sexual harassment. As if only choosing victims who have been through similar situations, there might be biased and we want to take the entire target group into consideration in order to ensure our test's comprehensiveness. Above three perspectives as 
-color, texture and shape would be tested in two tests:
+There are a total of 10 female victims participant in this test. Participants have been through different severity levels of sexual harassment. As if only choosing victims who have been through similar situations, there might be biased and we want to take the entire target group into consideration in order to ensure our test's comprehensiveness. Severity levels could be as follow:
+
+Level 1: Light degree of severity level
+
+Level 2: Medium degree of severity level
+
+Level 3: Severe degree of severity level
+
+Above three perspectives as color, texture and shape would be tested in two tests:
 
 Test 1: Preference of the permutation and combination of each color and texture
 
 Test 2: Preference of different shapes
 
-For test 1, we give them a total of 15 pieces of cloth, including the three textures in five colors respectively. These materials are presented according to colors, participants are expected to choose their color preferences first. Then touching the three textures based on their color choice in order to find out their most preferred color-texture dyads. After they make their choice, we will further ask the reasons for it.
+For test 1, we give them a total of 15 pieces of cloth, including the three textures in five colors respectively. Color-texture dyads are numbered according to the following graph:
+
+| No. | Wool |Cotton|Buckwheat|
+| ------------- | ------------- |---|---|
+|Red|1|2|3|
+|Orange|4 |5|6|
+|Yellow|7  |8|9|
+|Purple|10  |11|12|
+|Blue| 13 |14|15|
+
+These materials are presented according to colors, participants are expected to choose their color preferences first. Then touching the three textures based on their color choice in order to find out their most preferred color-texture dyads. After they make their choice, we will further ask the reasons for it.
 
 For test 2, we will buy pillows of corresponding shapes from markets and give them to participants to feel. They might be able to comment on the comfort a particular shape of pillow could bring to them. And they will choose their most preferred one and provide reasons for their choice.
 
@@ -181,6 +198,10 @@ For test 2, we will buy pillows of corresponding shapes from markets and give th
 | Reasons  | |
 
 ### Evaluation and Analysis
+* Color-texture dyads
+
+* Texture Preference
+
 ## Consideration
 
 - How to add the vibration into the pillow ? 
