@@ -192,6 +192,8 @@ For test 2, we will buy pillows of corresponding shapes from markets and give th
 ### Evaluation and Analysis
 * Color-texture dyads
 
+Start with the color, from the results collected we could see that there are no participants choose color red, 1 participants choose yellow, 2 participants choose purple, 2 participants choose orange and 4 participants choose blue. Clearly, victims prefer using blue the most compared to others. We could see from the majority of their reasons for choosing blue are that they think blue could make them calm down and soothes them. This is true as based on our research, blue calls to mind feelings of calmness or serenity. It is often described as peaceful, tranquil, secure and orderly. Consider the context where our participants have all been through different extents of sexual harassment, we think that they might feel panic, perplexed and could rarely sleep. Thus we need to design our pillow in a way so that it could help victims to feel safe and calm. One participates mention that blue reminds her of ocean. This is a good symptom as ocean gives a feeling of accommodation and this would make victims feel that they are not alone which could better provide comfort.
+
 * Texture Preference
 
 ## Consideration
