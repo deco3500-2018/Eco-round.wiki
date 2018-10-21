@@ -98,7 +98,87 @@ For test 2, we will buy pillows of corresponding shapes from markets and give th
 
 ### Testing Results
 
+* "Preferred Dyads" refers to the color-texture dyads mentioned above. And "Severity Level" refers to the severity level of sexual harassment that they have been through.
 
+| Participant 1  | Statistics |
+| ------------- | ------------- |
+| Severity Level  |  |
+| Preferred Dyads |  |
+| Reasons  |  |
+| Preferred Shape  |  |
+| Reasons  | |
+
+| Participant 2  | Statistics |
+| ------------- | ------------- |
+| Severity Level  |  |
+| Preferred Dyads |  |
+| Reasons  |  |
+| Preferred Shape  |  |
+| Reasons  | |
+
+| Participant 3  | Statistics |
+| ------------- | ------------- |
+| Severity Level  |  |
+| Preferred Dyads |  |
+| Reasons  |  |
+| Preferred Shape  |  |
+| Reasons  | |
+
+| Participant 4  | Statistics |
+| ------------- | ------------- |
+| Severity Level  |  |
+| Preferred Dyads |  |
+| Reasons  |  |
+| Preferred Shape  |  |
+| Reasons  | |
+
+| Participant 5  | Statistics |
+| ------------- | ------------- |
+| Severity Level  |  |
+| Preferred Dyads |  |
+| Reasons  |  |
+| Preferred Shape  |  |
+| Reasons  | |
+
+| Participant 6  | Statistics |
+| ------------- | ------------- |
+| Severity Level  |  |
+| Preferred Dyads |  |
+| Reasons  |  |
+| Preferred Shape  |  |
+| Reasons  | |
+
+| Participant 7  | Statistics |
+| ------------- | ------------- |
+| Severity Level  |  |
+| Preferred Dyads |  |
+| Reasons  |  |
+| Preferred Shape  |  |
+| Reasons  | |
+
+| Participant 8  | Statistics |
+| ------------- | ------------- |
+| Severity Level  |  |
+| Preferred Dyads |  |
+| Reasons  |  |
+| Preferred Shape  |  |
+| Reasons  | |
+
+| Participant 9  | Statistics |
+| ------------- | ------------- |
+| Severity Level  |  |
+| Preferred Dyads |  |
+| Reasons  |  |
+| Preferred Shape  |  |
+| Reasons  | |
+
+| Participant 10  | Statistics |
+| ------------- | ------------- |
+| Severity Level  |  |
+| Preferred Dyads |  |
+| Reasons  |  |
+| Preferred Shape  |  |
+| Reasons  | |
 
 ### Evaluation and Analysis
 ## Consideration
