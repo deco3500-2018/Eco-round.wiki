@@ -196,15 +196,17 @@ Start with the color, from the results collected we could see that there are no 
 
 Then for texture, from the results we could see that there are 7 out of 9 participants prefer using cotton, 2 participants choose wools whereas no people choose buckwheat. Majority of people choose cotton because they think cotton is durable, sweat absorbing, easy to wash and would not cause allergy. Based on these responses, we could summarize that cotton have the following advantages：
 
- - Moisture control: cotton fabric is breathable and transmits moisture away from body and is absorbent and removes liquid from the skin.
+ 1. Moisture control: cotton fabric is breathable and transmits moisture away from body and is absorbent and removes liquid from the skin.
 
- - Hypoallergenic: cotton fabric rarely causes allergic reactions and wearing cotton is often recommended for people with skin allergies.
+ 2. Hypoallergenic: cotton fabric rarely causes allergic reactions and wearing cotton is often recommended for people with skin allergies.
 
- - Comfort: cotton fabric is soft and easily stretches, making it a comfortable fabric to wear.
+ 3. Comfort: cotton fabric is soft and easily stretches, making it a comfortable fabric to wear.
 
- - Durability: cotton has a high tensile strength, making it strong, durable and less likely to rip or tear.
+ 4. Durability: cotton has a high tensile strength, making it strong, durable and less likely to rip or tear.
 
-* Texture Preference
+* Shape Preference
+
+From the results collect from test 2, we could see that there are a total of 4 people choose "J" shape, 2 people choose normal shape, 2 people choose "O" shape and 1 people prefer "U" shape. From the reasons they give, basically, they think "J" shape pillow would better support their body and get fully wrapped. Based on the research we make, "J" shaped pillow is designed according to the nature curve of body shape and it follows the natural contour of our body. It could support people's back to help prevent sciatica and lower back pain. By holding the pillow, users would have the feeling as if they are being hugged. This is useful for providing comfort as victims would be feeling helpless and lonely and in this way, they will feel warm and safe.
 
 ## Consideration
 
