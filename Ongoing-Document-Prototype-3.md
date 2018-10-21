@@ -194,6 +194,16 @@ For test 2, we will buy pillows of corresponding shapes from markets and give th
 
 Start with the color, from the results collected we could see that there are no participants choose color red, 1 participants choose yellow, 2 participants choose purple, 2 participants choose orange and 4 participants choose blue. Clearly, victims prefer using blue the most compared to others. We could see from the majority of their reasons for choosing blue are that they think blue could make them calm down and soothes them. This is true as based on our research, blue calls to mind feelings of calmness or serenity. It is often described as peaceful, tranquil, secure and orderly. Consider the context where our participants have all been through different extents of sexual harassment, we think that they might feel panic, perplexed and could rarely sleep. Thus we need to design our pillow in a way so that it could help victims to feel safe and calm. One participates mention that blue reminds her of ocean. This is a good symptom as ocean gives a feeling of accommodation and this would make victims feel that they are not alone which could better provide comfort.
 
+Then for texture, from the results we could see that there are 7 out of 9 participants prefer using cotton, 2 participants choose wools whereas no people choose buckwheat. Majority of people choose cotton because they think cotton is durable, sweat absorbing, easy to wash and would not cause allergy. Based on these responses, we could summarize that cotton have the following advantages：
+
+ - Moisture control: cotton fabric is breathable and transmits moisture away from body and is absorbent and removes liquid from the skin.
+
+ - Hypoallergenic: cotton fabric rarely causes allergic reactions and wearing cotton is often recommended for people with skin allergies.
+
+ - Comfort: cotton fabric is soft and easily stretches, making it a comfortable fabric to wear.
+
+ - Durability: cotton has a high tensile strength, making it strong, durable and less likely to rip or tear.
+
 * Texture Preference
 
 ## Consideration
