@@ -123,31 +123,31 @@ For test 2, we will buy pillows of corresponding shapes from markets and give th
 | Preferred Dyads | 4 |
 | Reasons  | I feel warm by seeing color orange and wools tend to be warmer than others. |
 | Preferred Shape  | “J” shaped |
-| Reasons  | |
+| Reasons  | I have low back pain, and I thought this could support my back which is good.|
 
 | Participant 2  | Statistics |
 | ------------- | ------------- |
 | Severity Level  | 1 |
 | Preferred Dyads | 8 |
 | Reasons  | I feel so energetic by seeing color yellow and somehow see a ray of hope. My skin is sensitive and I could only adapt to natural materials like cotton. |
-| Preferred Shape  |  |
-| Reasons  | |
+| Preferred Shape  | Normal shaped |
+| Reasons  | Despite its functions, I could also simply use it for sleeping. |
 
 | Participant 3  | Statistics |
 | ------------- | ------------- |
 | Severity Level  | 1 |
 | Preferred Dyads | 14 |
 | Reasons  | I feel serene by seeing color blue and I thought it could help me to fall asleep at night. I have skin allergies and cotton is safe for me.|
-| Preferred Shape  |  |
-| Reasons  | |
+| Preferred Shape  | "O" shaped |
+| Reasons  | It is perfect designed for leaning against it.|
 
 | Participant 4  | Statistics |
 | ------------- | ------------- |
 | Severity Level  | 2 |
 | Preferred Dyads | 11 |
 | Reasons  | Purple calms and soothes me. And I wear cotton made clothes the most. |
-| Preferred Shape  |  |
-| Reasons  | |
+| Preferred Shape  | "U" shaped |
+| Reasons  | It could support my neck while laying on the bed.|
 
 | Participant 5  | Statistics |
 | ------------- | ------------- |
@@ -155,15 +155,15 @@ For test 2, we will buy pillows of corresponding shapes from markets and give th
 | Preferred Dyads | 14 |
 | Reasons  | I feel safe with a blue pillow. Cotton is a durable fabric and easy to wash. |
 | Preferred Shape  | “J” shaped |
-| Reasons  | |
+| Reasons  | It could literally accommodate my entire body. |
 
 | Participant 6  | Statistics |
 | ------------- | ------------- |
 | Severity Level  |  2|
 | Preferred Dyads | 14 |
 | Reasons  | Blue reminds me of the ocean and it is so accepting. Cotton is soft and comfortable. |
-| Preferred Shape  |  |
-| Reasons  | |
+| Preferred Shape  | "O" shaped |
+| Reasons  | A round shape is visually good in my opinion.|
 
 | Participant 7  | Statistics |
 | ------------- | ------------- |
@@ -171,15 +171,15 @@ For test 2, we will buy pillows of corresponding shapes from markets and give th
 | Preferred Dyads | 10 |
 | Reasons  | Purple makes me associate to lavender and I feel so peaceful. Wools are soft. |
 | Preferred Shape  | “J” shaped |
-| Reasons  | |
+| Reasons  | I feel like I am hugging someone by holding it.|
 
 | Participant 8  | Statistics |
 | ------------- | ------------- |
 | Severity Level  | 3 |
 | Preferred Dyads | 5 |
 | Reasons  | I just like orange and I thought cotton is durable. |
-| Preferred Shape  |  |
-| Reasons  | |
+| Preferred Shape  | Normal pillow shape |
+| Reasons  | I am using a squared normal pillow all the time and I am used to it.|
 
 | Participant 9  | Statistics |
 | ------------- | ------------- |
@@ -187,7 +187,7 @@ For test 2, we will buy pillows of corresponding shapes from markets and give th
 | Preferred Dyads | 14 |
 | Reasons  | Blue makes me calm down. I sweat a lot and cotton could keep me dry. |
 | Preferred Shape  | “J” shaped |
-| Reasons  | |
+| Reasons  | I feel like I was so safe as I am fully wrapped with it.|
 
 ### Evaluation and Analysis
 * Color-texture dyads
