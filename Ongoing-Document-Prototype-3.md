@@ -224,7 +224,7 @@ As discussed above, we conclude that designing a cotton made blue pillow in shap
 ## Future Improvement and Limitation
 - Test is too subjective and could be influenced by many external factors such as personality and such.
 
-- Sample size for each severity group could be enlarged.
+- Sample size for each severity group could be enlarged in order to get a more representative and comprehensive result. 
 
 - Color and texture are tested together. There might exist potential effects between each other which could possibly influence participants choices.
 
