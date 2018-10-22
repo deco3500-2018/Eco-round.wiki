@@ -25,6 +25,16 @@ Research have been focus a lot on the first two but helping victims to cope with
 
 Reports and papers have revealed that most cases of sexual harassment are happening to young females in public places, particularly with a high rate in entertainment places. Interviews have suggested that heir feelings are usually being ignored as most of the people are expecting physical sexual harassment to happen in those places. More than half of the victims often tend to close upon themselves rather than turn to someone for help as they are afraid of social judgement. Hence there is a need to support victims unconditionally in fulfilling their physical and psychological need.
 
+- Strength
+
+Reasonable - The design decisions are all based on the previous researches and statistics, while the latter changes refer to the results of user testings.
+
+Acceptable - The appearance of the pillow, including “J” shape, light blue color and soft cotton, has a high level acceptance from the testings.
+
+Functional - The heartbeat detector and the vibrations are both technological usage that may attract users.
+
+
+
 - Design Process
 
 _Prototype 1_
