@@ -12,6 +12,8 @@ Pain is the most common reason for people who visit physician consultation. Amer
 
 + Benefit of vibration in providing emotional support
 
+Depression is a common psychiatric condition among adolescents, adults and elderly. The subjective symptoms of depression mainly include feelings of worthlessness, loss of interest in usual activities, suicidal thoughts and insomnia. Wunram et al. and his colleagues hypothesised that an essay to perform passive muscular training on whole-body vibration device has equal anti-depressive effects in depressed adolescents compared to a cardiovascular exercise. Koike et al. examined the vibration acoustic therapy can offer relaxation effect and enhance the psychological symptoms of older cohorts. Body dissatisfaction is considered to be the most critical component of disturbance, and it reflects negative subjective evaluations of one's physical body. Ruutel and his colleagues claim that vibration therapy comforts emotions which connects with physical well-being. Therefore, some experts argue that vibroacoustic treatment can aid diminishing body dissatisfaction as a treatment program to reduce stress and anxiety. Besides, Fuermaier et al. assert that WBV benefits improving cognitive performance of healthy individuals as well as the particular with the Attention deficit hyperactive disorder (ADHD) which always leads to social isolation, rejection and discrimination.
+
 
 ## The Goals
 
