@@ -13,6 +13,8 @@ Pain is the most common reason for people who visit physician consultation. Amer
 
 + Why vibration can help women to calm down or secured after they experience sexual harassment?
 
+Spector, Nicole. “How Sexual Harassment Damages a Woman's Health.” NBCNews.com, NBCUniversal News Group, 14 Oct. 2017, 1:14 am, www.nbcnews.com/better/health/hidden-health-effects-sexual-harassment-ncna810416.
+
 This article focus on the psychological and somatic reactions to sexual harassment. In respect to emotional and behaviour issues, depression, anxiety, borderline personality disorder, suicidal and self-harming behaviours are the potential mental problems accompanying with sufferer for years. For that especially experienced sexual violence, higher possibility that victims may exhibit the symptoms of PTSD. When the metal problems become overwhelming for the casualty, the body starts to reflect, which called somatising. These physical symptoms may precipitate the gamut manifesting as muscle aches, headaches, or even chronic physical health problems such as heart diseases and chronic fatigue.
 Presented findings indicate that mechanic vibration, has the potential to improve cognition, relaxation effect, reducing stress, play a factor in self-esteem ultimately improve quality of life in any age group. Also, vibroacoustic healing works efficiently on activating blood circulation,  pain reduction, curing soft tissue injury and muscle ache. To some extent, it solves emotional and somatic problems caused by sexual abuse. However, more studies are needed to approximate and explain the impacts of victims of experiencing sexual harassment.
 
@@ -48,7 +50,7 @@ In this paper, it displayed some positive effects of vibrational massage. This t
 
 + What frequency or vibration length does people like in giving them comfort and mitigation? Focus on frequency and vibration length
 
-Retrieved from: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5628593/
+Karin Kraft, Susanne Kanter, and Hubert Janik. "Safety and effectiveness of vibration massage by deep oscillations : A prospective observational study",Hindawi,2013.https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5628593/
 
 
 In acute whole-body vibration WBV effect studies utilising vibration frequencies ranging from 20 to 50-Hz, while some studies favored 30-Hz, some other preferred frequencies 50-Hz. This article aims to study the impacts of two different rates of whole-body vibration healing on knee extensors muscle strength in healthy young women participants. Twenty-two healthy young women aged between 22 and 31 were evenly and randomly allocated into 30-Hz and 50-Hz groups. This WBV training program consists of 24 sessions on the asynchronous vertical platform (peak-to-peak displacement: 2-4mm; semi-squat, one-legged squat, and lunge positions on the right leg; set numbers: three times per week for eight weeks). The isometric and dynamic strength of the knee extensors were measured before and at the end of the supervised training program.
