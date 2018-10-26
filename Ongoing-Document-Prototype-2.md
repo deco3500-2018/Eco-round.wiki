@@ -6,6 +6,9 @@ In the last round of prototype, we tested on the relation between the different 
 
 + Research on how vibration can produce physical comfort
 
+Retrieved from: https://biomedres.us/pdfs/BJSTR.MS.ID.001406.pdf
+
+
 Pain is the most common reason for people who visit physician consultation. Americans and Europeans annually spend more than 50 billion to reduce lower pain (NSCLBP), and that number continues to grow. Pharmaceutical drug prescription as a remedy for NSCLBP results in high cost, minimal pain reduction,  side effects, limited efficacy and pharmaceutical overdose death. Virotherapy provides tissue healing which is an intricate process regulated by circulation. It has been proved that passive vibration can speed blood flow and has a passive effect on chronic low back pain. In addition, many studies have gained insights into the positive impact of using vibration therapies to strengthen muscular performance. Results of several weeks of heavy resistance training imply that vibration therapy has the potential to aid soft tissue injury and the sequelae of disuse and immobilization. In Sackner et al. study, it claims that whole-body vibration accelerates the release of sufficient amount of (NO) into the circulation of healthy elements and aids patients with inflammatory diseases which curb the generation of protective nitric oxide (NO). Ponggkitwitonn rt al. suggest that low-intensity vibration (LIV) increased cell number and the expression of healing-associated markers, while restraint the generation of pro-inflammatory cytokines.
 
 + Why vibration can help women to calm down or secured after they experience sexual harassment?
@@ -14,6 +17,8 @@ This article focus on the psychological and somatic reactions to sexual harassme
 Presented findings indicate that mechanic vibration, has the potential to improve cognition, relaxation effect, reducing stress, play a factor in self-esteem ultimately improve quality of life in any age group. Also, vibroacoustic healing works efficiently on activating blood circulation,  pain reduction, curing soft tissue injury and muscle ache. To some extent, it solves emotional and somatic problems caused by sexual abuse. However, more studies are needed to approximate and explain the impacts of victims of experiencing sexual harassment.
 
 + Benefit of vibration in providing emotional support
+
+Retrieved from: https://biomedres.us/pdfs/BJSTR.MS.ID.001406.pdf
 
 Depression is a common psychiatric condition among adolescents, adults and elderly. The subjective symptoms of depression mainly include feelings of worthlessness, loss of interest in usual activities, suicidal thoughts and insomnia. Wunram et al. and his colleagues hypothesised that an essay to perform passive muscular training on whole-body vibration device has equal anti-depressive effects in depressed adolescents compared to a cardiovascular exercise. Koike et al. examined the vibration acoustic therapy can offer relaxation effect and enhance the psychological symptoms of older cohorts. Body dissatisfaction is considered to be the most critical component of disturbance, and it reflects negative subjective evaluations of one's physical body. Ruutel and his colleagues claim that vibration therapy comforts emotions which connects with physical well-being. Therefore, some experts argue that vibroacoustic treatment can aid diminishing body dissatisfaction as a treatment program to reduce stress and anxiety. Besides, Fuermaier et al. assert that WBV benefits improving cognitive performance of healthy individuals as well as the particular with the Attention deficit hyperactive disorder (ADHD) which always leads to social isolation, rejection and discrimination.
 
@@ -43,6 +48,7 @@ In this paper, it displayed some positive effects of vibrational massage. This t
 
 + What frequency or vibration length does people like in giving them comfort and mitigation? Focus on frequency and vibration length
 
+Retrieved from: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5628593/
 
 
 In acute whole-body vibration WBV effect studies utilising vibration frequencies ranging from 20 to 50-Hz, while some studies favored 30-Hz, some other preferred frequencies 50-Hz. This article aims to study the impacts of two different rates of whole-body vibration healing on knee extensors muscle strength in healthy young women participants. Twenty-two healthy young women aged between 22 and 31 were evenly and randomly allocated into 30-Hz and 50-Hz groups. This WBV training program consists of 24 sessions on the asynchronous vertical platform (peak-to-peak displacement: 2-4mm; semi-squat, one-legged squat, and lunge positions on the right leg; set numbers: three times per week for eight weeks). The isometric and dynamic strength of the knee extensors were measured before and at the end of the supervised training program.
