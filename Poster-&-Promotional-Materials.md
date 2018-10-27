@@ -3,7 +3,7 @@
 ![2](https://user-images.githubusercontent.com/42561134/47599639-8ff1bf00-d9f5-11e8-9aad-912897a0cfb0.jpg)
 
 ## Our Final Product
-![3](https://user-images.githubusercontent.com/42561134/47599640-8ff1bf00-d9f5-11e8-8b48-f5708d75b1d0.jpg)
+![3](https://user-images.githubusercontent.com/42561134/47599673-1ad2b980-d9f6-11e8-8c1d-29e637cb99a9.jpg)
 
 ## Poster
 
