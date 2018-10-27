@@ -51,13 +51,11 @@ At the very beginning when we formed this group, all of us were agreed on doing 
 
 A lot of papers have been done analysing the perception and behaviour of victims, existing technology are mainly focused on the before stage helping women to prevent sexual harassment, sometimes, it also include the second stage for dealing on the spot but not much have been done in helping women to cope with physical sexual harassment.We also found out that the impact of experiencing sexual harassment seem to be the most severe within young women and which may cause serious mental issues for victims. Therefore, it is a clear direction for us to explore in helping women to cope with the negative effect brought by experiencing sexual harassment.
 
-There are two ideas we have thought of, the first one is a mobile application
+There are two ideas we have thought of, the first one is a mobile application. The second idea is a anger/stress release punching machine,helping victims to feel better
 
-![](https://user-images.githubusercontent.com/42561175/47605800-a37d4400-da4e-11e8-91da-04d5e8b3984b.jpeg)
+![](https://user-images.githubusercontent.com/42561175/47606192-d83fca00-da53-11e8-95d9-a982a8e35536.jpeg)
 
-The second idea is that we have found some articles talk about women feel angry after experiencing sexual harassment, the most prior desire is to express their anger. In this case, a physical device could be created to comfort their emotion. One physical device we thought of that is similar to what we are looking for is the punching machine in those game centers.
-
-pic
+However, the first idea is lacking in motivation for users to just go up and look at other's story while the second idea only help users to release stress/anger but not healing their wounded heart
 
 In order to better understand their needs, We realised that our target user are still broad if we only targeting females in public places. With further research and statistics, entertainment places has the highest rate of physical sexual harassment. In order to know how these people feel, we conducted interviews with them and we discovered that different perception were held between them, where a group felt that it is alright to experience slight sexual harassment as it is the place that is common to happen such thing where the others felt they are offended and hostile towards sexual harassment. They often feel lonely and either afraid talk about this to their close friends or their friends don’t understand them why they going to such places if they mind to get harassment.
 
@@ -71,10 +69,13 @@ Due to the time limit, we are unable to produce a complete product, a minimum vi
 
 For Prototype 1, we aim to find out the relation between the heartbeat level and users real emotional states. Fortunately, we are able to conclude that in general, the higher the heartbeat level, the higher the severity of negative impact they think they were facing, thus, more impairment to them. 
 
-Then in Prototype 2, based on the different heartbeat levels, different vibration patterns are produced to comfort their emotions. A particular preferences for victims in each heartbeat level will be found out. Interviews and testing have suggested us that: low heartbeat prefers high frequency, long vibration length; normal heartbeat prefers high frequency, short vibration length; high heartbeat prefers low frequency, long vibration length. Also, the pressure preference is consistent with victims across all three levels of heartbeat, which is the strongest pressure of the vibration.
+Then in Prototype 2, based on the different heartbeat levels, different vibration patterns are produced to comfort their emotions. Interviews and testing have suggested us that: low heartbeat prefers high frequency, long vibration length; normal heartbeat prefers high frequency, short vibration length; high heartbeat prefers low frequency, long vibration length. Also, the pressure preference is consistent with victims across all three levels of heartbeat, which is the strongest pressure of the vibration.
 
 
 ![](https://user-images.githubusercontent.com/42561175/47606028-9e6dc400-da51-11e8-936e-6011961806f4.png)
 
 
 ## Work Distribution
+
+![](https://user-images.githubusercontent.com/42561175/47606300-623c6280-da55-11e8-9388-480e50ba870b.png)
+![](https://user-images.githubusercontent.com/42561175/47606310-7718f600-da55-11e8-9056-00cb75331e0e.png)
