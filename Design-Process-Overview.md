@@ -50,8 +50,24 @@ At the very beginning when we formed this group, all of us were agreed on doing 
 ![](https://user-images.githubusercontent.com/42561175/47605130-ac1d4c80-da45-11e8-92c1-1e1a819ca05e.png)
 
 A lot of papers have been done analysing the perception and behaviour of victims, existing technology are mainly focused on the before stage helping women to prevent sexual harassment, sometimes, it also include the second stage for dealing on the spot but not much have been done in helping women to cope with physical sexual harassment.We also found out that the impact of experiencing sexual harassment seem to be the most severe within young women and which may cause serious mental issues for victims. Therefore, it is a clear direction for us to explore in helping women to cope with the negative effect brought by experiencing sexual harassment.
+
 pic
+
 In order to better understand their needs, We realised that our target user are still broad if we only targeting females in public places. With further research and statistics, entertainment places has the highest rate of physical sexual harassment. In order to know how these people feel, we conducted interviews with them and we discovered that different perception were held between them, where a group felt that it is alright to experience slight sexual harassment as it is the place that is common to happen such thing where the others felt they are offended and hostile towards sexual harassment. They often feel lonely and either afraid talk about this to their close friends or their friends don’t understand them why they going to such places if they mind to get harassment.
+
+We felt there is a need to support them physically and emotionally, more research have shown that emotional state could be represented by heartbeat and by listening to similar experience from people with similar background, negative feeling could be appeased by listening to music, vibration and warm and soft things. Therefore, our proposed solution would be a dedicated shape of smart pillow, where it can provide physical comfort such as hugging, heating up or comfort through vibration and sound. 
+(Flow chart of solution)
+
+Due to the time limit, we are unable to produce a complete product, a minimum viable product is then produced with the primary feature of heartbeat detection then the first representative feature of vibration which enable users to feel comfortable eventually calm down and relaxed.  
+
+(pic of set up)
+
+For Prototype 1, we aim to find out the relation between the heartbeat level and users real emotional states. Fortunately, we are able to conclude that in general, the higher the heartbeat level, the higher the severity of negative impact they think they were facing, thus, more impairment to them. 
+
+Then in Prototype 2, based on the different heartbeat levels, different vibration patterns are produced to comfort their emotions. A particular preferences for victims in each heartbeat level will be found out. Interviews and testing have suggested us that: low heartbeat prefers high frequency, long vibration length; normal heartbeat prefers high frequency, short vibration length; high heartbeat prefers low frequency, long vibration length. Also, the pressure preference is consistent with victims across all three levels of heartbeat, which is the strongest pressure of the vibration.
+
+
+(Prototype 3)
 
 
 
