@@ -75,7 +75,9 @@ Light Blue colour is warm and and gentle provides companionship; cotton is tende
 
 ### Paper Sketch for Layout
 
-(pic)
+![S2](https://user-images.githubusercontent.com/42561134/47599806-27a4dc80-d9f9-11e8-923d-4181bf9594ea.PNG)
+
+![S3](https://user-images.githubusercontent.com/42561134/47599797-f9bf9800-d9f8-11e8-8931-a8ec89fa5417.PNG)
 
 ### Content on the Brochure
 
