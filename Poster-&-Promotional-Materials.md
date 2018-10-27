@@ -9,8 +9,7 @@
 
 ### Paper Sketch for Layout
 
-![S1](https://user-images.githubusercontent.com/42561134/47599795-f9270180-d9f8-11e8-8266-a2629cb1f19b.PNG)
-
+![S1](https://user-images.githubusercontent.com/42561134/47599847-0ee8f680-d9fa-11e8-8d0d-b08635cf9d12.PNG)
 ### Content on the Poster
 
 - The concept
@@ -75,10 +74,13 @@ Light Blue colour is warm and and gentle provides companionship; cotton is tende
 
 ### Paper Sketch for Layout
 
-![S2](https://user-images.githubusercontent.com/42561134/47599806-27a4dc80-d9f9-11e8-923d-4181bf9594ea.PNG)
+![S2](https://user-images.githubusercontent.com/42561134/47599846-0ee8f680-d9fa-11e8-9e68-1a6da81eaf1f.PNG)
 
-![S3](https://user-images.githubusercontent.com/42561134/47599797-f9bf9800-d9f8-11e8-8931-a8ec89fa5417.PNG)
+![S3](https://user-images.githubusercontent.com/42561134/47599844-0ee8f680-d9fa-11e8-8eab-76ecb180cb73.PNG)
 
+![S4](https://user-images.githubusercontent.com/42561134/47599845-0ee8f680-d9fa-11e8-9efc-15fb1d150d31.PNG)
+
+![S4](https://user-images.githubusercontent.com/42561134/47599848-0f818d00-d9fa-11e8-8042-23426a4a8e1f.PNG)
 ### Content on the Brochure
 
 - The Concept
