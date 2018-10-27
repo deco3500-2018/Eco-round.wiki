@@ -71,11 +71,11 @@ For Prototype 1, we aim to find out the relation between the heartbeat level and
 
 Then in Prototype 2, based on the different heartbeat levels, different vibration patterns are produced to comfort their emotions. Interviews and testing have suggested us that: low heartbeat prefers high frequency, long vibration length; normal heartbeat prefers high frequency, short vibration length; high heartbeat prefers low frequency, long vibration length. Also, the pressure preference is consistent with victims across all three levels of heartbeat, which is the strongest pressure of the vibration.
 
+Prototype 3
 
 ![](https://user-images.githubusercontent.com/42561175/47606028-9e6dc400-da51-11e8-936e-6011961806f4.png)
 
 
 ## Work Distribution
 
-![](https://user-images.githubusercontent.com/42561175/47606300-623c6280-da55-11e8-9388-480e50ba870b.png)
-![](https://user-images.githubusercontent.com/42561175/47606310-7718f600-da55-11e8-9056-00cb75331e0e.png)
+![](https://user-images.githubusercontent.com/42561175/47606387-543b1180-da56-11e8-84b3-290aa2d5a9f5.png)
