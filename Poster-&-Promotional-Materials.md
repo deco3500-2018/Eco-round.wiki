@@ -141,9 +141,10 @@ Perception of Sexual Harassment - Each individual has unique ideas of the sexual
 
 
 ### Final Brochure Overview
-
-(pic)
-
+![1]((https://user-images.githubusercontent.com/42561134/47599722-38545300-d9f7-11e8-9d30-9bc38aaa1dc5.PNG)
+![2](https://user-images.githubusercontent.com/42561134/47599723-38545300-d9f7-11e8-8be1-cdba0963bca9.PNG)
+![3](https://user-images.githubusercontent.com/42561134/47599724-38ece980-d9f7-11e8-8def-7211397d9f17.PNG)
+![4](https://user-images.githubusercontent.com/42561134/47599725-38ece980-d9f7-11e8-8508-51561acc1a51.PNG)
 
 
 
