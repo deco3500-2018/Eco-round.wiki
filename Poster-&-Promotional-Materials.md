@@ -68,7 +68,7 @@ Light Blue colour is warm and and gentle provides companionship; cotton is tende
 
 ### Final Poster Overview
 
-(pic)
+![P1](https://user-images.githubusercontent.com/42561134/47599777-96356a80-d9f8-11e8-8915-2b88e3ba17fc.PNG)
 
 
 ## Promotional Materials - Brochure
