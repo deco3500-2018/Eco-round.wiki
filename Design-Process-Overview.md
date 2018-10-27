@@ -78,4 +78,4 @@ Prototype 3
 
 ## Work Distribution
 
-![](https://user-images.githubusercontent.com/42561175/47606387-543b1180-da56-11e8-84b3-290aa2d5a9f5.png)
+![](https://user-images.githubusercontent.com/42561175/47606503-a2044980-da57-11e8-8030-a0991412fab1.png)
