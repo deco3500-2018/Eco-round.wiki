@@ -37,7 +37,7 @@ Therefore, our proposed solution is called “Hug Pillow” which is a specially
 
 In order to comfort users psychologically, it is used in such a way where users would placed the hook of the “J” onto his neck and the extended parts would lie onto user’s chest, which just nice for users to use his two arms hugging it. 
 
-(pic)
+![](https://user-images.githubusercontent.com/42561175/47605763-0b7f5a80-da4e-11e8-9061-deb0ea943279.png)
 
 The primary function of our pillow is to detect the heart rate while they are alone at home recalling the negative experience they have encountered. Heart rate are categorised into three levels - low heartbeat, normal heartbeat, and high heartbeat. 
 Then appropriate vibration pattern would be produced according to the heartbeat level in order for them to calm down.  
@@ -51,12 +51,13 @@ At the very beginning when we formed this group, all of us were agreed on doing 
 
 A lot of papers have been done analysing the perception and behaviour of victims, existing technology are mainly focused on the before stage helping women to prevent sexual harassment, sometimes, it also include the second stage for dealing on the spot but not much have been done in helping women to cope with physical sexual harassment.We also found out that the impact of experiencing sexual harassment seem to be the most severe within young women and which may cause serious mental issues for victims. Therefore, it is a clear direction for us to explore in helping women to cope with the negative effect brought by experiencing sexual harassment.
 
-pic
+![](https://user-images.githubusercontent.com/42561175/47605800-a37d4400-da4e-11e8-91da-04d5e8b3984b.jpeg)
 
 In order to better understand their needs, We realised that our target user are still broad if we only targeting females in public places. With further research and statistics, entertainment places has the highest rate of physical sexual harassment. In order to know how these people feel, we conducted interviews with them and we discovered that different perception were held between them, where a group felt that it is alright to experience slight sexual harassment as it is the place that is common to happen such thing where the others felt they are offended and hostile towards sexual harassment. They often feel lonely and either afraid talk about this to their close friends or their friends don’t understand them why they going to such places if they mind to get harassment.
 
 We felt there is a need to support them physically and emotionally, more research have shown that emotional state could be represented by heartbeat and by listening to similar experience from people with similar background, negative feeling could be appeased by listening to music, vibration and warm and soft things. Therefore, our proposed solution would be a dedicated shape of smart pillow, where it can provide physical comfort such as hugging, heating up or comfort through vibration and sound. 
-(Flow chart of solution)
+
+![flowchart](https://user-images.githubusercontent.com/42561134/45609340-160a0580-ba47-11e8-8371-f082d2d46fb2.jpg)
 
 Due to the time limit, we are unable to produce a complete product, a minimum viable product is then produced with the primary feature of heartbeat detection then the first representative feature of vibration which enable users to feel comfortable eventually calm down and relaxed.  
 
@@ -72,4 +73,3 @@ Then in Prototype 2, based on the different heartbeat levels, different vibratio
 
 
 ## Work Distribution
-
