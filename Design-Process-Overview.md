@@ -65,7 +65,7 @@ We felt there is a need to support them physically and emotionally, more researc
 
 Due to the time limit, we are unable to produce a complete product, a minimum viable product is then produced with the primary feature of heartbeat detection then the first representative feature of vibration which enable users to feel comfortable eventually calm down and relaxed.  
 
-(pic of set up)
+![final](https://user-images.githubusercontent.com/42561134/47606442-3f815e00-da03-11e8-8564-83fe60d3f8f8.jpeg)
 
 For Prototype 1, we aim to find out the relation between the heartbeat level and users real emotional states. Fortunately, we are able to conclude that in general, the higher the heartbeat level, the higher the severity of negative impact they think they were facing, thus, more impairment to them. 
 
