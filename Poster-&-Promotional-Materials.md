@@ -1,5 +1,5 @@
 ## The Exhibition
-![1](https://github.com/deco3500-2018/Eco-round/wiki/Poster-&-Promotional-Materials)
+![1](https://user-images.githubusercontent.com/42561134/47599659-f7a80a00-d9f5-11e8-819c-762c0490d543.jpg)
 ![2](https://user-images.githubusercontent.com/42561134/47599639-8ff1bf00-d9f5-11e8-9aad-912897a0cfb0.jpg)
 
 ## Our Final Product
