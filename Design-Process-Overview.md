@@ -45,5 +45,15 @@ Then appropriate vibration pattern would be produced according to the heartbeat 
 
 ## Process
 
-## Work Done
-## References
+At the very beginning when we formed this group, all of us were agreed on doing the topic on sexual harassment.
+
+![](https://user-images.githubusercontent.com/42561175/47605130-ac1d4c80-da45-11e8-92c1-1e1a819ca05e.png)
+
+A lot of papers have been done analysing the perception and behaviour of victims, existing technology are mainly focused on the before stage helping women to prevent sexual harassment, sometimes, it also include the second stage for dealing on the spot but not much have been done in helping women to cope with physical sexual harassment.We also found out that the impact of experiencing sexual harassment seem to be the most severe within young women and which may cause serious mental issues for victims. Therefore, it is a clear direction for us to explore in helping women to cope with the negative effect brought by experiencing sexual harassment.
+pic
+In order to better understand their needs, We realised that our target user are still broad if we only targeting females in public places. With further research and statistics, entertainment places has the highest rate of physical sexual harassment. In order to know how these people feel, we conducted interviews with them and we discovered that different perception were held between them, where a group felt that it is alright to experience slight sexual harassment as it is the place that is common to happen such thing where the others felt they are offended and hostile towards sexual harassment. They often feel lonely and either afraid talk about this to their close friends or their friends don’t understand them why they going to such places if they mind to get harassment.
+
+
+
+## Work Distribution
+
