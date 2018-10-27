@@ -9,7 +9,7 @@
 
 ### Paper Sketch for Layout
 
-(pic)
+![S1](https://user-images.githubusercontent.com/42561134/47599795-f9270180-d9f8-11e8-8266-a2629cb1f19b.PNG)
 
 ### Content on the Poster
 
