@@ -1,3 +1,9 @@
+## The Exhibition
+(pic)
+
+## Our Final Product
+(pic)
+
 ## Poster
 
 ### Paper Sketch for Layout
