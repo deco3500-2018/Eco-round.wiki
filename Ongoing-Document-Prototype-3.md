@@ -213,20 +213,15 @@ From the results collect from test 2, we could see that there are a total of 4 p
 As discussed above, we conclude that designing a cotton made blue pillow in shape "J" would be the most appropriate way according to our context and could maximize the purpose of providing comfort to the largest extent.
 
 ## Consideration
-  We use the Arduino with "Mini vibration motor 2.7mm" to achieve our vibration function, thus we are considering how the device could be fitted into the pillow. Besides, the pillow would be filled up with cotton fillers, so that we need to figure out how to enlarge the vibration effect and users could feel it through the cotton fillers.
 
-- How to add the vibration into the pillow ? 
-
-- Which part of the pillow will be placed the vibration ?
-
-- How many motors will be needed?
+We use the Arduino with "Mini vibration motor 2.7mm" to achieve our vibration function, since the vibration motor is soldered with the Arduino plus a wire board, it might be too big to be placed into the pillow, even if we had placed in, the big device might reduces the comfort while using it. Also, most importantly, which part of should we place the vibration motor at, and after careful consideration of areas that the pillow could reach, we thought that neck might be a good place as it is the most sensitive part of the body and how it feels will impact on the whole body.
 
 ## Future Improvement and Limitation
-- Test is too subjective and could be influenced by many external factors such as personality and such.
+- Test is too subjective and could be influenced by many external factors such as personality and environment.
 
 - Sample size for each severity group could be enlarged in order to get a more representative and comprehensive result. 
 
-- Color and texture are tested together. There might exist potential effects between each other which could possibly influence participants choices.
+- Colour and texture are tested together. There might exist potential effects between each other which could possibly influence participants choices.
 
 ## Reference
 
@@ -243,4 +238,3 @@ Pillow Fabric 101 - https://www.doityourself.com/stry/what-are-the-best-material
 The Wool Life - http://www.thewoollife.com/will-a-wool-pillow-help-you-sleep-better/ 
 
 Hullo - https://hullopillow.com/faq/ 
-
